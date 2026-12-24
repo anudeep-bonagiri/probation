@@ -26,3 +26,8 @@ docs/DEV_TEMPLATE.md
 docs/facts.json
 .next/
 next-env.d.ts
+docs/RULES_READ.md
+docs/STORY.md
+docs/ENTRY.json
+docs/script.json
+state/

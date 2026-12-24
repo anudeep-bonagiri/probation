@@ -1,0 +1,91 @@
+// The shapes every part passes to the next one.
+
+/** One US recall, as the reader keeps it. Every string is copied from the CPSC feed, never reworded. */
+export interface Recall {
+  id: string;
+  date: string;
+  url: string;
+  title: string;
+  /** The product name the agency gives. */
+  name: string;
+  text: string;
+  /** "from March 2022 through November 2022", "for about $30". Store names are left out. */
+  sold: string;
+  price: string;
+  hazard: string;
+  remedy: string;
+  /** Model, item, batch, date and serial codes found in the text. Each one appears in `text` word for word. */
+  codes: string[];
+  upcs: string[];
+  colors: string[];
+  /** True when the text limits the recall to some batches, dates, serials or versions. */
+  someUnitsOnly: boolean;
+  photo?: string;
+  photoCaption?: string;
+}
+
+/** One thing for sale. */
+export interface Listing {
+  id: string;
+  title: string;
+  brand: string;
+  text: string;
+  codes: string[];
+  price?: string;
+  listed?: string;
+  photo?: string;
+}
+
+export interface Candidate {
+  recall: Recall;
+  score: number;
+  /** Words or codes the listing and the recall share, rarest first. */
+  shared: string[];
+}
+
+export type FactKind = "brand" | "name" | "code" | "look";
+
+/** A claimed match, with the words it rests on from each side. */
+export interface Fact {
+  kind: FactKind;
+  listing_words: string;
+  recall_words: string;
+}
+
+export type DifferenceKind = "brand" | "product" | "model" | "version" | "size" | "color" | "part";
+
+export interface Difference {
+  kind: DifferenceKind;
+  listing_words: string;
+  recall_words: string;
+  why: string;
+}
+
+export interface Examined {
+  /** 1 to 5, or 0 for none of them. */
+  candidate: number;
+  facts: Fact[];
+  covers: "every_unit" | "some_units";
+  look_for: string;
+}
+
+export interface Doubted {
+  same_product: "yes" | "no" | "cannot_tell";
+  differences: Difference[];
+  look_for: string;
+}
+
+export type Answer = "pull" | "check" | "none" | "person";
+
+export interface Verdict {
+  answer: Answer;
+  recallId?: string;
+  /** Facts that code found word for word on both sides. */
+  facts: Fact[];
+  /** Differences that code found word for word on both sides. */
+  differences: Difference[];
+  /** The words on the label to look for, copied from the recall. */
+  lookFor?: string;
+  /** One plain sentence: which rule decided it. */
+  rule: string;
+}

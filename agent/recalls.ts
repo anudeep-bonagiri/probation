@@ -1,0 +1,60 @@
+// Reader, part one: turns the CPSC recall feed into short records. Rules only, no model.
+import type { Recall } from "./types.ts";
+
+const FEED = "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallDateStart=";
+export const BOT = "StillForSaleBot/0.1 (student project; reads public recall and product lists)";
+
+const clean = (s: unknown): string => String(s ?? "").replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim();
+
+const COLORS = "black white red blue green yellow pink purple orange brown gray grey beige tan cream gold silver navy teal ivory natural".split(" ");
+
+/** Codes a person could find on a label: "BHC001", "LDW202103", "07/2022". Sizes such as 15.7 or 30-inch are not codes. */
+export function findCodes(text: string): string[] {
+  const out = new Set<string>();
+  const add = (c: string) => {
+    const v = c.replace(/^[^A-Za-z0-9]+|[^A-Za-z0-9]+$/g, "");
+    if (v.length < 4 || v.length > 30 || !/\d/.test(v)) return;
+    if (/^(19|20)\d\d$/.test(v) || /^\d+[\d.,]*(-?(inch|inches|in|mm|cm|ml|oz|lb|lbs|mg|volt|v|w|watt|piece|pc|pcs|ft|foot|feet|gallon|quart|year|month|day|drawer|speed|person|mah|psi|btu))s?$/i.test(v)) return;
+    if (/^\d{1,3}(,\d{3})+$/.test(v) || /^\d-?(in|pack|way|tier|piece)-?\d?$/i.test(v)) return;
+    if (/^1?-?\d{3}-\d{3}-\d{4}$/.test(v)) return;
+    out.add(v);
+  };
+  for (const m of text.match(/\b(?=[A-Za-z0-9./-]*\d)(?=[A-Za-z0-9./-]*[A-Za-z])[A-Za-z0-9]+(?:[-./][A-Za-z0-9]+)*\b/g) ?? []) add(m);
+  for (const m of text.matchAll(/\b(?:model|item|style|sku|serial|batch|lot|upc|part|date code|number|no\.)s?\b[^.;]{0,60}?["\u201c(]?\b(\d[\d-]{3,})/gi)) if (![...out].some((c) => c.includes(m[1]))) add(m[1]);
+  for (const m of text.matchAll(/\b(\d{1,2}\/(?:\d{1,2}\/)?\d{4})\b/g)) add(m[1]);
+  return [...out].slice(0, 40);
+}
+
+const SOME = /\bcertain\b|\bserial numbers? (?:range|between|from|begin|start)|\bdate codes?\b|\blot (?:number|code)|\bbatch|\bproduction dates?\b|\bmanufactur(?:e|ing|ed) (?:dates?|between|from|in|on|before|prior)|\bdates? of manufacture|\bmade (?:between|from|in|before)|\bVINs?\b|\bonly\b[^.]{0,120}\b(?:included|affected|subject|recalled|involved)\b|\b(?:sold|included|involved) only\b|\bcodes? ["\u201c]?[\w/-]*\d[\w/-]*["\u201d]? (?:to|through|thru|and later|or later|or earlier)\b/i;
+
+export function parseRecall(raw: any): Recall {
+  const text = clean(raw.Description);
+  const sale = clean((raw.Retailers ?? []).map((r: any) => r.Name).join(" "));
+  const img = (raw.Images ?? [])[0];
+  return {
+    id: String(raw.RecallNumber),
+    date: String(raw.RecallDate).slice(0, 10),
+    url: clean(raw.URL),
+    title: clean(raw.Title),
+    name: clean(raw.Products?.[0]?.Name),
+    text,
+    sold: sale.match(/\b(?:from|in|between|since|during) [A-Z][a-z]+ (?:\d{1,2}, )?\d{4}(?: (?:through|to|until|and) [A-Z][a-z]+ (?:\d{1,2}, )?\d{4})?/)?.[0] ?? "",
+    price: sale.match(/\$[\d,.]*\d(?: (?:and|to) \$[\d,.]*\d)?/)?.[0] ?? "",
+    hazard: clean(raw.Hazards?.[0]?.Name),
+    remedy: clean(raw.RemedyOptions?.[0]?.Option),
+    codes: findCodes(text),
+    upcs: (raw.ProductUPCs ?? []).map((u: any) => clean(u.UPC).replace(/\D/g, "")).filter((u: string) => u.length >= 11),
+    colors: COLORS.filter((c) => new RegExp(`\\b${c}\\b`, "i").test(text)),
+    someUnitsOnly: SOME.test(text),
+    photo: img ? clean(img.URL) : undefined,
+    photoCaption: img ? clean(img.Caption) : undefined,
+  };
+}
+
+/** Notices for the same product carry each other's number only in the text, so the list is kept as the agency sends it. */
+export async function pullRecalls(since: string): Promise<{ raw: any[]; recalls: Recall[] }> {
+  const res = await fetch(FEED + since, { headers: { "user-agent": BOT }, signal: AbortSignal.timeout(60_000) });
+  if (!res.ok) throw new Error(`CPSC feed answered ${res.status}`);
+  const raw = (await res.json()) as any[];
+  return { raw, recalls: raw.map(parseRecall) };
+}
