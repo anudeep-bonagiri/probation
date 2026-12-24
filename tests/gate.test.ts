@@ -38,6 +38,17 @@ test("a common word is not a product's own name", () => {
   const many = new Rarity(Array.from({ length: 40 }, () => chair));
   assert.equal(provenFacts(listing(), chair, [f("name", "high chair", "high chair")], many).length, 0);
 });
+test("a name made of common words counts when few recalls say the whole phrase", () => {
+  const play = parseRecall({ RecallNumber: "9", RecallDate: "2023-01-09", Title: "Pellwick Recalls Rock 'n Doze Sleepers", Products: [{ Name: "All models of Rock 'n Doze Sleepers" }], Description: "All Rock 'n Doze Sleepers are included in this recall." });
+  const plenty = new Rarity([play, ...Array.from({ length: 30 }, () => parseRecall({ RecallNumber: "8", RecallDate: "2023-01-09", Title: "", Products: [{ Name: "Rock tumbler" }], Description: "Children n adults doze near the rock." }))]);
+  const l = listing({ title: "Pellwick Rock 'n Doze sleeper", text: "Gray." });
+  assert.equal(decide(l, play, seen([f("brand", "Pellwick"), f("name", "Rock 'n Doze")]), said("yes"), plenty).answer, "pull");
+  assert.equal(provenFacts(l, play, [f("name", "sleeper", "Sleepers")], new Rarity(Array.from({ length: 30 }, () => play))).length, 0);
+});
+test("only some models: settled when the model number matches, not otherwise", () => {
+  assert.equal(decide(listing(), chair, seen(all, { covers: "some_units" }), said("yes"), rarity).answer, "pull");
+  assert.equal(decide(listing({ text: "Gray." }), chair, seen([f("brand", "Pellwick"), f("name", "Skyperch")], { covers: "some_units" }), said("yes"), rarity).answer, "check");
+});
 test("wrong color: ask, do not pull", () => {
   const v = decide(listing({ text: "Green. Model PW-4410." }), chair, seen(all), said("no", { kind: "color", listing_words: "Green", recall_words: "gray and pink", why: "The recall covers gray and pink only." }), rarity);
   assert.equal(v.answer, "check"); assert.match(v.rule, /different color/);

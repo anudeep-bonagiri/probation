@@ -39,11 +39,15 @@ export function quoted(quote: string, text: string): boolean {
 /** How many recalls use each word. A word few recalls use is worth more than "chair". */
 export class Rarity {
   private readonly count = new Map<string, number>();
+  private readonly texts: string[];
   readonly size: number;
   constructor(recalls: Recall[]) {
     this.size = recalls.length;
+    this.texts = recalls.map((r) => ` ${squash(`${r.name} . ${r.title} . ${r.text}`)} `);
     for (const r of recalls) for (const w of new Set(words(`${r.name} ${r.title} ${r.text}`))) this.count.set(w, (this.count.get(w) ?? 0) + 1);
   }
   recallsWith(w: string): number { return this.count.get(w) ?? 0; }
+  /** The same for a whole phrase, such as "rock n play", whose words alone are common. */
+  recallsSaying(phrase: string): number { const p = ` ${squash(phrase)} `; return p.length < 5 ? this.size : this.texts.reduce((n, t) => n + (t.includes(p) ? 1 : 0), 0); }
   weight(w: string): number { const n = this.recallsWith(w); return Math.log(1 + (this.size - n + 0.5) / (n + 0.5)); }
 }

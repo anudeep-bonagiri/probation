@@ -25,7 +25,14 @@ export function findCodes(text: string): string[] {
   return [...out].slice(0, 40);
 }
 
-const SOME = /\bcertain\b|\bserial numbers? (?:range|between|from|begin|start)|\bdate codes?\b|\blot (?:number|code)|\bbatch|\bproduction dates?\b|\bmanufactur(?:e|ing|ed) (?:dates?|between|from|in|on|before|prior)|\bdates? of manufacture|\bmade (?:between|from|in|before)|\bVINs?\b|\bonly\b[^.]{0,120}\b(?:included|affected|subject|recalled|involved)\b|\b(?:sold|included|involved) only\b|\bcodes? ["\u201c]?[\w/-]*\d[\w/-]*["\u201d]? (?:to|through|thru|and later|or later|or earlier)\b/i;
+const SOME = [
+  /\bcertain\b|\bVINs?\b|\bbatch|\blot (?:numbers?|codes?)|\bdate (?:codes?|stamps?)|\bproduction dates?|\bdates? of (?:manufacture|production)/i,
+  /\b(?:manufactur|produc|assembl|made|built)\w* (?:dates?\b|(?:between|from|in|on|before|after|prior to|during)(?: the)?(?: \w+ of)? (?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec|spring|summer|fall|winter|\d))/i,
+  /\bserial (?:numbers?|nos?\.?)[^.]{0,90}\b(?:rang\w*|between|from|begin\w*|start\w*|within|through|thru|ending)\b|\bserial number\(?s?\)?(?: or)? range|\bserial (?:break|prefix|code|suffix|range)|\bdates? rang(?:e|ing)\b|\bmodel and serial numbers? (?:within|in|are|listed)/i,
+  /\b(?:first|last) (?:\w+ )?(?:digits|numbers|characters)\b[^.]{0,80}\b(?:serial|code|number)/i,
+  /\bonly\b[^.]{0,120}\b(?:included|affected|subject|recalled|involved|part of)\b|\b(?:sold|included|involved) only\b|\b(?:not|n't) (?:apply|included|affected|part of|subject|involved)\b/i,
+  /\bcodes? ["\u201c]?[\w/-]*\d[\w/-]*["\u201d]? (?:to|through|thru|and later|or later|or earlier)\b|\b(?:purchased|sold) (?:before|after|prior to|between)\b/i,
+];
 
 export function parseRecall(raw: any): Recall {
   const text = clean(raw.Description);
@@ -45,7 +52,7 @@ export function parseRecall(raw: any): Recall {
     codes: findCodes(text),
     upcs: (raw.ProductUPCs ?? []).map((u: any) => clean(u.UPC).replace(/\D/g, "")).filter((u: string) => u.length >= 11),
     colors: COLORS.filter((c) => new RegExp(`\\b${c}\\b`, "i").test(text)),
-    someUnitsOnly: SOME.test(text),
+    someUnitsOnly: SOME.some((re) => re.test(text)),
     photo: img ? clean(img.URL) : undefined,
     photoCaption: img ? clean(img.Caption) : undefined,
   };

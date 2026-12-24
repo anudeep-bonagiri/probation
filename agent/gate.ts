@@ -1,6 +1,6 @@
 // Gate: plain code decides. The models only point at words, and a quote that is not in the text counts for nothing.
 import type { Difference, Doubted, Examined, Fact, Listing, Recall, Verdict } from "./types.ts";
-import { code, keyWords, quoted, words, type Rarity } from "./words.ts";
+import { code, plain, quoted, words, type Rarity } from "./words.ts";
 
 /** A word counts as part of a product's own name when at most this many recalls use it. */
 export const OWN_NAME = 8;
@@ -23,13 +23,26 @@ export function provenFacts(l: Listing, r: Recall, facts: Fact[], rarity: Rarity
     const ok =
       f.kind === "code" ? sharedCode(f, l, r)
       : f.kind === "brand" ? both.length > 0 && both.join("").length >= 2 && both.some((w) => rarity.recallsWith(w) <= BRAND)
-      : f.kind === "name" ? both.some((w) => w.length >= 3 && rarity.recallsWith(w) <= OWN_NAME)
+      : f.kind === "name" ? both.some((w) => w.length >= 3 && rarity.recallsWith(w) <= OWN_NAME) || ownPhrase(f, spent, rarity)
       : both.length > 0;
     if (!ok) continue;
     if (f.kind !== "look") for (const w of both) spent.add(w);
     kept.push(f);
   }
+  // The shop's own brand field needs no model: code can look for it in the notice by itself. It only ever backs up another fact.
+  if (l.brand && kept.some((k) => k.kind === "code" || k.kind === "name") && !kept.some((k) => k.kind === "brand") && quoted(l.brand, theirs) && words(l.brand).some((w) => rarity.recallsWith(w) <= BRAND) && !words(l.brand).every((w) => spent.has(w))) kept.push({ kind: "brand", listing_words: l.brand, recall_words: l.brand });
   return kept;
+}
+
+/** Two or more words in a row, none of them already used, that are on both sides and that few recalls say: "Rock 'n Play". */
+function ownPhrase(f: Fact, spent: Set<string>, rarity: Rarity): boolean {
+  const mine = plain(f.listing_words).match(/[a-z0-9]+/g) ?? [];
+  for (let n = Math.min(5, mine.length); n >= 2; n--) for (let i = 0; i + n <= mine.length; i++) {
+    const run = mine.slice(i, i + n), said = run.join(" ");
+    if (run.some((w) => spent.has(w)) || said.length < 6 || !quoted(said, f.recall_words)) continue;
+    const count = rarity.recallsSaying(said); if (count > 0 && count <= OWN_NAME) return true;
+  }
+  return false;
 }
 
 /** The same code must stand in both quotes. A year or a bare size is not a code. */
@@ -69,6 +82,8 @@ export function decide(l: Listing, r: Recall | undefined, seen: Examined | undef
   if (!doubted) return check("The second look did not finish.");
   if (strong.length < 2) return check("Only one matching fact, and pulling an item takes two.");
   if (doubted.same_product !== "yes") return check(differences.length ? `The doubter found a different ${differences[0].kind}.` : "The doubter could not rule out another version.");
-  if (r.someUnitsOnly || seen.covers === "some_units") return check("The recall covers only some units.");
+  // "Only some models" is settled when the model number itself matches. "Only some batches" never is.
+  const model = facts.some((f) => f.kind === "code");
+  if (r.someUnitsOnly || (seen.covers === "some_units" && !model)) return check("The recall covers only some units.");
   return { ...base, answer: "pull", lookFor, rule: `Two separate facts match: ${strong.map((f) => f.kind).join(" and ")}.` };
 }

@@ -1,0 +1,629 @@
+{
+ "note": "A made-up shop. Every listing is invented. The recalls they are checked against are real.",
+ "products": [
+  {
+   "id": 7001,
+   "title": "Wooden stacking blocks, 30 pieces",
+   "handle": "wooden-stacking-blocks-30-pieces",
+   "vendor": "",
+   "product_type": "",
+   "body_html": "<p>Beech blocks in a cotton bag. A few small dents.</p>",
+   "published_at": "2026-12-02T10:00:00-06:00",
+   "variants": [
+    {
+     "id": 9001,
+     "title": "Default Title",
+     "price": "14.00",
+     "sku": ""
+    }
+   ],
+   "options": [
+    {
+     "name": "Title",
+     "values": [
+      "Default Title"
+     ]
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": 7002,
+   "title": "Fisher-Price Rock 'n Play sleeper",
+   "handle": "fisher-price-rock-n-play-sleeper",
+   "vendor": "Fisher-Price",
+   "product_type": "",
+   "body_html": "<p>Gray fabric, folds flat. Clean, from a home without pets.</p>",
+   "published_at": "2026-12-20T10:00:00-06:00",
+   "variants": [
+    {
+     "id": 9002,
+     "title": "Default Title",
+     "price": "35.00",
+     "sku": ""
+    }
+   ],
+   "options": [
+    {
+     "name": "Title",
+     "values": [
+      "Default Title"
+     ]
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": 7003,
+   "title": "Cast iron skillet, 10 inch",
+   "handle": "cast-iron-skillet-10-inch",
+   "vendor": "",
+   "product_type": "",
+   "body_html": "<p>Seasoned and ready to use.</p>",
+   "published_at": "2026-11-28T10:00:00-06:00",
+   "variants": [
+    {
+     "id": 9003,
+     "title": "Default Title",
+     "price": "22.00",
+     "sku": ""
+    }
+   ],
+   "options": [
+    {
+     "name": "Title",
+     "values": [
+      "Default Title"
+     ]
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": 7004,
+   "title": "Bodum French press, 3-cup",
+   "handle": "bodum-french-press-3-cup",
+   "vendor": "Bodum",
+   "product_type": "",
+   "body_html": "<p>Small Bodum press, 3-cup, black frame. Glass has no chips.</p>",
+   "published_at": "2026-12-11T10:00:00-06:00",
+   "variants": [
+    {
+     "id": 9004,
+     "title": "Default Title",
+     "price": "12.00",
+     "sku": ""
+    }
+   ],
+   "options": [
+    {
+     "name": "Title",
+     "values": [
+      "Default Title"
+     ]
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": 7005,
+   "title": "Ninja Foodi pressure cooker and air fryer",
+   "handle": "ninja-foodi-pressure-cooker-and-air-fryer",
+   "vendor": "Ninja",
+   "product_type": "",
+   "body_html": "<p>Model OP301, 6.5 quart, black. Comes with the rack.</p>",
+   "published_at": "2026-12-18T10:00:00-06:00",
+   "variants": [
+    {
+     "id": 9005,
+     "title": "Default Title",
+     "price": "75.00",
+     "sku": ""
+    }
+   ],
+   "options": [
+    {
+     "name": "Title",
+     "values": [
+      "Default Title"
+     ]
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": 7006,
+   "title": "Linen curtains, set of two",
+   "handle": "linen-curtains-set-of-two",
+   "vendor": "",
+   "product_type": "",
+   "body_html": "<p>Off-white, 84 inches long, rod pocket.</p>",
+   "published_at": "2026-12-05T10:00:00-06:00",
+   "variants": [
+    {
+     "id": 9006,
+     "title": "Default Title",
+     "price": "30.00",
+     "sku": ""
+    }
+   ],
+   "options": [
+    {
+     "name": "Title",
+     "values": [
+      "Default Title"
+     ]
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": 7007,
+   "title": "Cipton kids bike helmet with lights",
+   "handle": "cipton-kids-bike-helmet-with-lights",
+   "vendor": "Cipton",
+   "product_type": "",
+   "body_html": "<p>White, size small, light strip works. Label inside says CPSK300CC.</p>",
+   "published_at": "2026-12-15T10:00:00-06:00",
+   "variants": [
+    {
+     "id": 9007,
+     "title": "Default Title",
+     "price": "18.00",
+     "sku": ""
+    }
+   ],
+   "options": [
+    {
+     "name": "Title",
+     "values": [
+      "Default Title"
+     ]
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": 7008,
+   "title": "Kids' rain boots, size 11",
+   "handle": "kids-rain-boots-size-11",
+   "vendor": "",
+   "product_type": "",
+   "body_html": "<p>Yellow rubber boots with handles.</p>",
+   "published_at": "2026-12-01T10:00:00-06:00",
+   "variants": [
+    {
+     "id": 9008,
+     "title": "Default Title",
+     "price": "9.00",
+     "sku": ""
+    }
+   ],
+   "options": [
+    {
+     "name": "Title",
+     "values": [
+      "Default Title"
+     ]
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": 7009,
+   "title": "IKEA LETTAN mirror",
+   "handle": "ikea-lettan-mirror",
+   "vendor": "IKEA",
+   "product_type": "",
+   "body_html": "<p>Frameless wall mirror, 23 inches wide. Hangs either way.</p>",
+   "published_at": "2026-12-12T10:00:00-06:00",
+   "variants": [
+    {
+     "id": 9009,
+     "title": "Default Title",
+     "price": "25.00",
+     "sku": ""
+    }
+   ],
+   "options": [
+    {
+     "name": "Title",
+     "values": [
+      "Default Title"
+     ]
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": 7010,
+   "title": "Table lamp with pleated shade",
+   "handle": "table-lamp-with-pleated-shade",
+   "vendor": "",
+   "product_type": "",
+   "body_html": "<p>Brass base, bulb included.</p>",
+   "published_at": "2026-11-30T10:00:00-06:00",
+   "variants": [
+    {
+     "id": 9010,
+     "title": "Default Title",
+     "price": "28.00",
+     "sku": ""
+    }
+   ],
+   "options": [
+    {
+     "name": "Title",
+     "values": [
+      "Default Title"
+     ]
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": 7011,
+   "title": "Scotch thermal laminator TL901X",
+   "handle": "scotch-thermal-laminator-tl901x",
+   "vendor": "Scotch",
+   "product_type": "",
+   "body_html": "<p>Two roller laminator, 9 inch, with ten pouches.</p>",
+   "published_at": "2026-12-09T10:00:00-06:00",
+   "variants": [
+    {
+     "id": 9011,
+     "title": "Default Title",
+     "price": "20.00",
+     "sku": ""
+    }
+   ],
+   "options": [
+    {
+     "name": "Title",
+     "values": [
+      "Default Title"
+     ]
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": 7012,
+   "title": "Kidsview baby bouncer",
+   "handle": "kidsview-baby-bouncer",
+   "vendor": "Kidsview",
+   "product_type": "",
+   "body_html": "<p>Khaki seat, toy bar with animals. Folds for storage.</p>",
+   "published_at": "2026-12-19T10:00:00-06:00",
+   "variants": [
+    {
+     "id": 9012,
+     "title": "Default Title",
+     "price": "32.00",
+     "sku": ""
+    }
+   ],
+   "options": [
+    {
+     "name": "Title",
+     "values": [
+      "Default Title"
+     ]
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": 7013,
+   "title": "Enamel stockpot with lid",
+   "handle": "enamel-stockpot-with-lid",
+   "vendor": "",
+   "product_type": "",
+   "body_html": "<p>White with a blue rim, holds about 8 quarts.</p>",
+   "published_at": "2026-12-03T10:00:00-06:00",
+   "variants": [
+    {
+     "id": 9013,
+     "title": "Default Title",
+     "price": "24.00",
+     "sku": ""
+    }
+   ],
+   "options": [
+    {
+     "name": "Title",
+     "values": [
+      "Default Title"
+     ]
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": 7014,
+   "title": "Stanley Switchback travel mug, 16 oz",
+   "handle": "stanley-switchback-travel-mug-16-oz",
+   "vendor": "Stanley",
+   "product_type": "",
+   "body_html": "<p>Green, steel, lid included. No leaks that we found.</p>",
+   "published_at": "2026-12-17T10:00:00-06:00",
+   "variants": [
+    {
+     "id": 9014,
+     "title": "Default Title",
+     "price": "15.00",
+     "sku": ""
+    }
+   ],
+   "options": [
+    {
+     "name": "Title",
+     "values": [
+      "Default Title"
+     ]
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": 7015,
+   "title": "Picture books, box of six",
+   "handle": "picture-books-box-of-six",
+   "vendor": "",
+   "product_type": "",
+   "body_html": "<p>Board books and paperbacks for ages 2 to 5.</p>",
+   "published_at": "2026-12-08T10:00:00-06:00",
+   "variants": [
+    {
+     "id": 9015,
+     "title": "Default Title",
+     "price": "12.00",
+     "sku": ""
+    }
+   ],
+   "options": [
+    {
+     "name": "Title",
+     "values": [
+      "Default Title"
+     ]
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": 7016,
+   "title": "Papablic bedside sleeper",
+   "handle": "papablic-bedside-sleeper",
+   "vendor": "Papablic",
+   "product_type": "",
+   "body_html": "<p>Gray, stars and moon print inside. Tag under the mattress pad reads PAPA03001AI.</p>",
+   "published_at": "2026-12-21T10:00:00-06:00",
+   "variants": [
+    {
+     "id": 9016,
+     "title": "Default Title",
+     "price": "85.00",
+     "sku": ""
+    }
+   ],
+   "options": [
+    {
+     "name": "Title",
+     "values": [
+      "Default Title"
+     ]
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": 7017,
+   "title": "Wool picnic blanket",
+   "handle": "wool-picnic-blanket",
+   "vendor": "",
+   "product_type": "",
+   "body_html": "<p>Plaid, waterproof back, carry strap.</p>",
+   "published_at": "2026-12-04T10:00:00-06:00",
+   "variants": [
+    {
+     "id": 9017,
+     "title": "Default Title",
+     "price": "26.00",
+     "sku": ""
+    }
+   ],
+   "options": [
+    {
+     "name": "Title",
+     "values": [
+      "Default Title"
+     ]
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": 7018,
+   "title": "Stanley classic vacuum bottle, 1.1 quart",
+   "handle": "stanley-classic-vacuum-bottle-1-1-quart",
+   "vendor": "Stanley",
+   "product_type": "",
+   "body_html": "<p>Hammered green, cup lid, holds heat well.</p>",
+   "published_at": "2026-12-10T10:00:00-06:00",
+   "variants": [
+    {
+     "id": 9018,
+     "title": "Default Title",
+     "price": "20.00",
+     "sku": ""
+    }
+   ],
+   "options": [
+    {
+     "name": "Title",
+     "values": [
+      "Default Title"
+     ]
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": 7019,
+   "title": "DREO ceramic space heater with remote",
+   "handle": "dreo-ceramic-space-heater-with-remote",
+   "vendor": "DREO",
+   "product_type": "",
+   "body_html": "<p>Black tower, model DR-HSH015. Works on both settings.</p>",
+   "published_at": "2026-12-22T10:00:00-06:00",
+   "variants": [
+    {
+     "id": 9019,
+     "title": "Default Title",
+     "price": "45.00",
+     "sku": ""
+    }
+   ],
+   "options": [
+    {
+     "name": "Title",
+     "values": [
+      "Default Title"
+     ]
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": 7020,
+   "title": "Bar stool, oak",
+   "handle": "bar-stool-oak",
+   "vendor": "",
+   "product_type": "",
+   "body_html": "<p>30 inch seat height. Solid, one scuff.</p>",
+   "published_at": "2026-11-26T10:00:00-06:00",
+   "variants": [
+    {
+     "id": 9020,
+     "title": "Default Title",
+     "price": "40.00",
+     "sku": ""
+    }
+   ],
+   "options": [
+    {
+     "name": "Title",
+     "values": [
+      "Default Title"
+     ]
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": 7021,
+   "title": "Bissell Steam Shot handheld steamer",
+   "handle": "bissell-steam-shot-handheld-steamer",
+   "vendor": "Bissell",
+   "product_type": "",
+   "body_html": "<p>With two brushes and a measuring cup.</p>",
+   "published_at": "2026-12-16T10:00:00-06:00",
+   "variants": [
+    {
+     "id": 9021,
+     "title": "Default Title",
+     "price": "16.00",
+     "sku": ""
+    }
+   ],
+   "options": [
+    {
+     "name": "Title",
+     "values": [
+      "Default Title"
+     ]
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": 7022,
+   "title": "Fisher-Price stacking rings",
+   "handle": "fisher-price-stacking-rings",
+   "vendor": "Fisher-Price",
+   "product_type": "",
+   "body_html": "<p>The classic five rings on a rocking base. All rings here.</p>",
+   "published_at": "2026-12-06T10:00:00-06:00",
+   "variants": [
+    {
+     "id": 9022,
+     "title": "Default Title",
+     "price": "5.00",
+     "sku": ""
+    }
+   ],
+   "options": [
+    {
+     "name": "Title",
+     "values": [
+      "Default Title"
+     ]
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": 7023,
+   "title": "Board game, all pieces counted",
+   "handle": "board-game-all-pieces-counted",
+   "vendor": "",
+   "product_type": "",
+   "body_html": "<p>For two to four players. Box corner is taped.</p>",
+   "published_at": "2026-12-07T10:00:00-06:00",
+   "variants": [
+    {
+     "id": 9023,
+     "title": "Default Title",
+     "price": "11.00",
+     "sku": ""
+    }
+   ],
+   "options": [
+    {
+     "name": "Title",
+     "values": [
+      "Default Title"
+     ]
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": 7024,
+   "title": "Nutribullet 900 blender",
+   "handle": "nutribullet-900-blender",
+   "vendor": "Nutribullet",
+   "product_type": "",
+   "body_html": "<p>900 watt base, champagne color, two cups and an extractor blade.</p>",
+   "published_at": "2026-12-14T10:00:00-06:00",
+   "variants": [
+    {
+     "id": 9024,
+     "title": "Default Title",
+     "price": "38.00",
+     "sku": ""
+    }
+   ],
+   "options": [
+    {
+     "name": "Title",
+     "values": [
+      "Default Title"
+     ]
+    }
+   ],
+   "images": []
+  }
+ ]
+}
