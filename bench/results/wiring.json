@@ -1,0 +1,2128 @@
+{
+ "summary": {
+  "part": "wiring",
+  "ran": "2026-12-24T20:41:37.584Z",
+  "real": 20,
+  "nearMisses": 20,
+  "rightRecallInFinderFive": 20,
+  "agent": {
+   "found": 20,
+   "wrong": 1,
+   "wrongOnReal": 0,
+   "pull": 4
+  },
+  "nameMatchingBestCutoff": {
+   "t": 0.5457673648420587,
+   "found": 18,
+   "wrong": 1
+  },
+  "barcode": {
+   "found": 0,
+   "wrong": 0
+  },
+  "usd": 0.1253,
+  "verdict": "wiring only"
+ },
+ "cases": [
+  {
+   "key": "56c0fa6efc7754ce",
+   "product": "Kate and Laurel Astora and Valenti Mirrors",
+   "real": true,
+   "us": [
+    "23764"
+   ],
+   "candidates": [
+    "23764",
+    "24327",
+    "25005",
+    "23159",
+    "24024"
+   ],
+   "rightInFive": true,
+   "picked": "23764",
+   "answer": "pull",
+   "rule": "Two separate facts match: brand and name.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Kate and Laurel-branded Astora Capsule",
+     "recall_words": "Kate and Laurel-branded Astora Capsule"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Valenti Short Wood Arch mirrors",
+     "recall_words": "Valenti Short Wood Arch mirrors"
+    },
+    {
+     "kind": "look",
+     "listing_words": "walnut or natural finishes",
+     "recall_words": "walnut or natural finishes"
+    }
+   ],
+   "differences": [],
+   "lookFor": "Kate and Laurel-branded Astora Capsule and Valenti Short Wood Arch mirrors",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Kate and Laurel-branded Astora Capsule",
+      "recall_words": "Kate and Laurel-branded Astora Capsule"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Valenti Short Wood Arch mirrors",
+      "recall_words": "Valenti Short Wood Arch mirrors"
+     },
+     {
+      "kind": "look",
+      "listing_words": "walnut or natural finishes",
+      "recall_words": "walnut or natural finishes"
+     }
+    ],
+    "covers": "every_unit",
+    "look_for": ""
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "Kate and Laurel-branded Astora Capsule and Valenti Short Wood Arch mirrors"
+   },
+   "name": {
+    "id": "23764",
+    "score": 0.9042638413876667
+   },
+   "bar": ""
+  },
+  {
+   "key": "56c0fa6efc7754ce",
+   "product": "Kate and Laurel Astora and Valenti Mirrors",
+   "real": false,
+   "us": [
+    "23764"
+   ],
+   "candidates": [
+    "24327",
+    "25005",
+    "23159",
+    "24024",
+    "24308"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   },
+   "name": {
+    "id": "23159",
+    "score": 0.16463790876529888
+   },
+   "bar": ""
+  },
+  {
+   "key": "c9cc1be0cf7746fa",
+   "product": "The Good and the Beautiful Math 1 and Math 3 Boxes with metallic whiteboards",
+   "real": true,
+   "us": [
+    "23762"
+   ],
+   "candidates": [
+    "23762",
+    "25111",
+    "24254",
+    "24275",
+    "26591"
+   ],
+   "rightInFive": true,
+   "picked": "23762",
+   "answer": "pull",
+   "rule": "Two separate facts match: brand and name.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "The Good and the Beautiful",
+     "recall_words": "The Good and the Beautiful"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Math 1 and Math 3 Boxes with metallic whiteboards",
+     "recall_words": "Math 1 and Math 3 boxes with metallic whiteboards"
+    },
+    {
+     "kind": "look",
+     "listing_words": "lids with attached metallic whiteboards",
+     "recall_words": "lids with attached metallic whiteboards"
+    }
+   ],
+   "differences": [],
+   "lookFor": "labeled Math 1 or Math 3 on the lids, bottom, left side and right side",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "The Good and the Beautiful",
+      "recall_words": "The Good and the Beautiful"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Math 1 and Math 3 Boxes with metallic whiteboards",
+      "recall_words": "Math 1 and Math 3 boxes with metallic whiteboards"
+     },
+     {
+      "kind": "look",
+      "listing_words": "lids with attached metallic whiteboards",
+      "recall_words": "lids with attached metallic whiteboards"
+     }
+    ],
+    "covers": "every_unit",
+    "look_for": "labeled Math 1 or Math 3 on the lids, bottom, left side and right side"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "labeled Math 1 or Math 3 on the lids, bottom, left side and right side"
+   },
+   "name": {
+    "id": "23762",
+    "score": 1
+   },
+   "bar": ""
+  },
+  {
+   "key": "c9cc1be0cf7746fa",
+   "product": "The Good and the Beautiful Math 1 and Math 3 Boxes with metallic whiteboards",
+   "real": false,
+   "us": [
+    "23762"
+   ],
+   "candidates": [
+    "25111",
+    "24254",
+    "24275",
+    "26591",
+    "27141"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   },
+   "name": {
+    "id": "25111",
+    "score": 0.15814702118781357
+   },
+   "bar": ""
+  },
+  {
+   "key": "0ade08f122ae4a4c",
+   "product": "Sauder, and Sauder Beginnings, tip-over restraint straps sold with Dressers, and 4-Drawer Chests",
+   "real": true,
+   "us": [
+    "25146"
+   ],
+   "candidates": [
+    "25146",
+    "25231",
+    "26446",
+    "26663",
+    "25094"
+   ],
+   "rightInFive": true,
+   "picked": "25146",
+   "answer": "check",
+   "rule": "Only one matching fact, and pulling an item takes two.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Sauder Beginnings",
+     "recall_words": "Sauder Beginnings"
+    }
+   ],
+   "differences": [],
+   "lookFor": "date of manufacture sticker on the back of the unit",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Sauder Beginnings",
+      "recall_words": "Sauder Beginnings"
+     },
+     {
+      "kind": "name",
+      "listing_words": "tip-over restraint straps",
+      "recall_words": "tip-over restraint straps"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "date of manufacture sticker on the back of the unit"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "date of manufacture sticker on the back of the unit"
+   },
+   "name": {
+    "id": "25146",
+    "score": 0.8623474643967286
+   },
+   "bar": ""
+  },
+  {
+   "key": "0ade08f122ae4a4c",
+   "product": "Sauder, and Sauder Beginnings, tip-over restraint straps sold with Dressers, and 4-Drawer Chests",
+   "real": false,
+   "us": [
+    "25146"
+   ],
+   "candidates": [
+    "25231",
+    "26446",
+    "26663",
+    "25094",
+    "26540"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   },
+   "name": {
+    "id": "26446",
+    "score": 0.4098261651460625
+   },
+   "bar": ""
+  },
+  {
+   "key": "556f15ba10c37b3b",
+   "product": "Gossamer Pro AGX+ Bicycle Crankset Model CK-6037",
+   "real": true,
+   "us": [
+    "24203"
+   ],
+   "candidates": [
+    "24203",
+    "23294",
+    "27126",
+    "23757",
+    "26180"
+   ],
+   "rightInFive": true,
+   "picked": "24203",
+   "answer": "check",
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "Model CK-6037",
+     "recall_words": "model CK-6037"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Gossamer Pro AGX+",
+     "recall_words": "Full Speed Ahead's Gossamer Pro AGX+"
+    },
+    {
+     "kind": "look",
+     "listing_words": "This crankset is black",
+     "recall_words": "\"FSA Gossamer Pro\" is etched on the front of the crankarm"
+    }
+   ],
+   "differences": [],
+   "lookFor": "model and serial numbers can be found on the back of the bicycle's crankarm, next to the pedal threads. Only serial numbers beginning with B1, B2 or B3",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Gossamer Pro AGX+",
+      "recall_words": "Full Speed Ahead's Gossamer Pro AGX+"
+     },
+     {
+      "kind": "code",
+      "listing_words": "Model CK-6037",
+      "recall_words": "model CK-6037"
+     },
+     {
+      "kind": "look",
+      "listing_words": "This crankset is black",
+      "recall_words": "\"FSA Gossamer Pro\" is etched on the front of the crankarm"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "model and serial numbers can be found on the back of the bicycle's crankarm, next to the pedal threads. Only serial numbers beginning with B1, B2 or B3"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "Only serial numbers beginning with B1, B2 or B3"
+   },
+   "name": {
+    "id": "24203",
+    "score": 0.6219435649914796
+   },
+   "bar": ""
+  },
+  {
+   "key": "556f15ba10c37b3b",
+   "product": "Gossamer Pro AGX+ Bicycle Crankset Model CK-6037",
+   "real": false,
+   "us": [
+    "24203"
+   ],
+   "candidates": [
+    "23294",
+    "27126",
+    "23757",
+    "26180",
+    "26236"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   },
+   "name": {
+    "id": "23294",
+    "score": 0.15199855059516418
+   },
+   "bar": ""
+  },
+  {
+   "key": "6935afebfdee5417",
+   "product": "Steamfast, Sharper Image and Vornado Brand Handheld Garment Steamers",
+   "real": true,
+   "us": [
+    "24109"
+   ],
+   "candidates": [
+    "24109",
+    "24050",
+    "27082",
+    "23189",
+    "26142"
+   ],
+   "rightInFive": true,
+   "picked": "24109",
+   "answer": "pull",
+   "rule": "Two separate facts match: code and brand.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "Steamfast model numbers SF-425",
+     "recall_words": "Steamfast model numbers SF-425"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Steamfast, Sharper Image and Vornado Brand Handheld Garment Steamers",
+     "recall_words": "Steamfast, Vornado and Sharper Image-branded handheld garment steamers"
+    },
+    {
+     "kind": "look",
+     "listing_words": "sage green",
+     "recall_words": "sage green"
+    }
+   ],
+   "differences": [],
+   "lookFor": "on a label located on the bottom of the steamer. The model number also appears on the label.",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Steamfast, Sharper Image and Vornado Brand Handheld Garment Steamers",
+      "recall_words": "Steamfast, Vornado and Sharper Image-branded handheld garment steamers"
+     },
+     {
+      "kind": "name",
+      "listing_words": "handheld garment steamers",
+      "recall_words": "handheld garment steamers"
+     },
+     {
+      "kind": "code",
+      "listing_words": "Steamfast model numbers SF-425",
+      "recall_words": "Steamfast model numbers SF-425"
+     },
+     {
+      "kind": "code",
+      "listing_words": "Vornado model number VS-410",
+      "recall_words": "Vornado model number VS-410"
+     },
+     {
+      "kind": "look",
+      "listing_words": "sage green",
+      "recall_words": "sage green"
+     }
+    ],
+    "covers": "every_unit",
+    "look_for": "on a label located on the bottom of the steamer. The model number also appears on the label."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "The model number also appears on the label."
+   },
+   "name": {
+    "id": "24109",
+    "score": 0.8700041373117212
+   },
+   "bar": ""
+  },
+  {
+   "key": "6935afebfdee5417",
+   "product": "Steamfast, Sharper Image and Vornado Brand Handheld Garment Steamers",
+   "real": false,
+   "us": [
+    "24109"
+   ],
+   "candidates": [
+    "24050",
+    "27082",
+    "23189",
+    "26142",
+    "25389"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   },
+   "name": {
+    "id": "23189",
+    "score": 0.3116703162830269
+   },
+   "bar": ""
+  },
+  {
+   "key": "fbc62eb6258fdace",
+   "product": "Home Design, Inc. Low Profile Beds",
+   "real": true,
+   "us": [
+    "24084"
+   ],
+   "candidates": [
+    "24084",
+    "24372",
+    "27116",
+    "24078",
+    "25053"
+   ],
+   "rightInFive": true,
+   "picked": "24084",
+   "answer": "check",
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Home Design, Inc.",
+     "recall_words": "Home Design"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Tufted Upholstered Low Profile Standard Beds",
+     "recall_words": "Tufted Upholstered Low Profile Standard Beds"
+    }
+   ],
+   "differences": [],
+   "lookFor": "law label on the back of the headboard",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Home Design, Inc.",
+      "recall_words": "Home Design"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Tufted Upholstered Low Profile Standard Beds",
+      "recall_words": "Tufted Upholstered Low Profile Standard Beds"
+     },
+     {
+      "kind": "code",
+      "listing_words": "Aadvik Tufted Upholstered Low Profile Standard Beds. 80002",
+      "recall_words": "Part number 80002 Tufted Upholstered Low Profile Standard Beds"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "law label on the back of the headboard"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "The part number is provided in the installation manual and was printed on the packaging."
+   },
+   "name": {
+    "id": "24084",
+    "score": 0.7551996052955738
+   },
+   "bar": ""
+  },
+  {
+   "key": "fbc62eb6258fdace",
+   "product": "Home Design, Inc. Low Profile Beds",
+   "real": false,
+   "us": [
+    "24084"
+   ],
+   "candidates": [
+    "24372",
+    "27116",
+    "24078",
+    "25053",
+    "26077"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   },
+   "name": {
+    "id": "25053",
+    "score": 0.18441864176340425
+   },
+   "bar": ""
+  },
+  {
+   "key": "59b95117b4a4a078",
+   "product": "Certain 2023 Versions of Slide & Seek Ball Run with Wooden Knobs sold as part of The Babbler Play Kit by Lovevery",
+   "real": true,
+   "us": [
+    "24098"
+   ],
+   "candidates": [
+    "24098",
+    "23742",
+    "24369",
+    "26414",
+    "27142"
+   ],
+   "rightInFive": true,
+   "picked": "24098",
+   "answer": "check",
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Lovevery",
+     "recall_words": "Lovevery's"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Slide & Seek Ball Run",
+     "recall_words": "Slide & Seek Ball Runs"
+    },
+    {
+     "kind": "look",
+     "listing_words": "wooden knob on the door",
+     "recall_words": "wooden knob on the door"
+    }
+   ],
+   "differences": [],
+   "lookFor": "do not have a Lovevery logo engraved on the bottom, and do not have a green sticker on the inside wall of the door with the wooden knob",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Lovevery",
+      "recall_words": "Lovevery's"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Slide & Seek Ball Run",
+      "recall_words": "Slide & Seek Ball Runs"
+     },
+     {
+      "kind": "look",
+      "listing_words": "wooden knob on the door",
+      "recall_words": "wooden knob on the door"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "do not have a Lovevery logo engraved on the bottom, and do not have a green sticker on the inside wall of the door with the wooden knob"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "do not have a Lovevery logo engraved on the bottom, and do not have a green sticker on the inside wall of the door with the wooden knob"
+   },
+   "name": {
+    "id": "24098",
+    "score": 0.7807326600882862
+   },
+   "bar": ""
+  },
+  {
+   "key": "59b95117b4a4a078",
+   "product": "Certain 2023 Versions of Slide & Seek Ball Run with Wooden Knobs sold as part of The Babbler Play Kit by Lovevery",
+   "real": false,
+   "us": [
+    "24098"
+   ],
+   "candidates": [
+    "23742",
+    "24369",
+    "26414",
+    "27142",
+    "23258"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   },
+   "name": {
+    "id": "27066",
+    "score": 0.16791255762746365
+   },
+   "bar": ""
+  },
+  {
+   "key": "e635e93ae1f4b8fc",
+   "product": "3M™ PELTOR™ X4 Series Earmuffs",
+   "real": true,
+   "us": [
+    "24205"
+   ],
+   "candidates": [
+    "24205",
+    "25159",
+    "25124",
+    "25157",
+    "24735"
+   ],
+   "rightInFive": true,
+   "picked": "24205",
+   "answer": "check",
+   "rule": "Only one matching fact, and pulling an item takes two.",
+   "facts": [
+    {
+     "kind": "name",
+     "listing_words": "X4 Series Earmuffs",
+     "recall_words": "X4 series earmuffs"
+    }
+   ],
+   "differences": [],
+   "lookFor": "manufactured from March 2020 through September 2022",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "3M™ PELTOR™",
+      "recall_words": "3M PELTOR"
+     },
+     {
+      "kind": "name",
+      "listing_words": "X4 Series Earmuffs",
+      "recall_words": "X4 series earmuffs"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "3M PELTOR is stamped on the outside of the earcups. The date of manufacture in MM/YYYY format"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "manufactured from March 2020 through September 2022"
+   },
+   "name": {
+    "id": "24205",
+    "score": 0.8394500650979159
+   },
+   "bar": ""
+  },
+  {
+   "key": "e635e93ae1f4b8fc",
+   "product": "3M™ PELTOR™ X4 Series Earmuffs",
+   "real": false,
+   "us": [
+    "24205"
+   ],
+   "candidates": [
+    "25159",
+    "25124",
+    "25157",
+    "24735",
+    "24743"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   },
+   "name": {
+    "id": "25441",
+    "score": 0.07285986742589844
+   },
+   "bar": ""
+  },
+  {
+   "key": "5a34257ebcd9d858",
+   "product": "KLIM Backcountry Probe A300",
+   "real": true,
+   "us": [
+    "23125"
+   ],
+   "candidates": [
+    "23125",
+    "23755",
+    "26789",
+    "26069",
+    "25051"
+   ],
+   "rightInFive": true,
+   "picked": "23125",
+   "answer": "check",
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "KLIM",
+     "recall_words": "KLIM logo"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Backcountry Probe A300",
+     "recall_words": "Backcountry Probes A300"
+    }
+   ],
+   "differences": [],
+   "lookFor": "lot number PO2761 is located near the tip of the probes",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "KLIM",
+      "recall_words": "KLIM logo"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Backcountry Probe A300",
+      "recall_words": "Backcountry Probes A300"
+     },
+     {
+      "kind": "code",
+      "listing_words": "PO2761",
+      "recall_words": "lot number PO2761"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "lot number PO2761 near the tip of the probes"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "lot number PO2761 is located near the tip of the probes"
+   },
+   "name": {
+    "id": "23125",
+    "score": 1.0000000000000002
+   },
+   "bar": ""
+  },
+  {
+   "key": "5a34257ebcd9d858",
+   "product": "KLIM Backcountry Probe A300",
+   "real": false,
+   "us": [
+    "23125"
+   ],
+   "candidates": [
+    "23755",
+    "26789",
+    "26069",
+    "25051",
+    "25183"
+   ],
+   "rightInFive": false,
+   "picked": "23755",
+   "answer": "none",
+   "rule": "No matching fact could be found word for word on both sides.",
+   "facts": [],
+   "differences": [
+    {
+     "kind": "brand",
+     "listing_words": "KLIM",
+     "recall_words": "Ski-Doo",
+     "why": "The listing and the notice name different makers."
+    },
+    {
+     "kind": "product",
+     "listing_words": "Backcountry Probe A300",
+     "recall_words": "Ski-Doo snowmobiles",
+     "why": "The listed item is a probe, while the recall covers snowmobiles, and the shared word Backcountry does not make them the same."
+    }
+   ],
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "KLIM",
+      "recall_words": "Ski-Doo"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": ""
+   },
+   "doubted": {
+    "differences": [
+     {
+      "kind": "brand",
+      "listing_words": "KLIM",
+      "recall_words": "Ski-Doo",
+      "why": "The listing and the notice name different makers."
+     },
+     {
+      "kind": "product",
+      "listing_words": "Backcountry Probe A300",
+      "recall_words": "Ski-Doo snowmobiles",
+      "why": "The listed item is a probe, while the recall covers snowmobiles, and the shared word Backcountry does not make them the same."
+     }
+    ],
+    "same_product": "no",
+    "look_for": "Ski-Doo and the model name are printed on the side panels"
+   },
+   "name": {
+    "id": "",
+    "score": 0
+   },
+   "bar": ""
+  },
+  {
+   "key": "a26eb7a27c1be51d",
+   "product": "Certain Pirelli 28-622 P ZERO TM Race TLR bicycle tires",
+   "real": true,
+   "us": [
+    "23276"
+   ],
+   "candidates": [
+    "23276",
+    "24105",
+    "24075",
+    "23169",
+    "27107"
+   ],
+   "rightInFive": true,
+   "picked": "23276",
+   "answer": "check",
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "496N",
+     "recall_words": "496N"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Pirelli 28-622",
+     "recall_words": "Pirelli P ZERO Race TLR"
+    },
+    {
+     "kind": "name",
+     "listing_words": "P ZERO TM Race TLR",
+     "recall_words": "P ZERO TM Race TLR"
+    },
+    {
+     "kind": "look",
+     "listing_words": "28-622 (700x28c)",
+     "recall_words": "size 28-622"
+    }
+   ],
+   "differences": [],
+   "lookFor": "model name, model number, tire ID and production date code can all be found on the sidewalls",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Pirelli 28-622",
+      "recall_words": "Pirelli P ZERO Race TLR"
+     },
+     {
+      "kind": "name",
+      "listing_words": "P ZERO TM Race TLR",
+      "recall_words": "P ZERO TM Race TLR"
+     },
+     {
+      "kind": "code",
+      "listing_words": "496N",
+      "recall_words": "496N"
+     },
+     {
+      "kind": "code",
+      "listing_words": "843L",
+      "recall_words": "843L"
+     },
+     {
+      "kind": "look",
+      "listing_words": "28-622 (700x28c)",
+      "recall_words": "size 28-622"
+     },
+     {
+      "kind": "look",
+      "listing_words": "black rubber bicycle tires",
+      "recall_words": "The tires are black"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "model name, model number, tire ID and production date code can all be found on the sidewalls"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "model name, model number, tire ID and production date code can all be found on the sidewalls"
+   },
+   "name": {
+    "id": "23276",
+    "score": 0.7497703763680291
+   },
+   "bar": ""
+  },
+  {
+   "key": "a26eb7a27c1be51d",
+   "product": "Certain Pirelli 28-622 P ZERO TM Race TLR bicycle tires",
+   "real": false,
+   "us": [
+    "23276"
+   ],
+   "candidates": [
+    "24105",
+    "24075",
+    "23169",
+    "27107",
+    "26152"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   },
+   "name": {
+    "id": "24105",
+    "score": 0.21319281891722575
+   },
+   "bar": ""
+  },
+  {
+   "key": "54f9bb8cd087ca4d",
+   "product": "Select Bestway, Intex and Polygroup Above-Ground Pools (48-Inches and Taller)",
+   "real": true,
+   "us": [
+    "25393"
+   ],
+   "candidates": [
+    "25393",
+    "27123",
+    "26162",
+    "26308",
+    "26163"
+   ],
+   "rightInFive": true,
+   "picked": "25393",
+   "answer": "check",
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Bestway",
+     "recall_words": "Bestway"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Summer Waves",
+     "recall_words": "Summer Waves"
+    },
+    {
+     "kind": "look",
+     "listing_words": "compression straps running on the outside",
+     "recall_words": "compression straps running on the outside"
+    }
+   ],
+   "differences": [],
+   "lookFor": "The pool brand names and model numbers are printed on the pool liner on the outside of the pool.",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Bestway",
+      "recall_words": "Bestway"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Power Steel",
+      "recall_words": "Power Steel"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Summer Waves",
+      "recall_words": "Summer Waves"
+     },
+     {
+      "kind": "look",
+      "listing_words": "compression straps running on the outside",
+      "recall_words": "compression straps running on the outside"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "The pool brand names and model numbers are printed on the pool liner on the outside of the pool."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "brand names and model numbers are printed on the pool liner on the outside of the pool"
+   },
+   "name": {
+    "id": "25393",
+    "score": 0.6803475732131834
+   },
+   "bar": ""
+  },
+  {
+   "key": "54f9bb8cd087ca4d",
+   "product": "Select Bestway, Intex and Polygroup Above-Ground Pools (48-Inches and Taller)",
+   "real": false,
+   "us": [
+    "25393"
+   ],
+   "candidates": [
+    "27123",
+    "26162",
+    "26308",
+    "26163",
+    "26227"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": "the brand and model are printed on the pool liner on the outside of the pool"
+   },
+   "name": {
+    "id": "26163",
+    "score": 0.4992913002593963
+   },
+   "bar": ""
+  },
+  {
+   "key": "0c7c6f7986bbe73c",
+   "product": "Rollers Tile for PlayTab Modular Activity Board",
+   "real": true,
+   "us": [
+    "25281"
+   ],
+   "candidates": [
+    "25281",
+    "26780",
+    "26579",
+    "25216",
+    "26086"
+   ],
+   "rightInFive": true,
+   "picked": "25281",
+   "answer": "check",
+   "rule": "Only one matching fact, and pulling an item takes two.",
+   "facts": [
+    {
+     "kind": "name",
+     "listing_words": "Rollers Tile for PlayTab Modular Activity Board",
+     "recall_words": "PlayTab Rollers Tile Toys"
+    },
+    {
+     "kind": "look",
+     "listing_words": "blue, red, and green roller",
+     "recall_words": "blue, red and green rubberized and textured rollers"
+    }
+   ],
+   "differences": [],
+   "lookFor": "blue, red and green rubberized and textured rollers",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "name",
+      "listing_words": "Rollers Tile for PlayTab Modular Activity Board",
+      "recall_words": "PlayTab Rollers Tile Toys"
+     },
+     {
+      "kind": "look",
+      "listing_words": "blue, red, and green roller",
+      "recall_words": "blue, red and green rubberized and textured rollers"
+     }
+    ],
+    "covers": "every_unit",
+    "look_for": ""
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "blue, red and green rubberized and textured rollers"
+   },
+   "name": {
+    "id": "25281",
+    "score": 0.9766794758451979
+   },
+   "bar": ""
+  },
+  {
+   "key": "0c7c6f7986bbe73c",
+   "product": "Rollers Tile for PlayTab Modular Activity Board",
+   "real": false,
+   "us": [
+    "25281"
+   ],
+   "candidates": [
+    "26780",
+    "26579",
+    "25216",
+    "26086",
+    "26256"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   },
+   "name": {
+    "id": "26780",
+    "score": 0.1816426747140151
+   },
+   "bar": ""
+  },
+  {
+   "key": "cab7c3a713c3c8e6",
+   "product": "Essential Values Golf Grip Solvent and Golf Grip kits",
+   "real": true,
+   "us": [
+    "24322"
+   ],
+   "candidates": [
+    "24322",
+    "24179",
+    "26243",
+    "25081",
+    "26229"
+   ],
+   "rightInFive": true,
+   "picked": "24322",
+   "answer": "check",
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Essential Values",
+     "recall_words": "Essential Values"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Golf Grip Solvent",
+     "recall_words": "GOLF GRIP SOLVENT"
+    }
+   ],
+   "differences": [],
+   "lookFor": "8-ounce white bottle with a blue label",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Essential Values",
+      "recall_words": "Essential Values"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Golf Grip Solvent",
+      "recall_words": "GOLF GRIP SOLVENT"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "8-ounce white bottle with a blue label"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "GOLF GRIP SOLVENT, RE-GRIPPING SOLUTION, UNIVERSAL APPLICATION"
+   },
+   "name": {
+    "id": "24322",
+    "score": 0.7810441197194175
+   },
+   "bar": ""
+  },
+  {
+   "key": "cab7c3a713c3c8e6",
+   "product": "Essential Values Golf Grip Solvent and Golf Grip kits",
+   "real": false,
+   "us": [
+    "24322"
+   ],
+   "candidates": [
+    "24179",
+    "26243",
+    "25081",
+    "26229",
+    "23296"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   },
+   "name": {
+    "id": "25321",
+    "score": 0.19962851622679428
+   },
+   "bar": ""
+  },
+  {
+   "key": "cfe9dd0e5b9b1a77",
+   "product": "ÅSKSTORM 40W USB charger dark grey NA",
+   "real": true,
+   "us": [
+    "24125"
+   ],
+   "candidates": [
+    "24125",
+    "26373",
+    "25449",
+    "26670",
+    "24344"
+   ],
+   "rightInFive": true,
+   "picked": "24125",
+   "answer": "pull",
+   "rule": "Two separate facts match: code and brand and name.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "ICPSW5-40-1",
+     "recall_words": "ICPSW5-40-1"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "ÅSKSTORM",
+     "recall_words": "IKEA ÅSKSTORM"
+    },
+    {
+     "kind": "name",
+     "listing_words": "40W USB charger",
+     "recall_words": "40W USB Chargers"
+    }
+   ],
+   "differences": [],
+   "lookFor": "Model number ICPSW5-40-1 is printed on the label on the back side",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "ÅSKSTORM",
+      "recall_words": "IKEA ÅSKSTORM"
+     },
+     {
+      "kind": "name",
+      "listing_words": "40W USB charger",
+      "recall_words": "40W USB Chargers"
+     },
+     {
+      "kind": "code",
+      "listing_words": "ICPSW5-40-1",
+      "recall_words": "ICPSW5-40-1"
+     },
+     {
+      "kind": "look",
+      "listing_words": "dark grey",
+      "recall_words": "gray USB charger"
+     }
+    ],
+    "covers": "every_unit",
+    "look_for": "Model number ICPSW5-40-1 is printed on the label on the back side"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "Model number ICPSW5-40-1 is printed on the label on the back side"
+   },
+   "name": {
+    "id": "24125",
+    "score": 0.7810852077019518
+   },
+   "bar": ""
+  },
+  {
+   "key": "cfe9dd0e5b9b1a77",
+   "product": "ÅSKSTORM 40W USB charger dark grey NA",
+   "real": false,
+   "us": [
+    "24125"
+   ],
+   "candidates": [
+    "26373",
+    "25449",
+    "26670",
+    "24344",
+    "26179"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   },
+   "name": {
+    "id": "26373",
+    "score": 0.1585792378596722
+   },
+   "bar": ""
+  },
+  {
+   "key": "06d49131e1be3b5b",
+   "product": "RockShox ZEB Ultimate, ZEB Ultimate Flight Attendant, ZEB Select+, and ZEB Select forks",
+   "real": true,
+   "us": [
+    "27132"
+   ],
+   "candidates": [
+    "27132",
+    "26696",
+    "23286",
+    "26089",
+    "26221"
+   ],
+   "rightInFive": true,
+   "picked": "27132",
+   "answer": "check",
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "RockShox ZEB Ultimate",
+     "recall_words": "RockShox ZEB Ultimate"
+    },
+    {
+     "kind": "name",
+     "listing_words": "ZEB Ultimate Flight Attendant",
+     "recall_words": "ZEB Ultimate Flight Attendant"
+    },
+    {
+     "kind": "look",
+     "listing_words": "red or black lower leg colours",
+     "recall_words": "come in red or black"
+    }
+   ],
+   "differences": [],
+   "lookFor": "The serial number is located on the back of the fork crown",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "RockShox ZEB Ultimate",
+      "recall_words": "RockShox ZEB Ultimate"
+     },
+     {
+      "kind": "name",
+      "listing_words": "ZEB Ultimate Flight Attendant",
+      "recall_words": "ZEB Ultimate Flight Attendant"
+     },
+     {
+      "kind": "code",
+      "listing_words": "07T6XXXXXXXX to 42T6XXXXXXXX",
+      "recall_words": "07T6 to 42T6"
+     },
+     {
+      "kind": "look",
+      "listing_words": "red or black lower leg colours",
+      "recall_words": "come in red or black"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "The serial number is located on the back of the fork crown"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "Only forks with serial number ranging between 07T6 to 42T6 are part of this recall. The serial number is located on the back of the fork crown."
+   },
+   "name": {
+    "id": "27132",
+    "score": 0.5457673648420587
+   },
+   "bar": ""
+  },
+  {
+   "key": "06d49131e1be3b5b",
+   "product": "RockShox ZEB Ultimate, ZEB Ultimate Flight Attendant, ZEB Select+, and ZEB Select forks",
+   "real": false,
+   "us": [
+    "27132"
+   ],
+   "candidates": [
+    "26696",
+    "23286",
+    "26089",
+    "26221",
+    "26431"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   },
+   "name": {
+    "id": "26221",
+    "score": 0.14709641845626434
+   },
+   "bar": ""
+  },
+  {
+   "key": "05a1df849b17012f",
+   "product": "Fabuloso Multi-Purpose Cleaner - Lavender Scent, 1.65L",
+   "real": true,
+   "us": [
+    "23115"
+   ],
+   "candidates": [
+    "23115",
+    "26741",
+    "26470",
+    "25007",
+    "25472"
+   ],
+   "rightInFive": true,
+   "picked": "23115",
+   "answer": "check",
+   "rule": "Only one matching fact, and pulling an item takes two.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Fabuloso Multi-Purpose Cleaner",
+     "recall_words": "Fabuloso Multi-Purpose Cleaner"
+    },
+    {
+     "kind": "look",
+     "listing_words": "Lavender Scent",
+     "recall_words": "Lavender Scent"
+    }
+   ],
+   "differences": [],
+   "lookFor": "The lot code is located on the back of the bottle above the label",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Fabuloso Multi-Purpose Cleaner",
+      "recall_words": "Fabuloso Multi-Purpose Cleaner"
+     },
+     {
+      "kind": "look",
+      "listing_words": "Lavender Scent",
+      "recall_words": "Lavender Scent"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "The lot code is located on the back of the bottle above the label"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "The first 8 digits of the lot code of the recalled products are 2348US78 through 2365US78 and 3001US78 through 3023US78."
+   },
+   "name": {
+    "id": "23115",
+    "score": 0.4198153428302461
+   },
+   "bar": ""
+  },
+  {
+   "key": "05a1df849b17012f",
+   "product": "Fabuloso Multi-Purpose Cleaner - Lavender Scent, 1.65L",
+   "real": false,
+   "us": [
+    "23115"
+   ],
+   "candidates": [
+    "26741",
+    "26470",
+    "25007",
+    "25472",
+    "23230"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   },
+   "name": {
+    "id": "26470",
+    "score": 0.3386086659167475
+   },
+   "bar": ""
+  },
+  {
+   "key": "d8a331abee93c346",
+   "product": "Prestige Solo, Prestige Excellence, and Aerco Esteem Condensing Gas Boilers",
+   "real": true,
+   "us": [
+    "25157"
+   ],
+   "candidates": [
+    "25157",
+    "23738",
+    "27051",
+    "24018",
+    "25326"
+   ],
+   "rightInFive": true,
+   "picked": "25157",
+   "answer": "check",
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "PA110",
+     "recall_words": "PA110"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Prestige",
+     "recall_words": "Prestige"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Prestige Solo PA Series",
+     "recall_words": "Prestige Solo PA Series"
+    },
+    {
+     "kind": "look",
+     "listing_words": "white metal box",
+     "recall_words": "white metal box"
+    }
+   ],
+   "differences": [],
+   "lookFor": "Boiler Rating Label located on the white front panel",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Prestige",
+      "recall_words": "Prestige"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Prestige Solo PA Series",
+      "recall_words": "Prestige Solo PA Series"
+     },
+     {
+      "kind": "code",
+      "listing_words": "PA110",
+      "recall_words": "PA110"
+     },
+     {
+      "kind": "look",
+      "listing_words": "white metal box",
+      "recall_words": "white metal box"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "Boiler Rating Label located on the white front panel"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "Boiler Rating Label located on the white front panel, on a panel on the right hand side of the boiler, or behind the boiler front door"
+   },
+   "name": {
+    "id": "25157",
+    "score": 0.9344274458009854
+   },
+   "bar": ""
+  },
+  {
+   "key": "d8a331abee93c346",
+   "product": "Prestige Solo, Prestige Excellence, and Aerco Esteem Condensing Gas Boilers",
+   "real": false,
+   "us": [
+    "25157"
+   ],
+   "candidates": [
+    "23738",
+    "27051",
+    "24018",
+    "25326",
+    "24161"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   },
+   "name": {
+    "id": "24018",
+    "score": 0.21999629701845216
+   },
+   "bar": ""
+  },
+  {
+   "key": "dcb50062dd83904d",
+   "product": "Wild Country Superlight Rocks",
+   "real": true,
+   "us": [
+    "23247"
+   ],
+   "candidates": [
+    "23247",
+    "24259",
+    "23088",
+    "27021",
+    "23792"
+   ],
+   "rightInFive": true,
+   "picked": "23247",
+   "answer": "check",
+   "rule": "Only one matching fact, and pulling an item takes two.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Wild Country Superlight Rocks",
+     "recall_words": "Wild Country brand Superlight Rocks"
+    }
+   ],
+   "differences": [],
+   "lookFor": "The brand name, product name, and batch code are located on the swage on the chock.",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Wild Country Superlight Rocks",
+      "recall_words": "Wild Country brand Superlight Rocks"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Superlight Rocks",
+      "recall_words": "Superlight Rocks"
+     },
+     {
+      "kind": "code",
+      "listing_words": "40-RSL",
+      "recall_words": "model number 40-RSL"
+     },
+     {
+      "kind": "code",
+      "listing_words": "40-RSLSET",
+      "recall_words": "model number 40-RSLSET"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "The brand name, product name, and batch code are located on the swage on the chock."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "The brand name, product name, and batch code are located on the swage on the chock."
+   },
+   "name": {
+    "id": "23247",
+    "score": 0.6774038525068743
+   },
+   "bar": ""
+  },
+  {
+   "key": "dcb50062dd83904d",
+   "product": "Wild Country Superlight Rocks",
+   "real": false,
+   "us": [
+    "23247"
+   ],
+   "candidates": [
+    "24259",
+    "23088",
+    "27021",
+    "23792",
+    "24208"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   },
+   "name": {
+    "id": "24259",
+    "score": 0.34384239726231347
+   },
+   "bar": ""
+  },
+  {
+   "key": "ebd3242e87df447d",
+   "product": "Kid Casters Children’s Fishing Rod",
+   "real": true,
+   "us": [
+    "23184"
+   ],
+   "candidates": [
+    "23184",
+    "24096",
+    "26176",
+    "25324",
+    "26272"
+   ],
+   "rightInFive": true,
+   "picked": "23184",
+   "answer": "check",
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "KCBSNTWB34",
+     "recall_words": "KCBSNTWB34"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Kid Casters",
+     "recall_words": "Kid Casters"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Children’s Fishing Rod",
+     "recall_words": "Children's Fishing Rods"
+    }
+   ],
+   "differences": [],
+   "lookFor": "The model numbers and date codes can be found on the fishing rod.",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Kid Casters",
+      "recall_words": "Kid Casters"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Children’s Fishing Rod",
+      "recall_words": "Children's Fishing Rods"
+     },
+     {
+      "kind": "code",
+      "listing_words": "KCBSNTWB34",
+      "recall_words": "KCBSNTWB34"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "The model numbers and date codes can be found on the fishing rod."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "The model numbers and date codes can be found on the fishing rod."
+   },
+   "name": {
+    "id": "23184",
+    "score": 0.632055272994755
+   },
+   "bar": ""
+  },
+  {
+   "key": "ebd3242e87df447d",
+   "product": "Kid Casters Children’s Fishing Rod",
+   "real": false,
+   "us": [
+    "23184"
+   ],
+   "candidates": [
+    "24096",
+    "26176",
+    "25324",
+    "26272",
+    "23175"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   },
+   "name": {
+    "id": "26272",
+    "score": 0.2807761177868628
+   },
+   "bar": ""
+  },
+  {
+   "key": "6d4a971359ee0859",
+   "product": "Motorcycle by KTM",
+   "real": true,
+   "us": [
+    "26710"
+   ],
+   "candidates": [
+    "26710",
+    "25283",
+    "24288",
+    "23240",
+    "25144"
+   ],
+   "rightInFive": true,
+   "picked": "26710",
+   "answer": "check",
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "HUSQVARNA",
+     "recall_words": "Husqvarna Models"
+    },
+    {
+     "kind": "name",
+     "listing_words": "FE 450",
+     "recall_words": "2023 FE 450"
+    }
+   ],
+   "differences": [],
+   "lookFor": "The VIN and number are located on the right side of the steering head.",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "HUSQVARNA",
+      "recall_words": "Husqvarna Models"
+     },
+     {
+      "kind": "brand",
+      "listing_words": "GASGAS",
+      "recall_words": "Model Year GASGAS Model"
+     },
+     {
+      "kind": "name",
+      "listing_words": "FE 450",
+      "recall_words": "2023 FE 450"
+     },
+     {
+      "kind": "name",
+      "listing_words": "EX 250F",
+      "recall_words": "2023 EX 250F"
+     },
+     {
+      "kind": "code",
+      "listing_words": "TE300",
+      "recall_words": "2023 TE 300"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "The VIN and number are located on the right side of the steering head."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "The VIN and number are located on the right side of the steering head."
+   },
+   "name": {
+    "id": "25283",
+    "score": 0.8848399959834501
+   },
+   "bar": ""
+  },
+  {
+   "key": "6d4a971359ee0859",
+   "product": "Motorcycle by KTM",
+   "real": false,
+   "us": [
+    "26710"
+   ],
+   "candidates": [
+    "25283",
+    "24288",
+    "23240",
+    "25144",
+    "27107"
+   ],
+   "rightInFive": false,
+   "picked": "25283",
+   "answer": "check",
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "HUSQVARNA | TE300",
+     "recall_words": "Husqvarna Models"
+    },
+    {
+     "kind": "name",
+     "listing_words": "GASGAS | EX 250F",
+     "recall_words": "2023 EX 250F BT"
+    }
+   ],
+   "differences": [],
+   "lookFor": "The VIN number is located on the right side of the steering head. The following model numbers and model names are located on the rear fender or rear side panel.",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "HUSQVARNA | TE300",
+      "recall_words": "Husqvarna Models"
+     },
+     {
+      "kind": "brand",
+      "listing_words": "GASGAS | EC 250",
+      "recall_words": "GASGAS Models"
+     },
+     {
+      "kind": "name",
+      "listing_words": "GASGAS | EX 250F",
+      "recall_words": "2023 EX 250F BT"
+     },
+     {
+      "kind": "code",
+      "listing_words": "EX 250F",
+      "recall_words": "2023 EX 250F BT"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "The VIN number is located on the right side of the steering head. The following model numbers and model names are located on the rear fender or rear side panel."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "letter N in the 10th position of the vehicle identification number (VIN)"
+   },
+   "name": {
+    "id": "25283",
+    "score": 0.8848399959834501
+   },
+   "bar": ""
+  }
+ ]
+}

@@ -17,7 +17,9 @@ export function provenFacts(l: Listing, r: Recall, facts: Fact[], rarity: Rarity
   for (const f of [...facts].sort((a, b) => order[a.kind] - order[b.kind])) {
     if (kept.some((k) => k.kind === f.kind) || !quoted(f.listing_words, mine) || !quoted(f.recall_words, theirs)) continue;
     // A word used for one fact cannot be used again for another, so one lucky word is never two facts.
-    const other = new Set(words(f.recall_words)), both = [...new Set(words(f.listing_words))].filter((w) => other.has(w) && !spent.has(w));
+    const other = new Set(words(f.recall_words)); let both = [...new Set(words(f.listing_words))].filter((w) => other.has(w) && !spent.has(w));
+    // "Wild Country Superlight Rocks" quoted as the brand: only the words the shop itself gives as the brand count for it.
+    if (f.kind === "brand" && l.brand) { const b = new Set(words(l.brand)); both = both.filter((w) => b.has(w)); }
     const ok =
       f.kind === "code" ? sharedCode(f, l, r)
       : f.kind === "brand" ? both.length > 0 && both.join("").length >= 2 && both.some((w) => rarity.recallsWith(w) <= BRAND)
@@ -30,11 +32,12 @@ export function provenFacts(l: Listing, r: Recall, facts: Fact[], rarity: Rarity
   return kept;
 }
 
+/** The same code must stand in both quotes. A year or a bare size is not a code. */
 function sharedCode(f: Fact, l: Listing, r: Recall): boolean {
-  const a = code(f.listing_words), b = code(f.recall_words);
-  if (a.length < 4 || !/\d/.test(a) || a !== b) return false;
-  return !/^(19|20)\d\d$/.test(a) && (r.upcs.includes(a) || r.codes.some((c) => code(c) === a) || l.codes.some((c) => code(c) === a) || /[a-z]/.test(a));
+  const known = new Set([...r.codes, ...r.upcs, ...l.codes].map(code)), theirs = new Set(codesIn(f.recall_words));
+  return codesIn(f.listing_words).some((c) => theirs.has(c) && (known.has(c) || /[a-z]/.test(c)));
 }
+const codesIn = (s: string) => [s, ...s.split(/[\s,;:()"\u201c\u201d]+/)].map(code).filter((c) => c.length >= 4 && c.length <= 30 && /\d/.test(c) && !/^(19|20)\d\d$/.test(c) && !/^\d+(inch|in|mm|cm|ml|oz|lb|mg|volt|watt|w|v|piece|pc|ft)s?$/.test(c));
 
 /** Keep only the differences whose two quotes are both real and really differ. */
 export function provenDifferences(l: Listing, r: Recall, differences: Difference[]): Difference[] {
