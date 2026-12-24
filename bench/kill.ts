@@ -1,4 +1,4 @@
-// The kill test, exactly as bench/KILL_TEST.md says. Usage: node --env-file=.env.local bench/kill.ts wiring|kill
+// The kill test (bench/KILL_TEST.md) and its one retest (bench/RETEST.md). Usage: node --env-file=.env.local bench/kill.ts wiring|kill|retest
 import { mkdirSync, existsSync, readFileSync, writeFileSync } from "node:fs";
 import { doubt, readDoubted } from "../agent/doubter.ts";
 import { examine, readExamined } from "../agent/examiner.ts";
@@ -10,12 +10,15 @@ import type { Doubted, Examined, Listing, Recall } from "../agent/types.ts";
 import { barcode, Names } from "./names.ts";
 import type { Notice } from "./split.ts";
 
-const part = process.argv[2] ?? "wiring";
+const part = process.argv[2] ?? "wiring", file = `bench/results/${part}.json`;
+if (part !== "wiring" && existsSync(file)) throw new Error("this test has already been run; one run counts");
 const { recalls } = JSON.parse(readFileSync("data/recalls.json", "utf8")) as { recalls: Recall[] };
 const { notices } = JSON.parse(readFileSync("bench/notices.json", "utf8")) as { notices: Notice[] };
 const split = JSON.parse(readFileSync("bench/split.json", "utf8"));
+const retest = JSON.parse(readFileSync("bench/retest.json", "utf8"));
 const get = (k: string) => notices.find((n) => n.key === k)!;
 const cases = part === "wiring" ? split.wiring.flatMap((k: string) => [{ n: get(k), real: true }, { n: get(k), real: false }])
+  : part === "retest" ? [...retest.real.map((k: string) => ({ n: get(k), real: true })), ...retest.nearMiss.map((c: { key: string }) => ({ n: get(c.key), real: false }))]
   : [...split.kill.real.map((k: string) => ({ n: get(k), real: true })), ...split.kill.nearMiss.map((k: string) => ({ n: get(k), real: false }))];
 
 const finder = new Finder(recalls), names = new Names(recalls), ask = claude(); let usd = 0;
@@ -37,10 +40,12 @@ const real = out.filter((c) => c.real), near = out.filter((c) => !c.real), said 
 const agent = { found: real.filter((c) => said(c) && c.us.includes(c.picked)).length, wrong: near.filter(said).length, wrongOnReal: real.filter((c) => said(c) && !c.us.includes(c.picked)).length, pull: out.filter((c) => c.answer === "pull").length };
 const cuts = [...new Set(out.map((c) => c.name.score))].map((t) => ({ t, found: real.filter((c) => c.name.score >= t && c.us.includes(c.name.id)).length, wrong: near.filter((c) => c.name.score >= t).length })).sort((a, b) => b.found - b.wrong - (a.found - a.wrong) || a.wrong - b.wrong);
 const bars = { found: real.filter((c) => c.us.includes(c.bar)).length, wrong: near.filter((c) => c.bar).length };
-const verdict = part !== "kill" ? "wiring only" : agent.found < 32 ? "DEAD: found too few" : agent.wrong > 4 ? "DEAD: too many wrong accusations" : cuts[0].found - cuts[0].wrong >= agent.found - agent.wrong ? "DEAD: name matching does as well" : "ALIVE";
-const summary = { part, ran: new Date().toISOString(), real: real.length, nearMisses: near.length, rightRecallInFinderFive: real.filter((c) => c.rightInFive).length, agent, nameMatchingBestCutoff: cuts[0], barcode: bars, usd: Math.round(usd * 1e4) / 1e4, verdict };
+// In the retest name matching uses the cut-off the first run fixed, not one picked on these cases.
+const fixed = part === "retest" ? JSON.parse(readFileSync("bench/results/kill.json", "utf8")).summary.nameMatchingBestCutoff.t as number : undefined;
+const atFixed = fixed === undefined ? undefined : { t: fixed, found: real.filter((c) => c.name.score >= fixed && c.us.includes(c.name.id)).length, wrong: near.filter((c) => c.name.score >= fixed).length };
+const split2 = (cs: typeof out) => ({ pull: cs.filter((c) => c.answer === "pull").length, check: cs.filter((c) => c.answer === "check").length });
+const verdict = part === "retest" ? (agent.found < 32 ? "FAIL: found too few" : agent.wrong > 4 ? "FAIL: too many wrong accusations" : "PASS") : part !== "kill" ? "wiring only" : agent.found < 32 ? "DEAD: found too few" : agent.wrong > 4 ? "DEAD: too many wrong accusations" : cuts[0].found - cuts[0].wrong >= agent.found - agent.wrong ? "DEAD: name matching does as well" : "ALIVE";
+const summary = { part, ran: new Date().toISOString(), real: real.length, nearMisses: near.length, rightRecallInFinderFive: real.filter((c) => c.rightInFive).length, agent, ...(atFixed ? { answersOnReal: split2(real), answersOnNearMisses: split2(near), nameMatchingFirstRunCutoff: atFixed } : { nameMatchingBestCutoff: cuts[0] }), barcode: bars, usd: Math.round(usd * 1e4) / 1e4, verdict };
 mkdirSync("bench/results", { recursive: true });
-const file = `bench/results/${part}.json`;
-if (part === "kill" && existsSync(file)) throw new Error("the kill test has already been run; one run counts");
 writeFileSync(file, JSON.stringify({ summary, cases: out }, null, 1));
 console.log(JSON.stringify(summary, null, 1));

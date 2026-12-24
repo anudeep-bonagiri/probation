@@ -1,0 +1,1060 @@
+{
+ "rule": "Finds: the first 40 held-out notices in hash order, now retired. Near misses: those 40, then the first test's 40 finds, in hash order, keeping the first 40 that have another recall of the same brand or kind once their own is hidden and that no other US recall covers.",
+ "real": [
+  "3f0b9b49e9d39ab7",
+  "56370d241c855ef9",
+  "d467e7c260f137df",
+  "8249b23c840588bd",
+  "c7de247e92aaadd1",
+  "5ff4ba069f004ebb",
+  "adfd29efe47ecf81",
+  "db8bacf38183fe8d",
+  "cf0eddb46dd41e09",
+  "5fda8382432a303d",
+  "40f121dcfe710eb5",
+  "f3f9ad550ac6d322",
+  "8b1b94a7f7b7e233",
+  "1a1349603f105700",
+  "e07dcde169e583cd",
+  "db33afaeb625747d",
+  "6a890885999e0b2c",
+  "f159bd9fbbce28bf",
+  "30ac5ec0f92133e6",
+  "4f4870d1709ae18e",
+  "abdd663a95e0cf33",
+  "c582762d1e200614",
+  "53d46798021166f3",
+  "7cbea81480240e11",
+  "8ee4f0fa0b73cf88",
+  "233c36e5db4bc09f",
+  "2621835a9e5315e4",
+  "99094685d654f3ee",
+  "8e53ccb0d2ada764",
+  "df0bd918ea772410",
+  "92f56e168e03479b",
+  "336a6174e46e6a11",
+  "772bccd822a6a2bd",
+  "ff382265817affec",
+  "b4b430e7885e7cf4",
+  "960bf755b46157c6",
+  "6bb3c2c5a6b623c1",
+  "3eb03c6877d7ebe1",
+  "193810ad3d150b82",
+  "004262f83c68dad7"
+ ],
+ "nearMiss": [
+  {
+   "key": "3f0b9b49e9d39ab7",
+   "product": "NordicTrack iSelect Voice-controlled Adjustable Dumbbells with model number NTSAW23020",
+   "from": "retired from the held-out part",
+   "hidden": [
+    "24102"
+   ],
+   "brandSearch": "nordictrack|iselect|ifit",
+   "brandHits": [
+    "26025 NordicTrack Model NTRW19147 Rowing Machine",
+    "24310 ProForm Rapid Strike 50 LB Adjustable Dumbbell Sets"
+   ],
+   "typeSearch": "dumbbell",
+   "typeHits": 5,
+   "typeHitsFirst": [
+    "26486 Amazon Basics 55 Lbs. Adjustable Dumbbells",
+    "26431 FitRx SmartBell Quick-Select 5-52.5lbs Adjustable Dumbbells",
+    "25311 BowFlex 552, 52.5 LB Adjustable Dumbbells and BowFlex 1090, 90 LB Adjustable Dumbbells",
+    "25184 FitRx SmartBell XL Quick-Select 10-90 lbs. Adjustable Dumbbells",
+    "24351 Dumbbell toy sold with Baby Biceps Gift Set"
+   ],
+   "check": "The other NordicTrack recall is a rowing machine. The same maker's ProForm Rapid Strike dumbbells are another brand and model. The other dumbbells are other makers."
+  },
+  {
+   "key": "d467e7c260f137df",
+   "product": "IKEA 365+ VÄRDEFULL Garlic press",
+   "from": "retired from the held-out part",
+   "hidden": [
+    "25420"
+   ],
+   "brandSearch": "ikea",
+   "brandHits": [
+    "27071 X-VESOLJE Nursing Pillows",
+    "24344 VARMFRONT Power Banks",
+    "24125 ÅSKSTORM 40W USB Chargers",
+    "24024 IKEA LETTAN Mirrors",
+    "23175 BLÅVINGAD fishing games",
+    "23159 IKEA LETTAN Mirrors",
+    "23118 IKEA ODGER Swivel Chairs, Anthracite"
+   ],
+   "typeSearch": "garlic",
+   "typeHits": 0,
+   "typeHitsFirst": [],
+   "check": "The other IKEA recalls are power banks, chargers, mirrors, a fishing game and a chair. No other garlic press."
+  },
+  {
+   "key": "8249b23c840588bd",
+   "product": "Petzl SIMBA CLIMBING, SIMBA PARK SWAN EASYFIT STEEL and SWAN EASYFIT STAINLESS harnesses",
+   "from": "retired from the held-out part",
+   "hidden": [
+    "26487"
+   ],
+   "brandSearch": "petzl",
+   "brandHits": [
+    "26488 Petzl ASTRO BOD FAST, ASTRO SIT FAST and CANYON GUIDE harnesses",
+    "26347 Nomic and Ergonomic Ice Climbing Axes",
+    "24358 Petzl GYM, PANDION and PANJI climbing harnesses"
+   ],
+   "typeSearch": "harness",
+   "typeHits": 1,
+   "typeHitsFirst": [
+    "25181 BD Vision Climbing Harness"
+   ],
+   "check": "The other Petzl harness recalls cover ASTRO, CANYON GUIDE, GYM, PANDION and PANJI. None covers SIMBA or SWAN."
+  },
+  {
+   "key": "c7de247e92aaadd1",
+   "product": "HEAD Alpine Ski Boots",
+   "from": "retired from the held-out part",
+   "hidden": [
+    "26395"
+   ],
+   "brandSearch": "\\bhead\\b.{0,20}(ski|boot|alpine)|head usa|head sport",
+   "brandHits": [],
+   "typeSearch": "ski boot",
+   "typeHits": 2,
+   "typeHitsFirst": [
+    "24191 Fischer RC4 Junior Ski Boots",
+    "23131 F1 LT and F1 GT Ski Boots"
+   ],
+   "check": "No other HEAD recall. The other ski boots are Fischer and SCARPA."
+  },
+  {
+   "key": "5ff4ba069f004ebb",
+   "product": "RYOBI branded 40V cordless 24” hedge trimmer",
+   "from": "retired from the held-out part",
+   "hidden": [
+    "25334"
+   ],
+   "brandSearch": "ryobi",
+   "brandHits": [
+    "25452 RYOBI Electric Pressure Washers",
+    "25127 RYOBI 40-Volt Brushless 21\" Cordless Walk-Behind Mowers"
+   ],
+   "typeSearch": "hedge trimmer",
+   "typeHits": 1,
+   "typeHitsFirst": [
+    "23212 EGO Power+ Model HT2410 Cordless Brushless Hedge Trimmers"
+   ],
+   "check": "The other RYOBI recalls are pressure washers and mowers. The other hedge trimmer is EGO."
+  },
+  {
+   "key": "adfd29efe47ecf81",
+   "product": "SKIMS Children's Fleece Sleep Set",
+   "from": "retired from the held-out part",
+   "hidden": [
+    "24216"
+   ],
+   "brandSearch": "skims",
+   "brandHits": [],
+   "typeSearch": "fleece|sleep set",
+   "typeHits": 0,
+   "typeHitsFirst": [],
+   "check": "No other SKIMS recall."
+  },
+  {
+   "key": "cf0eddb46dd41e09",
+   "product": "SRAM 12-speed Shift Brake Levers",
+   "from": "retired from the held-out part",
+   "hidden": [
+    "24103"
+   ],
+   "brandSearch": "sram",
+   "brandHits": [
+    "27132 SRAM Recalls RockShox ZEB Bicycle Forks Due to Risk of Serious Injury or Death from Crash and Fall Hazards"
+   ],
+   "typeSearch": "shift|brake lever",
+   "typeHits": 0,
+   "typeHitsFirst": [],
+   "check": "The other SRAM recall is RockShox forks. No other shift or brake lever."
+  },
+  {
+   "key": "40f121dcfe710eb5",
+   "product": "HotHands Rechargeable Hand Warmers",
+   "from": "retired from the held-out part",
+   "hidden": [
+    "27011"
+   ],
+   "brandSearch": "hothands|kobayashi",
+   "brandHits": [],
+   "typeSearch": "hand warmer",
+   "typeHits": 3,
+   "typeHitsFirst": [
+    "27153 CLAM Rechargeable Hand Warmers",
+    "27009 Gobi Heat Rechargeable Hand Warmers",
+    "26659 OCOOPA Rechargeable Hand Warmers"
+   ],
+   "check": "No other HotHands recall. The other hand warmers are CLAM, Gobi Heat and OCOOPA."
+  },
+  {
+   "key": "8b1b94a7f7b7e233",
+   "product": "Medline Adult Portable Bed Rails",
+   "from": "retired from the held-out part",
+   "hidden": [
+    "24248"
+   ],
+   "brandSearch": "medline",
+   "brandHits": [],
+   "typeSearch": "bed assist|bed rail",
+   "typeHits": 41,
+   "typeHitsFirst": [
+    "27104 HOMEAL Adult Portable Bed Rails",
+    "27106 Easymake Adult Portable Bed Rails",
+    "27099 Xentrawave XT016 and XT026 Adult Portable Bed Rails",
+    "27029 Xalirium Adult Portable Bed Rails",
+    "27014 Agrish Adult Portable Bed Rails, models 12014, AG-12011 and 12016",
+    "27005 LandTale Adult Portable Bed Rails",
+    "26733 Loyoda Adult Portable Bed Rails",
+    "26668 Liuqibax Adult Bed Rails",
+    "26630 MNIENT Adult Portable Bed Rails",
+    "26627 Noerishia Adult Portable Bed Rails",
+    "26608 Moodooy Adult Portable Bed Rails",
+    "26543 Hopelight Adult Portable Bed Rails",
+    "26551 Nimood Adult Portable Bed Rails",
+    "26468 Svnntaa Bed Rails",
+    "26449 Hepo Adult Portable Bed Rails"
+   ],
+   "check": "No other Medline recall. The other 41 bed rail recalls are other makers."
+  },
+  {
+   "key": "e07dcde169e583cd",
+   "product": "C.A.M.P. Nimbus Lock Carabiners",
+   "from": "retired from the held-out part",
+   "hidden": [
+    "25444"
+   ],
+   "brandSearch": "c\\.a\\.m\\.p|\\bcamp usa|nimbus",
+   "brandHits": [
+    "27070 X-Dream, X-Dream Total Dry, X-All Mountain Hammer and X-All Mountain Adze"
+   ],
+   "typeSearch": "carabiner",
+   "typeHits": 2,
+   "typeHitsFirst": [
+    "26373 Ocun Condor HMS Triple Locking Carabiners",
+    "25130 LoGest Climbing Ropes with Carabiners and LoGest Climbing Ropes with Heavy-Duty Metal Hooks"
+   ],
+   "check": "The other C.A.M.P. recall is ice axes. The other carabiners are Ocun and LoGest."
+  },
+  {
+   "key": "db33afaeb625747d",
+   "product": "Vesta Tankless Hot Water Heater",
+   "from": "retired from the held-out part",
+   "hidden": [
+    "26026"
+   ],
+   "brandSearch": "vesta|\\bvst\\b|\\bvrp\\b|\\bvrs\\b",
+   "brandHits": [],
+   "typeSearch": "water heater",
+   "typeHits": 1,
+   "typeHitsFirst": [
+    "24137 Camplux portable tankless water heaters"
+   ],
+   "check": "No other Vesta recall. The other tankless heater is Camplux."
+  },
+  {
+   "key": "6a890885999e0b2c",
+   "product": "Jeune French Contemporary Upholstered Panel Crib",
+   "from": "retired from the held-out part",
+   "hidden": [
+    "24331"
+   ],
+   "brandSearch": "jeune|\\brh\\b|restoration hardware",
+   "brandHits": [
+    "26177 48\" and 60\" Natural Antler Chandeliers",
+    "26023 Byron Emperador Tables and Byron Reeded Stone Tables and Desks"
+   ],
+   "typeSearch": "crib",
+   "typeHits": 29,
+   "typeHitsFirst": [
+    "26669 Voomf Play Yard and Crib Mattresses",
+    "26191 KEAWIS Crib Mattress",
+    "26169 SARO Braided Crib Bumpers",
+    "26132 Little Pea Shop Crib Bumpers",
+    "26069 Criblike aftermarket play yard and non-full sized crib mattresses",
+    "26052 Organic Cotton Pack N Play Mattress Dual-Sided Portable Baby Crib Pad",
+    "25473 LXDHSTRA Baby Loungers",
+    "25471 Youbeien Crib Mobiles",
+    "25384 AUGNORYE Padded Cushioned Crib Bumpers",
+    "25383 Braided crib bumpers",
+    "25379 Creekliybear \"Pack and Play\" Aftermarket Play Yard Mattresses",
+    "25172 Love Our Home Braided Crib Bumpers",
+    "25054 South Shore Cribs",
+    "25033 Baofali 4-in-1 Microfiber Crib Safety Bumpers",
+    "24246 Crib Bumpers"
+   ],
+   "check": "The other RH recalls are chandeliers and tables. No other Jeune crib."
+  },
+  {
+   "key": "53d46798021166f3",
+   "product": "Bio Ionic One Inch Long Barrel Curling Iron",
+   "from": "retired from the held-out part",
+   "hidden": [
+    "26046"
+   ],
+   "brandSearch": "bio ionic",
+   "brandHits": [],
+   "typeSearch": "curling",
+   "typeHits": 0,
+   "typeHitsFirst": [],
+   "check": "No other Bio Ionic recall and no other curling iron."
+  },
+  {
+   "key": "7cbea81480240e11",
+   "product": "Forney Industries 3/8 inch x 50-foot Pressure Washer Hose",
+   "from": "retired from the held-out part",
+   "hidden": [
+    "27143"
+   ],
+   "brandSearch": "forney",
+   "brandHits": [],
+   "typeSearch": "pressure washer hose|hose",
+   "typeHits": 3,
+   "typeHitsFirst": [
+    "25455 Makita Professional Cordless Grease Guns and Makita Grease Gun Hoses",
+    "25394 HydroTech 5/8-inch Expandable Burst-Proof Hoses",
+    "24043 Wet & Forget \"Xtreme Reach\" Outdoor Rapid Application Moss, Mold, Mildew & Algae Stain Remover with Hose End Nozzle"
+   ],
+   "check": "No other Forney recall. The other hoses are Makita, HydroTech and Wet & Forget."
+  },
+  {
+   "key": "8ee4f0fa0b73cf88",
+   "product": "Belkin Auto-Tracking Stand Pro",
+   "from": "retired from the held-out part",
+   "hidden": [
+    "26090"
+   ],
+   "brandSearch": "belkin",
+   "brandHits": [
+    "25061 Belkin BoostCharge Pro Fast Wireless Charger Power Banks 10K"
+   ],
+   "typeSearch": "tracking|charging stand",
+   "typeHits": 0,
+   "typeHitsFirst": [],
+   "check": "The other Belkin recall is a watch charger power bank, model BPD005. No other tracking stand."
+  },
+  {
+   "key": "233c36e5db4bc09f",
+   "product": "Various Grundens children’s rain jackets with drawstrings",
+   "from": "retired from the held-out part",
+   "hidden": [
+    "26053"
+   ],
+   "brandSearch": "grundens",
+   "brandHits": [],
+   "typeSearch": "rain jacket",
+   "typeHits": 0,
+   "typeHitsFirst": [],
+   "check": "No other Grundens recall and no other rain jacket."
+  },
+  {
+   "key": "2621835a9e5315e4",
+   "product": "FURminator deShedding Ultra Premium Dog Conditioner (1 Gallon)",
+   "from": "retired from the held-out part",
+   "hidden": [
+    "24257"
+   ],
+   "brandSearch": "furminator",
+   "brandHits": [],
+   "typeSearch": "conditioner",
+   "typeHits": 6,
+   "typeHitsFirst": [
+    "26776 Kühl® Q and Kühl® S Window Air Conditioners",
+    "26734 Amana Through the Wall (TTW) air conditioners or heat pumps",
+    "26581 Amana Window-Room-Air-Conditioners (WRAC) and Through the Wall (TTW) air conditioners or heat pumps",
+    "25320 U and U+ Window Air Conditioners",
+    "23779 Amana Packaged Terminal Air Conditioners/Heat Pumps (PTACs) equipped with \"DigiAir\" modules",
+    "23172 The Laundress Fabric Conditioners"
+   ],
+   "check": "No other FURminator recall. The other conditioners are air conditioners and a fabric conditioner."
+  },
+  {
+   "key": "99094685d654f3ee",
+   "product": "Boon Flair & Flair Elite High Chair",
+   "from": "retired from the held-out part",
+   "hidden": [
+    "23272"
+   ],
+   "brandSearch": "\\bboon\\b",
+   "brandHits": [
+    "26620 Boon PIVOT Collapsible Toddler Tower Kitchen Step Stools",
+    "26530 Boon NURSH 8 oz Reusable Baby Bottles"
+   ],
+   "typeSearch": "high ?chair",
+   "typeHits": 18,
+   "typeHitsFirst": [
+    "27112 Harppa 4-in-1 Convertible High Chairs",
+    "27040 Costway Convertible High Chairs",
+    "26638 CuddleCubs Creations Baby Highchair Teething Toy Sets",
+    "26290 High Chairs",
+    "26121 Baby High Chairs (convertible)",
+    "26061 Harppa 5-in-1 Convertible High Chairs for Babies and Toddlers",
+    "25706 Peg Perego Tatamia 3-in-1 Recliner, Swings and High Chairs",
+    "25336 Giraffe highchairs",
+    "25318 2-in-1 Funlio Convertible Baby High Chairs",
+    "25278 Boyro Baby Convertible High Chairs",
+    "25222 Babyjoy Convertible 6-in-1 High Chair Activity Centers",
+    "25206 HONEYJOY Convertible and Foldable High Chairs",
+    "25166 Babyjoy High Chairs",
+    "24362 MJKSARE High Chairs",
+    "24311 Lancaster Table & Seating Standard Height Plastic Restaurant High Chairs"
+   ],
+   "check": "The other Boon recalls are a step stool and baby bottles. The other high chairs are other makers."
+  },
+  {
+   "key": "8e53ccb0d2ada764",
+   "product": "Patagonia Infant Capilene Midweight Base Layer Set",
+   "from": "retired from the held-out part",
+   "hidden": [
+    "23138"
+   ],
+   "brandSearch": "patagonia",
+   "brandHits": [],
+   "typeSearch": "base layer",
+   "typeHits": 0,
+   "typeHitsFirst": [],
+   "check": "No other Patagonia recall and no other base layer."
+  },
+  {
+   "key": "df0bd918ea772410",
+   "product": "DeWalt 70,000-BTU Outdoor Portable Cordless Forced Air Propane Heater",
+   "from": "retired from the held-out part",
+   "hidden": [
+    "25203"
+   ],
+   "brandSearch": "dewalt",
+   "brandHits": [
+    "27141 DEWALT DWA11060 and DWA11080 10” Circular Saw Blades",
+    "25367 DEWALT® Grinder Flap Discs",
+    "24345 DeWALT Battery Push walk-behind mowers and DeWALT Battery Self-Propelled walk-behind mowers",
+    "23183 DeWALT, Stanley and Craftsman Fiberglass Sledgehammers"
+   ],
+   "typeSearch": "forced air|propane heater",
+   "typeHits": 0,
+   "typeHitsFirst": [],
+   "check": "The other DEWALT recalls are saw blades, grinder discs, mowers and sledgehammers. No other forced air heater."
+  },
+  {
+   "key": "92f56e168e03479b",
+   "product": "The Laundress fabric conditioners",
+   "from": "retired from the held-out part",
+   "hidden": [
+    "23172"
+   ],
+   "brandSearch": "laundress",
+   "brandHits": [],
+   "typeSearch": "fabric conditioner|laundry",
+   "typeHits": 2,
+   "typeHitsFirst": [
+    "24189 Tide Pods, Gain Flings, Ace Pods and Ariel Pods liquid laundry detergent packets packaged in flexible film bags. This recall announcement applies only to bags distributed in the United States.",
+    "23244 Frigidaire Gas Laundry Centers"
+   ],
+   "check": "No other recall from The Laundress and no other fabric conditioner in the feed since 2023."
+  },
+  {
+   "key": "336a6174e46e6a11",
+   "product": "Certain models of Cosori-branded Air Fryers",
+   "from": "retired from the held-out part",
+   "hidden": [
+    "23130"
+   ],
+   "brandSearch": "cosori",
+   "brandHits": [],
+   "typeSearch": "air fryer",
+   "typeHits": 4,
+   "typeHitsFirst": [
+    "27069 Gourmia Stainless Steel Digital 9 Slice Digital Air Fryer Ovens",
+    "24159 Air Fryers and Air Fryer Ovens",
+    "24051 PowerXL™ DUAF-10 and DUAF-005 Vortex Dual-Basket Air Fryers",
+    "23794 Secura Air Fryers"
+   ],
+   "check": "No other Cosori recall. The other air fryers are other makers."
+  },
+  {
+   "key": "772bccd822a6a2bd",
+   "product": "Best Lighting High Bay LED Light Fixtures",
+   "from": "retired from the held-out part",
+   "hidden": [
+    "24302"
+   ],
+   "brandSearch": "best lighting",
+   "brandHits": [],
+   "typeSearch": "high bay",
+   "typeHits": 3,
+   "typeHitsFirst": [
+    "26599 Metalux Optimized High Bay (OHB) LED Light Fixtures",
+    "26278 High Bay Linear LED light fixtures",
+    "25058 High Bay LED light fixtures"
+   ],
+   "check": "No other Best Lighting recall. The other high bay lights are Metalux, PQL and NetZero, with other model numbers."
+  },
+  {
+   "key": "b4b430e7885e7cf4",
+   "product": "Fisher & Paykel Branded 30”, 36” & 48” Freestanding Professional Gas Ranges with a gas oven",
+   "from": "retired from the held-out part",
+   "hidden": [
+    "26419"
+   ],
+   "brandSearch": "paykel",
+   "brandHits": [],
+   "typeSearch": "gas range",
+   "typeHits": 4,
+   "typeHitsFirst": [
+    "26606 Insignia Front Control Gas Ranges",
+    "26333 Frigidaire Gas Ranges",
+    "24028 ZLINE 30-inch, 36-inch and 48-inch RG gas ranges",
+    "23107 ZLINE 30-inch, 36-inch and 48-inch RG gas ranges"
+   ],
+   "check": "No other Fisher & Paykel recall. The other gas ranges are Insignia, Frigidaire and ZLINE."
+  },
+  {
+   "key": "960bf755b46157c6",
+   "product": "Hopper® M20 Soft Backpack Cooler, Hopper® M30 Soft Cooler, SideKick Dry® Gear Case",
+   "from": "retired from the held-out part",
+   "hidden": [
+    "23145"
+   ],
+   "brandSearch": "yeti",
+   "brandHits": [
+    "26712 Goal Zero YETI 3000X Portable Power Stations",
+    "24270 Yeti Link Expansion Modules and EC8 Cables"
+   ],
+   "typeSearch": "cooler",
+   "typeHits": 5,
+   "typeHitsFirst": [
+    "26554 Girls' Sleepshirt and Kids' Unisex Jogger Pajama Sets",
+    "26553 Arctic Zone Titan Pro Coolers",
+    "25253 Igloo 90 Qt. Flip & Tow Rolling Coolers",
+    "25136 Igloo 90 Qt. Flip & Tow Rolling Coolers",
+    "24146 EverFrost Battery Powered Coolers"
+   ],
+   "check": "The other recalls with the word YETI are Goal Zero power stations. The other coolers are Arctic Zone, Igloo and EverFrost."
+  },
+  {
+   "key": "6bb3c2c5a6b623c1",
+   "product": "Thule RideAlong Child Bike Seat",
+   "from": "retired from the held-out part",
+   "hidden": [
+    "24182"
+   ],
+   "brandSearch": "thule",
+   "brandHits": [],
+   "typeSearch": "bike seat|child seat|child bicycle seat",
+   "typeHits": 0,
+   "typeHitsFirst": [],
+   "check": "No other Thule recall and no other bike child seat."
+  },
+  {
+   "key": "3eb03c6877d7ebe1",
+   "product": "Maverick Coastal 60-Inch Outdoor Ceiling Fan",
+   "from": "retired from the held-out part",
+   "hidden": [
+    "24094"
+   ],
+   "brandSearch": "visual comfort|monte carlo|maverick",
+   "brandHits": [
+    "24735 Can-Am® Commander series, Defender series, Maverick Trail series equipped with an HD7 or 700 engines side-by-side vehicles (Model Year 2022 and 2023)",
+    "23723 Model Year 2023 Can-Am side-by-side vehicles"
+   ],
+   "typeSearch": "ceiling fan",
+   "typeHits": 1,
+   "typeHitsFirst": [
+    "26702 Hampton Bay Halwin 52-inch Indoor/Outdoor Ceiling Fans"
+   ],
+   "check": "The other recalls with the word Maverick are Can-Am vehicles. The other ceiling fan is Hampton Bay."
+  },
+  {
+   "key": "193810ad3d150b82",
+   "product": "Lexmark specialty printers",
+   "from": "retired from the held-out part",
+   "hidden": [
+    "25090"
+   ],
+   "brandSearch": "lexmark",
+   "brandHits": [
+    "23167 STYLR Hair Stylers"
+   ],
+   "typeSearch": "printer",
+   "typeHits": 1,
+   "typeHitsFirst": [
+    "24264 Bambu Lab A1 3D printers"
+   ],
+   "check": "No other Lexmark printer recall. The hit is a hair styler from Lexmark Ventures, another company. The other printer is a Bambu Lab 3D printer."
+  },
+  {
+   "key": "a233c392de14d9cc",
+   "product": "Window Opening Control Devices applied to Andersen 100 Series Casement Windows",
+   "from": "a find in the first test, never run as a near miss",
+   "hidden": [
+    "26306"
+   ],
+   "brandSearch": "andersen",
+   "brandHits": [],
+   "typeSearch": "window opening control",
+   "typeHits": 1,
+   "typeHitsFirst": [
+    "23722 1620 vinyl single-hung impact windows with window opening control devices"
+   ],
+   "check": "No other Andersen recall. The other window control recall is a vinyl window from another maker."
+  },
+  {
+   "key": "ba9ca50d1d50b5ad",
+   "product": "Belkin Boost Charge USB-C PD Power Bank 20K",
+   "from": "a find in the first test, never run as a near miss",
+   "hidden": [
+    "26090"
+   ],
+   "brandSearch": "belkin",
+   "brandHits": [
+    "25061 Belkin BoostCharge Pro Fast Wireless Charger Power Banks 10K"
+   ],
+   "typeSearch": "20k|bpb002",
+   "typeHits": 1,
+   "typeHitsFirst": [
+    "23147 Anker 535 Power Banks (PowerCore 20k)"
+   ],
+   "check": "The other Belkin recall is a 10K watch charger power bank, model BPD005, not the 20K BPB002."
+  },
+  {
+   "key": "1811938ea2c0fa49",
+   "product": "Char-Broil Digital Electric Smokers",
+   "from": "a find in the first test, never run as a near miss",
+   "hidden": [
+    "24116"
+   ],
+   "brandSearch": "char-?broil",
+   "brandHits": [
+    "26773 Charbroil Bistro Pro Electric Grills",
+    "25034 Wolf Dual Fuel ranges with infrared griddles"
+   ],
+   "typeSearch": "smoker",
+   "typeHits": 0,
+   "typeHitsFirst": [],
+   "check": "The other Char-Broil recall is an electric grill. No other smoker."
+  },
+  {
+   "key": "d4f434375d850cd0",
+   "product": "KidKraft Farm to Table Model Play Kitchen",
+   "from": "a find in the first test, never run as a near miss",
+   "hidden": [
+    "25415"
+   ],
+   "brandSearch": "kidkraft",
+   "brandHits": [],
+   "typeSearch": "kitchen",
+   "typeHits": 13,
+   "typeHitsFirst": [
+    "26655 Mangohood Direct Kids Kitchen Standing Towers, Model LT003",
+    "26658 Woodure Toddler Kitchen Step Stools",
+    "26628 SDADI Kitchen Step Stools, models LT01 and LT05",
+    "26620 Boon PIVOT Collapsible Toddler Tower Kitchen Step Stools",
+    "26537 Kitchen HQ Thermal Insulated Bowls with Detachable Hinged Lids",
+    "26490 Guidecraft Kitchen Helper Towers",
+    "25412 Cosco 2-Step Kitchen Stepper",
+    "25305 BASDEHEN Kitchen Faucets, model number CFDTTH-000-YGH",
+    "25306 KICIMPRO Kitchen Faucets, model number KM800-01-06BN",
+    "25307 VFAUOSIT Kitchen Faucets, model number 06BNV",
+    "25111 Greater Goods Digital Kitchen Scales",
+    "23199 Continental Cabinets and Hampton Bay Kitchen Wall Cabinets",
+    "23126 Paradise Grills First Generation Outdoor Kitchens"
+   ],
+   "check": "No other KidKraft recall and no other play kitchen."
+  },
+  {
+   "key": "9e8102c1ca580cf1",
+   "product": "Panasonic Flashxpress Toaster Oven, Model No. NB-G205S",
+   "from": "a find in the first test, never run as a near miss",
+   "hidden": [
+    "26618"
+   ],
+   "brandSearch": "panasonic",
+   "brandHits": [
+    "26510 VL2020 Lithium Coin Batteries"
+   ],
+   "typeSearch": "toaster oven",
+   "typeHits": 0,
+   "typeHitsFirst": [],
+   "check": "The other recall that names Panasonic is coin batteries. No other toaster oven."
+  },
+  {
+   "key": "96936bfc0b498b9a",
+   "product": "Shimano PRO Vibe Bicycle Stem",
+   "from": "a find in the first test, never run as a near miss",
+   "hidden": [
+    "23757"
+   ],
+   "brandSearch": "shimano",
+   "brandHits": [
+    "23294 11-Speed Bonded Hollowtech II Road Cranksets"
+   ],
+   "typeSearch": "\\bstem",
+   "typeHits": 2,
+   "typeHitsFirst": [
+    "24194 Delta Cycle and Dimension Stem Raisers",
+    "24105 BMX Race Box One Bicycle Stems"
+   ],
+   "check": "The other Shimano recall is cranksets. The other stems are Delta, Dimension and BMX Race Box One."
+  },
+  {
+   "key": "36389fd058ba6bb3",
+   "product": "Crate & Barrel Ana dining chairs",
+   "from": "a find in the first test, never run as a near miss",
+   "hidden": [
+    "26059"
+   ],
+   "brandSearch": "crate (&|and) barrel",
+   "brandHits": [
+    "25199 APOTHEKE's Pumpkin Ginger 3-Wick Scented Candles",
+    "24209 Crate & Barrel Hampshire Cribs",
+    "23778 Avena Mini Table Lamps"
+   ],
+   "typeSearch": "dining chair",
+   "typeHits": 1,
+   "typeHitsFirst": [
+    "24314 Wood dining chairs"
+   ],
+   "check": "The other recalls that name Crate & Barrel are candles, cribs and lamps. The other dining chair recall does not name this chair."
+  },
+  {
+   "key": "829c5ec697a5ce57",
+   "product": "MSR camping cooking pots",
+   "from": "a find in the first test, never run as a near miss",
+   "hidden": [
+    "24126"
+   ],
+   "brandSearch": "\\bmsr\\b|cascade designs",
+   "brandHits": [],
+   "typeSearch": "cooking pot|cookware",
+   "typeHits": 0,
+   "typeHitsFirst": [],
+   "check": "No other MSR recall and no other cooking pot."
+  },
+  {
+   "key": "c29be22807cbb15e",
+   "product": "Bugaboo Dragonfly Stroller seat",
+   "from": "a find in the first test, never run as a near miss",
+   "hidden": [
+    "24730"
+   ],
+   "brandSearch": "bugaboo",
+   "brandHits": [
+    "25336 Giraffe highchairs"
+   ],
+   "typeSearch": "stroller",
+   "typeHits": 14,
+   "typeHitsFirst": [
+    "26639 Personalized Baby Bibs and Stroller Bags",
+    "26561 BABESIDE Doll and Stroller Toys",
+    "26568 Joolz Aer2 Car Seat Adapters for Joolz Aer 2 Stroller",
+    "26569 CooCooBaby Baby Loungers",
+    "26094 4-in-1 Baby Safety Cart Carriage",
+    "26044 Pack-N-Stroll Premium Folding Utility Wagon",
+    "25476 Hoovy Cooling Gel Insert Pads for Car Seats and Strollers",
+    "25215 Brunch & Go Stroller Toys",
+    "25160 Nuby Stroller Fans",
+    "25044 YOYO³ strollers",
+    "25032 Guava Roam Strollers",
+    "24316 Besrey Twins Strollers",
+    "24719 YPSI and Z4 Inclined Sleeper Bassinets",
+    "23161 Mockingbird Single Strollers"
+   ],
+   "check": "The other Bugaboo recall is a high chair. The other strollers are other makers."
+  },
+  {
+   "key": "ec1b2b638ef098b3",
+   "product": "Creativity Street Foam Rollers",
+   "from": "a find in the first test, never run as a near miss",
+   "hidden": [
+    "24221"
+   ],
+   "brandSearch": "creativity street",
+   "brandHits": [
+    "24019 Creativity Street Assorted Craft Buttons"
+   ],
+   "typeSearch": "foam roller|pattern roller",
+   "typeHits": 0,
+   "typeHitsFirst": [],
+   "check": "The other Creativity Street recall is craft buttons. No other foam roller."
+  },
+  {
+   "key": "2ad57f52b1527684",
+   "product": "DeWALT Circular Saw Blades",
+   "from": "a find in the first test, never run as a near miss",
+   "hidden": [
+    "27141"
+   ],
+   "brandSearch": "dewalt",
+   "brandHits": [
+    "25367 DEWALT® Grinder Flap Discs",
+    "25203 DEWALT 70,000 BTU Outdoor Portable Cordless Forced Air Propane Heaters",
+    "24345 DeWALT Battery Push walk-behind mowers and DeWALT Battery Self-Propelled walk-behind mowers",
+    "23183 DeWALT, Stanley and Craftsman Fiberglass Sledgehammers"
+   ],
+   "typeSearch": "saw blade",
+   "typeHits": 0,
+   "typeHitsFirst": [],
+   "check": "The other DEWALT recalls are grinder discs, heaters, mowers and sledgehammers. No other saw blade."
+  },
+  {
+   "key": "260d0dee202bfc77",
+   "product": "Wyze Solar Cam Pan",
+   "from": "a find in the first test, never run as a near miss",
+   "hidden": [
+    "26524"
+   ],
+   "brandSearch": "wyze",
+   "brandHits": [],
+   "typeSearch": "security camera",
+   "typeHits": 0,
+   "typeHitsFirst": [],
+   "check": "No other Wyze recall and no other security camera."
+  }
+ ],
+ "leftOut": [
+  {
+   "key": "c582762d1e200614",
+   "product": "Various Kawasaki Engines used in certain Bad Boy Mowers, Bobcat, Cub Cadet, Hustler, John Deere, and Kubota Brand Lawn and Garden Equipment",
+   "from": "retired from the held-out part",
+   "hidden": [
+    "24256"
+   ],
+   "brandSearch": "kawasaki.{0,20}engine|engine.{0,40}kawasaki",
+   "brandHits": [
+    "25083 John Deere ZTrak™ Zero Turn Mowers with Kawasaki Engines",
+    "24705 Kawasaki Lawn Mower Engines used in Ariens, Gravely, Husqvarna, John Deere and RedMax brand lawn mowers",
+    "23163 Kawasaki FT730V-EFI Lawn Mower Engines"
+   ],
+   "typeSearch": "kawasaki",
+   "typeHits": 3,
+   "typeHitsFirst": [
+    "26550 Model Year 2026 Teryx4 H2 and Teryx5 H2 recreational off-road vehicles",
+    "25238 Model Year 2025 KX series competition and cross-country motorcycles",
+    "24312 2024 Kawasaki Mule PRO 1000 Off-Highway Utility Vehicles"
+   ],
+   "check": "Left out: recalls 25083 and 24705 also cover Kawasaki engines in John Deere mowers."
+  },
+  {
+   "key": "004262f83c68dad7",
+   "product": "ESR HaloLock Wireless Power Bank",
+   "from": "retired from the held-out part",
+   "hidden": [
+    "25437"
+   ],
+   "brandSearch": "\\besr\\b",
+   "brandHits": [
+    "26011 ESR HaloLock Wireless Power Banks"
+   ],
+   "typeSearch": "halolock",
+   "typeHits": 0,
+   "typeHitsFirst": [],
+   "check": "Left out: recall 26011 expands this one and covers the same model numbers."
+  },
+  {
+   "key": "2082156a2e580ab1",
+   "product": "Amana Through the Wall (TTW) air conditioners or heat pumps",
+   "from": "a find in the first test, never run as a near miss",
+   "hidden": [
+    "26734"
+   ],
+   "brandSearch": "amana",
+   "brandHits": [
+    "26581 Amana Window-Room-Air-Conditioners (WRAC) and Through the Wall (TTW) air conditioners or heat pumps",
+    "24286 Daikin FIT, Amana Brand S-series, and Goodman SD heat pumps",
+    "24260 Amana, Daikin, and Goodman branded air conditioning and heat pump packaged units",
+    "24080 Evaporator coil drain pans",
+    "23779 Amana Packaged Terminal Air Conditioners/Heat Pumps (PTACs) equipped with \"DigiAir\" modules"
+   ],
+   "typeSearch": "through.the.wall",
+   "typeHits": 0,
+   "typeHitsFirst": [],
+   "check": "Left out: recall 26581 also covers Amana through-the-wall units."
+  },
+  {
+   "key": "2615a6730c7bfb48",
+   "product": "DR Pro Tow-Behind Field and Brush Mowers",
+   "from": "a find in the first test, never run as a near miss",
+   "hidden": [
+    "24022"
+   ],
+   "brandSearch": "dr power|tow.behind",
+   "brandHits": [
+    "27016 DR Power Equipment Pilot and Premier Trimmer Mowers",
+    "26648 DR Power PRO MAX30 30\" Walk-Behind Power Lawn Mowers",
+    "26494 Electric Start Pressure Washers",
+    "26166 Walk-Behind Leaf Vacuums and Tow-Behind Leaf Vacuums",
+    "25355 DR Power LiPRO rechargeable lithium-ion battery packs (5.0 Ah)",
+    "25323 Battery-Powered Chainsaws",
+    "25140 Tow Behind Field and Brush Mowers",
+    "24222 Walk-Behind Leaf Blowers and Vacuums, and Tow-Behind Leaf Vacuums",
+    "23291 DR Power Chipper Shredders",
+    "23732 DR®Power PRO XL501 Chipper Shredders"
+   ],
+   "typeSearch": "brush mower",
+   "typeHits": 0,
+   "typeHitsFirst": [],
+   "check": "Left out: recall 25140 also covers DR tow-behind brush mowers."
+  }
+ ],
+ "finalHeldOut": [
+  "bf2083cf8b1790f3",
+  "588379886c4a310b",
+  "815cfb3d4f2359e8",
+  "e948a64b8af1609e",
+  "a04b5f7d9061853e",
+  "6e50f4ba21110d66",
+  "c036247dcac2c8f0",
+  "657bdf1847525acd",
+  "b947bf96d9ddf6b6",
+  "5257259fcd1096c8",
+  "29d207c9abc01e24",
+  "778465083ae84bee",
+  "141dcffa672323c5",
+  "5ad455039265b7f4",
+  "59775ab1dc5eb7ad",
+  "4cb2d114cfd1a1c8",
+  "2e696a6c58c979ed",
+  "b997cc3edc25b85c",
+  "8f7926d336798a04",
+  "c5cc82bf43a04bd2",
+  "f019ca25f3b355a0",
+  "79e0e79b3ef28f5c",
+  "eadd979e7345524e",
+  "44d71c18e3130905",
+  "cb5a387cd2d27149",
+  "ff500b442dfbe476",
+  "a17026e37ab567e3",
+  "9c2d765d7af10b7a",
+  "6b64c70753a3a380",
+  "4bac3f2a7014c662",
+  "ad276e41f9363b9a",
+  "9865fdde58cf6837",
+  "354c172bf1723223",
+  "55bf10971a11a7d1",
+  "8b59e8a69a568ba9",
+  "57a8f4aef439eec6",
+  "f6b2433fd326cc0a",
+  "f7f22e4f02382516",
+  "a8337939c6d6756a",
+  "cd7f35f608d1ee62",
+  "2d1dc07dc1b68b6d",
+  "bb0dc73a2efb742e",
+  "fca615ed0ff853e0",
+  "7e21170dc5db9286",
+  "1b1e3e722caef1df",
+  "7473be275cbdab73",
+  "16031f2e684bee18",
+  "f835e6b1b83f00e4",
+  "4c6f6cfc2819d495",
+  "fea55a73d62d35d8",
+  "00e4e9e842ffdcae",
+  "642260b6399165f7",
+  "144e4c9d79810b4a",
+  "c9b45f2f67ab522c",
+  "0ab71837559820df",
+  "9103edc6f2fe6d63",
+  "ab2267599cd06704",
+  "5098165e4d3d8b78",
+  "eefef164c13abb5e",
+  "8f26ae404e3a8c9a",
+  "1d7368b557b2ea63",
+  "e2fe915807690392",
+  "44c5be76bb6a56cf",
+  "6379e705adfae533",
+  "75239290a35534e0",
+  "8001a3e51a79a872",
+  "9087f6d8b4100e4b",
+  "2e7b44f1d343dd27",
+  "91681fb6e02f4d75",
+  "92c62e1a5114c7d7",
+  "ec67031fd112a5d4",
+  "ac41bbb5169199b8",
+  "17764cab859e3651",
+  "ddf05b51673f80da",
+  "91f035c8ef58c61e",
+  "0698315773a1441e",
+  "f76d437a95d1288e",
+  "0ad20097bea7f701",
+  "1709a3229b80a983",
+  "0ee96d70605c9e09",
+  "28e13b3736defa43",
+  "9ee37de950e0e41b",
+  "a852be6d398d44d0",
+  "91c015fdea35e5e0",
+  "a72e4412a4ff83ec",
+  "da56f3d4e95dd9c0",
+  "de60fcaa68b3c552",
+  "e7dfaf079272c0e5",
+  "2d5a542b8acb089e",
+  "b94b946f58bcc108",
+  "61e1aeeda79d24d0",
+  "cfec088d40e86943",
+  "8084cf92dd5a6e3c",
+  "be8f2ee588707410",
+  "68a93c98794c8f59",
+  "5c421332f3793220",
+  "df6c3d79af152c7b",
+  "4cfe6752435b292d",
+  "cf50d8a8c4af5d2e",
+  "b6fca29179bc5fe9",
+  "18b6ed4887d7ee9f",
+  "c2335e9fc081e6d3",
+  "af7910d345fa76c4",
+  "1b29bb748abaa986",
+  "ba7d5f91f3f7f24e",
+  "89e46c1bd8452feb",
+  "a6c25b831a2ba731",
+  "569fadec3ad17e45",
+  "58a05cc93c599bdf",
+  "d8a14f9936a4b2ae",
+  "cdc3229ff99b363a",
+  "830f54976bd1542f",
+  "dd3740c93db97068",
+  "c4ab122986eacea0",
+  "14d8b7c8f829aa6a",
+  "386819687efd2a24",
+  "0f6cbe65c2ebb58d",
+  "ef96c5ed2d147a91",
+  "afcb2620ca6fea3a",
+  "29c8f072b34db6b0",
+  "548516d961fbb6ee",
+  "6397efe1e05a8350",
+  "cf8b200a354d8807",
+  "cc49ac76f0a7e1c5",
+  "cba6b4142e5d9d44",
+  "3aedc1951be832eb",
+  "617cd8b30612d1b1",
+  "6294a6c91374723e",
+  "1adc84134a363f1a",
+  "140ff88bac99cf47",
+  "7fba47185bb3fe54",
+  "f9da0f5e5c45d535",
+  "0f0bd1635c30a8f0",
+  "182b661c3c7e0427",
+  "ec3f09e663bafb34",
+  "3744e1c7a80afcbf",
+  "16c2ddc82c6d2050",
+  "b8a0a6cdb3164e46",
+  "f6f76f8847d8a8a9",
+  "4e258a5b75bbb634",
+  "57ca4c93423cd3eb",
+  "d29a01460b2d8030",
+  "96bb5ea5c62c0226",
+  "bf616c2c58ca9ea7",
+  "db3c5911fae290fd",
+  "fd9d7b368bfd14dd",
+  "48f26753985ae31b",
+  "86c0deef2d7d362b",
+  "701d78f37b99f43d",
+  "c65d7d4c9cb6e1ff",
+  "e0d357c76f2c976f",
+  "27ac677a854d26c7",
+  "09066f6fc662dd7b",
+  "886f1ee6653a5f1b",
+  "26b2822d172ceb33"
+ ]
+}
