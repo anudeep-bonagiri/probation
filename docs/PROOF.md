@@ -31,3 +31,14 @@ rate limit left: 28 of 60
 GraphQL duplicateOf check skipped: GraphQL needs a token.
 PASS: every label event names the label and the actor, and every duplicate close shows state_reason duplicate.
 ```
+
+## 2026-12-23 22:25 PASS command: `python3 spike/spike.py claude`
+Commit: 6e8cd81
+Exit 0 in 1 s
+```
+model asked for: claude-sonnet-5-6, model that answered: claude-sonnet-5-6, time: 1.17s
+tool call: ask_for_details {"missing": "steps to reproduce"}
+input matches the strict schema: True
+tokens in 660, out 57
+PASS: one strict tool call came back and its input matches the schema.
+```
