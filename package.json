@@ -5,7 +5,7 @@
   "scripts": {
     "spike": "python3 spike/spike.py",
     "record": "python3 scripts/replay.py",
-    "test": "node --test gate/ && python3 -m unittest discover -s scripts -p 'test_*.py'",
+    "test": "node --test gate/gate.test.ts && python3 -m unittest discover -s scripts -p 'test_*.py'",
     "dev": "next dev",
     "build": "next build"
   }
