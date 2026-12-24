@@ -213,9 +213,8 @@ def spike_claude():
         return 2
     body = {
         "model": MODEL,
-        "max_tokens": 300,
-        "tools": TOOLS,
-        "tool_choice": {"type": "any"},
+        "max_tokens": 2000,
+        "tools": TOOLS,  # this model refuses a forced tool call, so the message asks for one
         "messages": [
             {
                 "role": "user",
