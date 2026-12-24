@@ -1,0 +1,4345 @@
+{
+ "summary": {
+  "part": "retest",
+  "ran": "2026-12-24T20:47:03.303Z",
+  "real": 40,
+  "nearMisses": 40,
+  "rightRecallInFinderFive": 40,
+  "agent": {
+   "found": 37,
+   "wrong": 0,
+   "wrongOnReal": 1,
+   "pull": 10
+  },
+  "answersOnReal": {
+   "pull": 10,
+   "check": 28
+  },
+  "answersOnNearMisses": {
+   "pull": 0,
+   "check": 0
+  },
+  "nameMatchingFirstRunCutoff": {
+   "t": 0.508326539687492,
+   "found": 36,
+   "wrong": 2
+  },
+  "barcode": {
+   "found": 2,
+   "wrong": 1
+  },
+  "usd": 0.2299,
+  "verdict": "PASS"
+ },
+ "cases": [
+  {
+   "key": "3f0b9b49e9d39ab7",
+   "product": "NordicTrack iSelect Voice-controlled Adjustable Dumbbells with model number NTSAW23020",
+   "real": true,
+   "us": [
+    "24102"
+   ],
+   "candidates": [
+    "24102",
+    "24310",
+    "26431",
+    "26486",
+    "25184"
+   ],
+   "rightInFive": true,
+   "picked": "24102",
+   "answer": "pull",
+   "rule": "Two separate facts match: brand and name.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "NordicTrack iSelect",
+     "recall_words": "iFIT NordicTrack 50 LB iSelect"
+    },
+    {
+     "kind": "name",
+     "listing_words": "iSelect Voice-controlled Adjustable Dumbbells",
+     "recall_words": "iSelect Voice-Controlled Adjustable Dumbbells"
+    },
+    {
+     "kind": "look",
+     "listing_words": "ranging from 5 to 50 pounds",
+     "recall_words": "adjust from 5 to 50 pounds"
+    }
+   ],
+   "differences": [],
+   "lookFor": "model NTSAW23020.0",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "NordicTrack iSelect",
+      "recall_words": "iFIT NordicTrack 50 LB iSelect"
+     },
+     {
+      "kind": "name",
+      "listing_words": "iSelect Voice-controlled Adjustable Dumbbells",
+      "recall_words": "iSelect Voice-Controlled Adjustable Dumbbells"
+     },
+     {
+      "kind": "code",
+      "listing_words": "model number NTSAW23020",
+      "recall_words": "model NTSAW23020.0"
+     },
+     {
+      "kind": "look",
+      "listing_words": "ranging from 5 to 50 pounds",
+      "recall_words": "adjust from 5 to 50 pounds"
+     }
+    ],
+    "covers": "every_unit",
+    "look_for": "model NTSAW23020.0"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "model NTSAW23020.0"
+   },
+   "name": {
+    "id": "24102",
+    "score": 0.7999868560461187
+   },
+   "bar": ""
+  },
+  {
+   "key": "56370d241c855ef9",
+   "product": "Thomas & Friends™ Wooden Railway Troublesome Truck & Crates™ and Thomas & Friends™ Wooden Railway Troublesome Truck & Paint™",
+   "real": true,
+   "us": [
+    "24010"
+   ],
+   "candidates": [
+    "24010",
+    "26780",
+    "25235",
+    "26348",
+    "26456"
+   ],
+   "rightInFive": true,
+   "picked": "24010",
+   "answer": "pull",
+   "rule": "Two separate facts match: code and brand and name.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "HBJ89",
+     "recall_words": "HBJ89"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Thomas & Friends™ Wooden Railway",
+     "recall_words": "Thomas & Friends Wooden Railway"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Troublesome Truck & Crates™",
+     "recall_words": "Troublesome Truck & Crates"
+    }
+   ],
+   "differences": [],
+   "lookFor": "Model numbers HBJ89 (Troublesome Truck & Crates) and HBJ90 (Troublesome Truck & Paint) can be found on the bottom of the train cars.",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Thomas & Friends™ Wooden Railway",
+      "recall_words": "Thomas & Friends Wooden Railway"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Troublesome Truck & Crates™",
+      "recall_words": "Troublesome Truck & Crates"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Troublesome Truck & Paint™",
+      "recall_words": "Troublesome Truck & Paint"
+     },
+     {
+      "kind": "code",
+      "listing_words": "HBJ89",
+      "recall_words": "HBJ89"
+     },
+     {
+      "kind": "code",
+      "listing_words": "HBJ90",
+      "recall_words": "HBJ90"
+     }
+    ],
+    "covers": "every_unit",
+    "look_for": "Model numbers HBJ89 (Troublesome Truck & Crates) and HBJ90 (Troublesome Truck & Paint) can be found on the bottom of the train cars."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "Model numbers HBJ89 (Troublesome Truck & Crates) and HBJ90 (Troublesome Truck & Paint) can be found on the bottom of the train cars."
+   },
+   "name": {
+    "id": "24010",
+    "score": 0.5731292114596185
+   },
+   "bar": ""
+  },
+  {
+   "key": "d467e7c260f137df",
+   "product": "IKEA 365+ VÄRDEFULL Garlic press",
+   "real": true,
+   "us": [
+    "25420"
+   ],
+   "candidates": [
+    "25420",
+    "23159",
+    "24024",
+    "23118",
+    "24344"
+   ],
+   "rightInFive": true,
+   "picked": "25420",
+   "answer": "check",
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "IKEA",
+     "recall_words": "IKEA"
+    },
+    {
+     "kind": "name",
+     "listing_words": "365+ VÄRDEFULL Garlic press",
+     "recall_words": "365+ VÄRDEFULL garlic presses"
+    },
+    {
+     "kind": "look",
+     "listing_words": "in black",
+     "recall_words": "black rubber handle"
+    }
+   ],
+   "differences": [],
+   "lookFor": "sold from March 2025 through May 2025",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "IKEA",
+      "recall_words": "IKEA"
+     },
+     {
+      "kind": "name",
+      "listing_words": "365+ VÄRDEFULL Garlic press",
+      "recall_words": "365+ VÄRDEFULL garlic presses"
+     },
+     {
+      "kind": "look",
+      "listing_words": "in black",
+      "recall_words": "black rubber handle"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "the IKEA logo. The logo is located at the upper part of the handle."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "IKEA logo. The logo is located at the upper part of the handle."
+   },
+   "name": {
+    "id": "25420",
+    "score": 0.7959938469170798
+   },
+   "bar": ""
+  },
+  {
+   "key": "8249b23c840588bd",
+   "product": "Petzl SIMBA CLIMBING, SIMBA PARK SWAN EASYFIT STEEL and SWAN EASYFIT STAINLESS harnesses",
+   "real": true,
+   "us": [
+    "26487"
+   ],
+   "candidates": [
+    "26487",
+    "24358",
+    "26488",
+    "26347",
+    "25181"
+   ],
+   "rightInFive": true,
+   "picked": "26487",
+   "answer": "check",
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "C062AA00 (single)/C062AA01",
+     "recall_words": "C062AA00 (single) / C062AA01"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Petzl SIMBA CLIMBING",
+     "recall_words": "Petzl harnesses"
+    },
+    {
+     "kind": "name",
+     "listing_words": "SIMBA CLIMBING",
+     "recall_words": "SIMBA CLIMBING"
+    }
+   ],
+   "differences": [],
+   "lookFor": "plastic cards on the interior of the harnesses",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Petzl SIMBA CLIMBING",
+      "recall_words": "Petzl harnesses"
+     },
+     {
+      "kind": "name",
+      "listing_words": "SIMBA CLIMBING",
+      "recall_words": "SIMBA CLIMBING"
+     },
+     {
+      "kind": "name",
+      "listing_words": "SWAN EASYFIT STEEL",
+      "recall_words": "SWAN EASYFIT STEEL"
+     },
+     {
+      "kind": "code",
+      "listing_words": "C062AA00 (single)/C062AA01",
+      "recall_words": "C062AA00 (single) / C062AA01"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "plastic cards on the interior of the harnesses"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "Serial numbers are printed on plastic cards on the interior of the harnesses."
+   },
+   "name": {
+    "id": "26487",
+    "score": 0.9675667276526916
+   },
+   "bar": ""
+  },
+  {
+   "key": "c7de247e92aaadd1",
+   "product": "HEAD Alpine Ski Boots",
+   "real": true,
+   "us": [
+    "26395"
+   ],
+   "candidates": [
+    "26395",
+    "24191",
+    "23131",
+    "24021",
+    "24719"
+   ],
+   "rightInFive": true,
+   "picked": "26395",
+   "answer": "check",
+   "rule": "Only one matching fact, and pulling an item takes two.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "HEAD Alpine Ski Boots",
+     "recall_words": "Head Ski Boots"
+    },
+    {
+     "kind": "look",
+     "listing_words": "fluorescent yellow boot shells",
+     "recall_words": "fluorescent yellow shell materials"
+    }
+   ],
+   "differences": [],
+   "lookFor": "The article code consists of six digits and is marked in the heel area on the inner side of the left boot",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "HEAD Alpine Ski Boots",
+      "recall_words": "Head Ski Boots"
+     },
+     {
+      "kind": "look",
+      "listing_words": "fluorescent yellow boot shells",
+      "recall_words": "fluorescent yellow shell materials"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "The article code consists of six digits and is marked in the heel area on the inner side of the left boot"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "The article code consists of six digits and is marked in the heel area on the inner side of the left boot."
+   },
+   "name": {
+    "id": "26395",
+    "score": 0.605265268673151
+   },
+   "bar": ""
+  },
+  {
+   "key": "5ff4ba069f004ebb",
+   "product": "RYOBI branded 40V cordless 24” hedge trimmer",
+   "real": true,
+   "us": [
+    "25334"
+   ],
+   "candidates": [
+    "25334",
+    "23212",
+    "25127",
+    "25452",
+    "25187"
+   ],
+   "rightInFive": true,
+   "picked": "25334",
+   "answer": "check",
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "RY40620VNM",
+     "recall_words": "RY40620VNM"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "RYOBI branded 40V cordless 24” hedge trimmer",
+     "recall_words": "RYOBI 40V 24-Inch Cordless Hedge Trimmers"
+    }
+   ],
+   "differences": [],
+   "lookFor": "The model and serial numbers are on the data plate located on the bottom of the trimmer.",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "RYOBI branded 40V cordless 24” hedge trimmer",
+      "recall_words": "RYOBI 40V 24-Inch Cordless Hedge Trimmers"
+     },
+     {
+      "kind": "code",
+      "listing_words": "RY40620VNM",
+      "recall_words": "RY40620VNM"
+     },
+     {
+      "kind": "code",
+      "listing_words": "LT21091D180001",
+      "recall_words": "LT21091D180001"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "The model and serial numbers are on the data plate located on the bottom of the trimmer."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "model numbers RY40620VNM, RY40602VNM and RY40602BTLVNM, and with serial numbers within ranges LT21091D180001 - LT22365D060025 and RG23125N250001 - RG24252D101110"
+   },
+   "name": {
+    "id": "25334",
+    "score": 0.6975293450928981
+   },
+   "bar": ""
+  },
+  {
+   "key": "adfd29efe47ecf81",
+   "product": "SKIMS Children's Fleece Sleep Set",
+   "real": true,
+   "us": [
+    "24216"
+   ],
+   "candidates": [
+    "24216",
+    "23744",
+    "25161",
+    "24296",
+    "24152"
+   ],
+   "rightInFive": true,
+   "picked": "24216",
+   "answer": "check",
+   "rule": "Only one matching fact, and pulling an item takes two.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "SKIMS Children's Fleece Sleep Set",
+     "recall_words": "SKIMS fleece children's pajama sets"
+    },
+    {
+     "kind": "look",
+     "listing_words": "matching plaid shirt and pants",
+     "recall_words": "plaid patterns"
+    }
+   ],
+   "differences": [],
+   "lookFor": "\"SKIMS\", the size, and \"Made in Philippines\" are printed on the neck label",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "SKIMS Children's Fleece Sleep Set",
+      "recall_words": "SKIMS fleece children's pajama sets"
+     },
+     {
+      "kind": "look",
+      "listing_words": "matching plaid shirt and pants",
+      "recall_words": "plaid patterns"
+     },
+     {
+      "kind": "look",
+      "listing_words": "Cypress",
+      "recall_words": "green and black (cypress)"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "\"SKIMS\", the size, and \"Made in Philippines\" are printed on the neck label"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "\"SKIMS\", the size, and \"Made in Philippines\" are printed on the neck label. The side seam label lists the size, fiber content, washing instructions, \"Made in Philippines\", and \"RN158973\"."
+   },
+   "name": {
+    "id": "24216",
+    "score": 0.6021364536712331
+   },
+   "bar": ""
+  },
+  {
+   "key": "db8bacf38183fe8d",
+   "product": "Certain Frigidaire© and Kenmore Elite© Smooth-top Freestanding Electric Ranges",
+   "real": true,
+   "us": [
+    "24235"
+   ],
+   "candidates": [
+    "24235",
+    "24117",
+    "26333",
+    "25126",
+    "24110"
+   ],
+   "rightInFive": true,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   },
+   "name": {
+    "id": "24235",
+    "score": 0.7962229477590074
+   },
+   "bar": ""
+  },
+  {
+   "key": "cf0eddb46dd41e09",
+   "product": "SRAM 12-speed Shift Brake Levers",
+   "real": true,
+   "us": [
+    "24103"
+   ],
+   "candidates": [
+    "24103",
+    "27132",
+    "23169",
+    "26088",
+    "24347"
+   ],
+   "rightInFive": true,
+   "picked": "24103",
+   "answer": "pull",
+   "rule": "Two separate facts match: brand and name.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "SRAM 12-speed Shift Brake Levers",
+     "recall_words": "all SRAM 12-speed shift brake levers"
+    },
+    {
+     "kind": "name",
+     "listing_words": "12-speed Shift Brake Levers",
+     "recall_words": "12-speed shift brake levers"
+    }
+   ],
+   "differences": [],
+   "lookFor": "The hoods of the brake levers are black.",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "SRAM 12-speed Shift Brake Levers",
+      "recall_words": "all SRAM 12-speed shift brake levers"
+     },
+     {
+      "kind": "name",
+      "listing_words": "12-speed Shift Brake Levers",
+      "recall_words": "12-speed shift brake levers"
+     }
+    ],
+    "covers": "every_unit",
+    "look_for": ""
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "The hoods of the brake levers are black."
+   },
+   "name": {
+    "id": "24103",
+    "score": 0.8085729528148815
+   },
+   "bar": ""
+  },
+  {
+   "key": "5fda8382432a303d",
+   "product": "HoMedics Therapist Select Percussion Personal Massagers",
+   "real": true,
+   "us": [
+    "24076"
+   ],
+   "candidates": [
+    "24076",
+    "24271",
+    "26431",
+    "25184",
+    "26089"
+   ],
+   "rightInFive": true,
+   "picked": "24076",
+   "answer": "check",
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "model number HHP-715",
+     "recall_words": "model number HHP-715"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "HoMedics",
+     "recall_words": "HoMedics Therapist Select Massagers"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Therapist Select Percussion Personal Massagers",
+     "recall_words": "Therapist Select Massagers"
+    },
+    {
+     "kind": "look",
+     "listing_words": "120 VAC, 60 HZ power cord",
+     "recall_words": "120 VAC, 60 HZ power cord"
+    }
+   ],
+   "differences": [],
+   "lookFor": "HHP-715, 4-digit",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "HoMedics",
+      "recall_words": "HoMedics Therapist Select Massagers"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Therapist Select Percussion Personal Massagers",
+      "recall_words": "Therapist Select Massagers"
+     },
+     {
+      "kind": "code",
+      "listing_words": "model number HHP-715",
+      "recall_words": "model number HHP-715"
+     },
+     {
+      "kind": "look",
+      "listing_words": "120 VAC, 60 HZ power cord",
+      "recall_words": "120 VAC, 60 HZ power cord"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "model number HHP-715; date code found on a sticker on the underside of the product's barrel"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "model number HHP-715. Only products with a YY of 20, 21 or 22 are subject to this recall."
+   },
+   "name": {
+    "id": "24076",
+    "score": 0.9999999999999999
+   },
+   "bar": ""
+  },
+  {
+   "key": "40f121dcfe710eb5",
+   "product": "HotHands Rechargeable Hand Warmers",
+   "real": true,
+   "us": [
+    "27011"
+   ],
+   "candidates": [
+    "27011",
+    "27009",
+    "27153",
+    "26659",
+    "27097"
+   ],
+   "rightInFive": true,
+   "picked": "27011",
+   "answer": "check",
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "Model number “H163650”",
+     "recall_words": "Model number \"H163650\""
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Kobayashi",
+     "recall_words": "Kobayashi's HotHands-branded"
+    },
+    {
+     "kind": "name",
+     "listing_words": "HotHands Rechargeable Hand Warmers",
+     "recall_words": "HotHands® Rechargeable Hand Warmers"
+    },
+    {
+     "kind": "look",
+     "listing_words": "The white with orange hand warmers",
+     "recall_words": "The white with orange hand warmers"
+    }
+   ],
+   "differences": [],
+   "lookFor": "Model number \"H163650\" and the batch number are on the hand warmer's underside",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Kobayashi",
+      "recall_words": "Kobayashi's HotHands-branded"
+     },
+     {
+      "kind": "name",
+      "listing_words": "HotHands Rechargeable Hand Warmers",
+      "recall_words": "HotHands® Rechargeable Hand Warmers"
+     },
+     {
+      "kind": "code",
+      "listing_words": "Model number “H163650”",
+      "recall_words": "Model number \"H163650\""
+     },
+     {
+      "kind": "look",
+      "listing_words": "The white with orange hand warmers",
+      "recall_words": "The white with orange hand warmers"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "Model number \"H163650\" and the batch number are on the hand warmer's underside"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "Model number \"H163650\" and the batch number are on the hand warmer's underside"
+   },
+   "name": {
+    "id": "27011",
+    "score": 0.9999999999999998
+   },
+   "bar": ""
+  },
+  {
+   "key": "f3f9ad550ac6d322",
+   "product": "Whiskey Parts Co. No.9 12F and No.9 24F carbon handlebars, Salsa Cowchipper and Salsa Cowbell carbon handlebars, and select Salsa Bicycles that came equipped with the Salsa Cowchipper or Salsa Cowbell carbon handlebars",
+   "real": true,
+   "us": [
+    "23086"
+   ],
+   "candidates": [
+    "23086",
+    "26746",
+    "27132",
+    "26696",
+    "26582"
+   ],
+   "rightInFive": true,
+   "picked": "23086",
+   "answer": "check",
+   "rule": "Only one matching fact, and pulling an item takes two.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Salsa Cowchipper",
+     "recall_words": "Salsa Cowchipper"
+    },
+    {
+     "kind": "look",
+     "listing_words": "carbon drop handlebar",
+     "recall_words": "carbon handlebars"
+    }
+   ],
+   "differences": [],
+   "lookFor": "The model name is printed on the handlebar.",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Salsa Cowchipper",
+      "recall_words": "Salsa Cowchipper"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Cowchipper carbon handlebars",
+      "recall_words": "Salsa Cowchipper, Salsa Cowbell"
+     },
+     {
+      "kind": "look",
+      "listing_words": "carbon drop handlebar",
+      "recall_words": "carbon handlebars"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "The model name is printed on the handlebar."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "The model name is printed on the handlebar."
+   },
+   "name": {
+    "id": "23086",
+    "score": 0.22226538255947897
+   },
+   "bar": ""
+  },
+  {
+   "key": "8b1b94a7f7b7e233",
+   "product": "Medline Adult Portable Bed Rails",
+   "real": true,
+   "us": [
+    "24248"
+   ],
+   "candidates": [
+    "24248",
+    "24370",
+    "26077",
+    "26543",
+    "26449"
+   ],
+   "rightInFive": true,
+   "picked": "24248",
+   "answer": "check",
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "MDS6800BA",
+     "recall_words": "model numbers MDS6800BA"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Medline Canada, Corporation",
+     "recall_words": "The name \"Medline\""
+    }
+   ],
+   "differences": [],
+   "lookFor": "The name \"Medline\" and the model number are printed on a label located on the support frame of the bed rail near the vertical portion of the bed rail.",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Medline Canada, Corporation",
+      "recall_words": "The name \"Medline\""
+     },
+     {
+      "kind": "name",
+      "listing_words": "Medline Adult Portable Bed Rails",
+      "recall_words": "Medline Bed Assist Bar adult bed rails"
+     },
+     {
+      "kind": "code",
+      "listing_words": "MDS6800BA",
+      "recall_words": "model numbers MDS6800BA"
+     },
+     {
+      "kind": "code",
+      "listing_words": "MDS6800BAH",
+      "recall_words": "model MDS6800BAH"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "The name \"Medline\" and the model number are printed on a label located on the support frame of the bed rail near the vertical portion of the bed rail."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "The name \"Medline\" and the model number are printed on a label located on the support frame of the bed rail"
+   },
+   "name": {
+    "id": "24248",
+    "score": 0.5820453173431844
+   },
+   "bar": ""
+  },
+  {
+   "key": "1a1349603f105700",
+   "product": "LeMieux Junior Vector Balance Stirrup (children’s riding stirrup)",
+   "real": true,
+   "us": [
+    "27115"
+   ],
+   "candidates": [
+    "27115",
+    "26395",
+    "24734",
+    "24138",
+    "24191"
+   ],
+   "rightInFive": true,
+   "picked": "27115",
+   "answer": "pull",
+   "rule": "Two separate facts match: brand and name.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "LeMieux",
+     "recall_words": "LeMieux"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Junior Vector Balance Stirrup",
+     "recall_words": "Junior Vector Balance Stirrups"
+    },
+    {
+     "kind": "look",
+     "listing_words": "Aluminum (gray)",
+     "recall_words": "aluminum (gray)"
+    }
+   ],
+   "differences": [],
+   "lookFor": "hinged release arm on the outer side",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "LeMieux",
+      "recall_words": "LeMieux"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Junior Vector Balance Stirrup",
+      "recall_words": "Junior Vector Balance Stirrups"
+     },
+     {
+      "kind": "look",
+      "listing_words": "Aluminum (gray)",
+      "recall_words": "aluminum (gray)"
+     },
+     {
+      "kind": "look",
+      "listing_words": "Rose Gold",
+      "recall_words": "rose gold"
+     }
+    ],
+    "covers": "every_unit",
+    "look_for": ""
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "hinged release arm on the outer side"
+   },
+   "name": {
+    "id": "27115",
+    "score": 0.9078462452842212
+   },
+   "bar": ""
+  },
+  {
+   "key": "e07dcde169e583cd",
+   "product": "C.A.M.P. Nimbus Lock Carabiners",
+   "real": true,
+   "us": [
+    "25444"
+   ],
+   "candidates": [
+    "25444",
+    "27070",
+    "26373",
+    "25130",
+    "24011"
+   ],
+   "rightInFive": true,
+   "picked": "25444",
+   "answer": "check",
+   "rule": "The doubter found a different version.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "batch numbers 10 23",
+     "recall_words": "batch numbers 10 23"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Nimbus Lock Carabiners",
+     "recall_words": "Nimbus Lock Carabiners"
+    },
+    {
+     "kind": "look",
+     "listing_words": "Gun Metal/Green",
+     "recall_words": "Gun Metal/Green"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "version",
+     "listing_words": "10 23, 11 23, 12 23",
+     "recall_words": "10 23, 12 23",
+     "why": "The listing includes batch 11 23, which this notice does not, though all the other batches match."
+    }
+   ],
+   "lookFor": "The batch number is found on the side of the bottom of the carabiner.",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "name",
+      "listing_words": "Nimbus Lock Carabiners",
+      "recall_words": "Nimbus Lock Carabiners"
+     },
+     {
+      "kind": "look",
+      "listing_words": "Gun Metal/Green",
+      "recall_words": "Gun Metal/Green"
+     },
+     {
+      "kind": "code",
+      "listing_words": "batch numbers 10 23",
+      "recall_words": "batch numbers 10 23"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "The batch number is found on the side of the bottom of the carabiner."
+   },
+   "doubted": {
+    "differences": [
+     {
+      "kind": "version",
+      "listing_words": "10 23, 11 23, 12 23",
+      "recall_words": "10 23, 12 23",
+      "why": "The listing includes batch 11 23, which this notice does not, though all the other batches match."
+     }
+    ],
+    "same_product": "cannot_tell",
+    "look_for": "The batch number is found on the side of the bottom of the carabiner."
+   },
+   "name": {
+    "id": "25444",
+    "score": 1
+   },
+   "bar": ""
+  },
+  {
+   "key": "db33afaeb625747d",
+   "product": "Vesta Tankless Hot Water Heater",
+   "real": true,
+   "us": [
+    "26026"
+   ],
+   "candidates": [
+    "26026",
+    "24137",
+    "26224",
+    "26539",
+    "23243"
+   ],
+   "rightInFive": true,
+   "picked": "26026",
+   "answer": "pull",
+   "rule": "Two separate facts match: code and brand.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "VRS-150",
+     "recall_words": "model numbers VRS-150"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "VESTA.DS, Inc.",
+     "recall_words": "VESTA.DS.Inc printed in gray"
+    }
+   ],
+   "differences": [],
+   "lookFor": "The white label on the side of the boiler has the model number bolded, near the top of the label.",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "VESTA.DS, Inc.",
+      "recall_words": "VESTA.DS.Inc printed in gray"
+     },
+     {
+      "kind": "code",
+      "listing_words": "VRS-150",
+      "recall_words": "model numbers VRS-150"
+     },
+     {
+      "kind": "code",
+      "listing_words": "VRS-199",
+      "recall_words": "VRS-199"
+     }
+    ],
+    "covers": "every_unit",
+    "look_for": "The white label on the side of the boiler has the model number bolded, near the top of the label."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "The white label on the side of the boiler has the model number bolded, near the top of the label."
+   },
+   "name": {
+    "id": "26026",
+    "score": 0.5596440348348986
+   },
+   "bar": ""
+  },
+  {
+   "key": "6a890885999e0b2c",
+   "product": "Jeune French Contemporary Upholstered Panel Crib",
+   "real": true,
+   "us": [
+    "24331"
+   ],
+   "candidates": [
+    "24331",
+    "23775",
+    "25054",
+    "26329",
+    "24084"
+   ],
+   "rightInFive": true,
+   "picked": "24331",
+   "answer": "check",
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "RH",
+     "recall_words": "RH Baby & Child"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Jeune French Contemporary Upholstered Panel Crib",
+     "recall_words": "Jeune French Contemporary Upholstered Panel Cribs"
+    },
+    {
+     "kind": "look",
+     "listing_words": "brushed grey oak",
+     "recall_words": "brushed gray oak"
+    }
+   ],
+   "differences": [],
+   "lookFor": "first six digits in the SKU number: 113210, 113313 and 113754",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "RH",
+      "recall_words": "RH Baby & Child"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Jeune French Contemporary Upholstered Panel Crib",
+      "recall_words": "Jeune French Contemporary Upholstered Panel Cribs"
+     },
+     {
+      "kind": "look",
+      "listing_words": "brushed grey oak",
+      "recall_words": "brushed gray oak"
+     },
+     {
+      "kind": "look",
+      "listing_words": "three adjustable mattress height settings",
+      "recall_words": "three adjustable mattress height settings"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "first six digits in the SKU number: 113210, 113313 and 113754. The SKU numbers are printed on the receipt, and on a label located on the inner-lower portion of the upholstered panel."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "first six digits in the SKU number: 113210, 113313 and 113754"
+   },
+   "name": {
+    "id": "24331",
+    "score": 0.9629738901575914
+   },
+   "bar": ""
+  },
+  {
+   "key": "f159bd9fbbce28bf",
+   "product": "BenQ GV31 Portable Projector",
+   "real": true,
+   "us": [
+    "26647"
+   ],
+   "candidates": [
+    "26647",
+    "25010",
+    "24067",
+    "27065",
+    "25468"
+   ],
+   "rightInFive": true,
+   "picked": "26647",
+   "answer": "check",
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "GV31",
+     "recall_words": "model GV31"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "BenQ",
+     "recall_words": "BenQ-branded"
+    },
+    {
+     "kind": "name",
+     "listing_words": "portable projector",
+     "recall_words": "portable projectors"
+    },
+    {
+     "kind": "look",
+     "listing_words": "white, circular",
+     "recall_words": "white, circular projectors"
+    }
+   ],
+   "differences": [],
+   "lookFor": "The brand name and model number are printed on the label on the underside of the projector's gray base.",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "BenQ",
+      "recall_words": "BenQ-branded"
+     },
+     {
+      "kind": "name",
+      "listing_words": "portable projector",
+      "recall_words": "portable projectors"
+     },
+     {
+      "kind": "code",
+      "listing_words": "GV31",
+      "recall_words": "model GV31"
+     },
+     {
+      "kind": "look",
+      "listing_words": "white, circular",
+      "recall_words": "white, circular projectors"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "The brand name and model number are printed on the label on the underside of the projector's gray base."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "The brand name and model number are printed on the label on the underside of the projector's gray base."
+   },
+   "name": {
+    "id": "26647",
+    "score": 0.9515454072312223
+   },
+   "bar": ""
+  },
+  {
+   "key": "30ac5ec0f92133e6",
+   "product": "Oregon, PowerPro, Country Tuff, and SpeeCo branded log splitters",
+   "real": true,
+   "us": [
+    "24208"
+   ],
+   "candidates": [
+    "24208",
+    "24259",
+    "25238",
+    "23247",
+    "25104"
+   ],
+   "rightInFive": true,
+   "picked": "24208",
+   "answer": "check",
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "CT25TKO-1",
+     "recall_words": "CT25TKO-1"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Country Tuff",
+     "recall_words": "Country Tuff"
+    },
+    {
+     "kind": "name",
+     "listing_words": "log splitters",
+     "recall_words": "Log Splitter"
+    },
+    {
+     "kind": "look",
+     "listing_words": "25 Ton",
+     "recall_words": "25 Ton"
+    }
+   ],
+   "differences": [],
+   "lookFor": "Brand names are located on the side of the log splitters and model numbers are on the log splitters.",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Country Tuff",
+      "recall_words": "Country Tuff"
+     },
+     {
+      "kind": "name",
+      "listing_words": "log splitters",
+      "recall_words": "Log Splitter"
+     },
+     {
+      "kind": "code",
+      "listing_words": "CT25TKO-1",
+      "recall_words": "CT25TKO-1"
+     },
+     {
+      "kind": "look",
+      "listing_words": "25 Ton",
+      "recall_words": "25 Ton"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "Brand names are located on the side of the log splitters and model numbers are on the log splitters."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "Brand names are located on the side of the log splitters and model numbers are on the log splitters."
+   },
+   "name": {
+    "id": "24208",
+    "score": 0.9246336045050382
+   },
+   "bar": ""
+  },
+  {
+   "key": "4f4870d1709ae18e",
+   "product": "Build-A-Bear Workshop Heartwarming Hugs Bear 2",
+   "real": true,
+   "us": [
+    "26457"
+   ],
+   "candidates": [
+    "26457",
+    "24183",
+    "25204",
+    "26133",
+    "26139"
+   ],
+   "rightInFive": true,
+   "picked": "26457",
+   "answer": "none",
+   "rule": "The doubter found a different model.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Build-A-Bear Workshop",
+     "recall_words": "Build-A-Bear Workshop"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Heartwarming Hugs Bear 2",
+     "recall_words": "Heartwarming Hugs weighted plush bear"
+    },
+    {
+     "kind": "look",
+     "listing_words": "side pouch containing a heart filled with 2.5 l bs of ceramic beads",
+     "recall_words": "side pouch containing a heart filled with 2.5 pounds of ceramic beads"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "model",
+     "listing_words": "model number is 134464",
+     "recall_words": "model number 034464",
+     "why": "The listing gives a model number that differs from the recalled one in its first digit."
+    }
+   ],
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Build-A-Bear Workshop",
+      "recall_words": "Build-A-Bear Workshop"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Heartwarming Hugs Bear 2",
+      "recall_words": "Heartwarming Hugs weighted plush bear"
+     },
+     {
+      "kind": "look",
+      "listing_words": "side pouch containing a heart filled with 2.5 l bs of ceramic beads",
+      "recall_words": "side pouch containing a heart filled with 2.5 pounds of ceramic beads"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "model number 034464 on the label sewn into the back side of one bear leg"
+   },
+   "doubted": {
+    "differences": [
+     {
+      "kind": "model",
+      "listing_words": "model number is 134464",
+      "recall_words": "model number 034464",
+      "why": "The listing gives a model number that differs from the recalled one in its first digit."
+     }
+    ],
+    "same_product": "no",
+    "look_for": "model number 034464"
+   },
+   "name": {
+    "id": "26457",
+    "score": 0.9999999999999999
+   },
+   "bar": ""
+  },
+  {
+   "key": "abdd663a95e0cf33",
+   "product": "AGA and La Cornue freestanding dual fuel ranges",
+   "real": true,
+   "us": [
+    "26756"
+   ],
+   "candidates": [
+    "26756",
+    "25034",
+    "25427",
+    "27125",
+    "27087"
+   ],
+   "rightInFive": true,
+   "picked": "26756",
+   "answer": "check",
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "AGA",
+     "recall_words": "AGA Elise"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Mercury",
+     "recall_words": "Mercury Series"
+    }
+   ],
+   "differences": [],
+   "lookFor": "rating plate, which is located on the bottom panel of the unit under the storage drawer",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "AGA",
+      "recall_words": "AGA Elise"
+     },
+     {
+      "kind": "brand",
+      "listing_words": "La Cornue",
+      "recall_words": "La Cornue CornuFé"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Mercury",
+      "recall_words": "Mercury Series"
+     },
+     {
+      "kind": "name",
+      "listing_words": "CornuFé",
+      "recall_words": "CornuFé Series"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "rating plate, which is located on the bottom panel of the unit under the storage drawer"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "manufactured between March 19, 2025 and July 24, 2026"
+   },
+   "name": {
+    "id": "26756",
+    "score": 0.7134287462804196
+   },
+   "bar": ""
+  },
+  {
+   "key": "c582762d1e200614",
+   "product": "Various Kawasaki Engines used in certain Bad Boy Mowers, Bobcat, Cub Cadet, Hustler, John Deere, and Kubota Brand Lawn and Garden Equipment",
+   "real": true,
+   "us": [
+    "24256"
+   ],
+   "candidates": [
+    "24256",
+    "24705",
+    "25083",
+    "23163",
+    "24377"
+   ],
+   "rightInFive": true,
+   "picked": "24256",
+   "answer": "check",
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "FX850V",
+     "recall_words": "FX850V"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Bad Boy Mowers",
+     "recall_words": "Bad Boy Mowers"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Kawasaki Engines Used in certain Bad Boy Mowers",
+     "recall_words": "Kawasaki Engines used in Bad Boy Mowers"
+    }
+   ],
+   "differences": [],
+   "lookFor": "The recalled engine model and serial numbers are located on the engine fan housing.",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Bad Boy Mowers",
+      "recall_words": "Bad Boy Mowers"
+     },
+     {
+      "kind": "brand",
+      "listing_words": "Bobcat",
+      "recall_words": "Bobcat"
+     },
+     {
+      "kind": "brand",
+      "listing_words": "Cub Cadet",
+      "recall_words": "Cub Cadet"
+     },
+     {
+      "kind": "brand",
+      "listing_words": "John Deere",
+      "recall_words": "John Deere"
+     },
+     {
+      "kind": "brand",
+      "listing_words": "Kubota",
+      "recall_words": "Kubota"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Kawasaki Engines Used in certain Bad Boy Mowers",
+      "recall_words": "Kawasaki Engines used in Bad Boy Mowers"
+     },
+     {
+      "kind": "code",
+      "listing_words": "FX850V",
+      "recall_words": "FX850V"
+     },
+     {
+      "kind": "code",
+      "listing_words": "FX801V",
+      "recall_words": "FX801V"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "The recalled engine model and serial numbers are located on the engine fan housing. model year 2021-2023"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "The recalled engine model and serial numbers are located on the engine fan housing."
+   },
+   "name": {
+    "id": "24256",
+    "score": 0.9186488801022611
+   },
+   "bar": ""
+  },
+  {
+   "key": "53d46798021166f3",
+   "product": "Bio Ionic One Inch Long Barrel Curling Iron",
+   "real": true,
+   "us": [
+    "26046"
+   ],
+   "candidates": [
+    "26046",
+    "23778",
+    "23167",
+    "23189",
+    "26750"
+   ],
+   "rightInFive": true,
+   "picked": "26046",
+   "answer": "check",
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "LXT-CL-1.0",
+     "recall_words": "LXT-CL-1.0"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Bio Ionic",
+     "recall_words": "Bio Ionic"
+    },
+    {
+     "kind": "name",
+     "listing_words": "One Inch Long Barrel Curling Iron",
+     "recall_words": "One-Inch-Long Barrel Curling Iron"
+    },
+    {
+     "kind": "look",
+     "listing_words": "black handle and a black barrel",
+     "recall_words": "black handle and black barrel"
+    }
+   ],
+   "differences": [],
+   "lookFor": "model number LXT-CL-1.0 with a date code between 0722 and 1223",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Bio Ionic",
+      "recall_words": "Bio Ionic"
+     },
+     {
+      "kind": "name",
+      "listing_words": "One Inch Long Barrel Curling Iron",
+      "recall_words": "One-Inch-Long Barrel Curling Iron"
+     },
+     {
+      "kind": "code",
+      "listing_words": "LXT-CL-1.0",
+      "recall_words": "LXT-CL-1.0"
+     },
+     {
+      "kind": "look",
+      "listing_words": "black handle and a black barrel",
+      "recall_words": "black handle and black barrel"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "model number LXT-CL-1.0 with a date code between 0722 and 1223"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "model number LXT-CL-1.0 with a date code between 0722 and 1223"
+   },
+   "name": {
+    "id": "26046",
+    "score": 0.8259632539893351
+   },
+   "bar": ""
+  },
+  {
+   "key": "7cbea81480240e11",
+   "product": "Forney Industries 3/8 inch x 50-foot Pressure Washer Hose",
+   "real": true,
+   "us": [
+    "27143"
+   ],
+   "candidates": [
+    "27143",
+    "25394",
+    "26452",
+    "26420",
+    "26723"
+   ],
+   "rightInFive": true,
+   "picked": "27143",
+   "answer": "pull",
+   "rule": "Two separate facts match: code and brand.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "75183",
+     "recall_words": "item number 75183"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Forney Industries",
+     "recall_words": "Forney pressure washer hoses"
+    },
+    {
+     "kind": "look",
+     "listing_words": "3/8 inch x 50-foot",
+     "recall_words": "3/8 inch x 50 ft"
+    }
+   ],
+   "differences": [],
+   "lookFor": "item number 75183",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Forney Industries",
+      "recall_words": "Forney pressure washer hoses"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Pressure Washer Hose",
+      "recall_words": "Pressure Washer Hose"
+     },
+     {
+      "kind": "code",
+      "listing_words": "75183",
+      "recall_words": "item number 75183"
+     },
+     {
+      "kind": "look",
+      "listing_words": "3/8 inch x 50-foot",
+      "recall_words": "3/8 inch x 50 ft"
+     },
+     {
+      "kind": "look",
+      "listing_words": "black rubber",
+      "recall_words": "black rubber"
+     }
+    ],
+    "covers": "every_unit",
+    "look_for": "item number 75183, The Forney name printed on the outside of the hose"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "item number 75183"
+   },
+   "name": {
+    "id": "27143",
+    "score": 0.60819803470864
+   },
+   "bar": ""
+  },
+  {
+   "key": "8ee4f0fa0b73cf88",
+   "product": "Belkin Auto-Tracking Stand Pro",
+   "real": true,
+   "us": [
+    "26090"
+   ],
+   "candidates": [
+    "26090",
+    "25061",
+    "25020",
+    "26388",
+    "24347"
+   ],
+   "rightInFive": true,
+   "picked": "26090",
+   "answer": "check",
+   "rule": "Only one matching fact, and pulling an item takes two.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "MMA008",
+     "recall_words": "model number \"MMA008\""
+    }
+   ],
+   "differences": [],
+   "lookFor": "Serial numbers (14 digits) starting with \"57X\"",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "code",
+      "listing_words": "MMA008",
+      "recall_words": "model number \"MMA008\""
+     },
+     {
+      "kind": "code",
+      "listing_words": "57X10F61E00046",
+      "recall_words": "starting with \"57X\""
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "Model number \"MMA008\" is printed on the bottom of the charging stand. Serial numbers (14 digits) starting with \"57X\" are also printed on the bottom of the charging stand."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "Serial numbers (14 digits) starting with \"57X\""
+   },
+   "name": {
+    "id": "26090",
+    "score": 0.40955981643762446
+   },
+   "bar": ""
+  },
+  {
+   "key": "233c36e5db4bc09f",
+   "product": "Various Grundens children’s rain jackets with drawstrings",
+   "real": true,
+   "us": [
+    "26053"
+   ],
+   "candidates": [
+    "26053",
+    "25135",
+    "26240",
+    "26477",
+    "26724"
+   ],
+   "rightInFive": true,
+   "picked": "26053",
+   "answer": "pull",
+   "rule": "Two separate facts match: brand and name.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Grundens",
+     "recall_words": "\"Grundens\" printed on the left chest"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Youth Clipper 282",
+     "recall_words": "Youth Clipper 282"
+    },
+    {
+     "kind": "look",
+     "listing_words": "orange",
+     "recall_words": "orange"
+    }
+   ],
+   "differences": [],
+   "lookFor": "black label with \"Grundens\" and the country of origin in white lettering",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Grundens",
+      "recall_words": "\"Grundens\" printed on the left chest"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Youth Clipper 282",
+      "recall_words": "Youth Clipper 282"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Youth Zenith 282",
+      "recall_words": "Youth Zenith 282"
+     },
+     {
+      "kind": "look",
+      "listing_words": "orange",
+      "recall_words": "orange"
+     }
+    ],
+    "covers": "every_unit",
+    "look_for": "black label with \"Grundens\" and the country of origin in white lettering"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "black label with \"Grundens\" and the country of origin in white lettering"
+   },
+   "name": {
+    "id": "26053",
+    "score": 0.4818079687404143
+   },
+   "bar": ""
+  },
+  {
+   "key": "2621835a9e5315e4",
+   "product": "FURminator deShedding Ultra Premium Dog Conditioner (1 Gallon)",
+   "real": true,
+   "us": [
+    "24257"
+   ],
+   "candidates": [
+    "24257",
+    "25027",
+    "26581",
+    "24224",
+    "26734"
+   ],
+   "rightInFive": true,
+   "picked": "24257",
+   "answer": "check",
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "854460001073",
+     "recall_words": "854460001073"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "FURminator",
+     "recall_words": "FURminator"
+    },
+    {
+     "kind": "name",
+     "listing_words": "deShedding Ultra Premium Dog Conditioner",
+     "recall_words": "deShedding Ultra Premium Conditioner"
+    },
+    {
+     "kind": "look",
+     "listing_words": "clear containers have a black label",
+     "recall_words": "clear one gallon (128 ounce) container. The product has a black label"
+    }
+   ],
+   "differences": [],
+   "lookFor": "854460001073, 211102, 220402",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "FURminator",
+      "recall_words": "FURminator"
+     },
+     {
+      "kind": "name",
+      "listing_words": "deShedding Ultra Premium Dog Conditioner",
+      "recall_words": "deShedding Ultra Premium Conditioner"
+     },
+     {
+      "kind": "code",
+      "listing_words": "854460001073",
+      "recall_words": "854460001073"
+     },
+     {
+      "kind": "look",
+      "listing_words": "clear containers have a black label",
+      "recall_words": "clear one gallon (128 ounce) container. The product has a black label"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "Lot numbers are printed on the bottom of the container. Affected lot numbers for units sold without a pump are 211102 and affected lot numbers for units sold with a pump are between 220402 and 240152."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "Lot numbers are printed on the bottom of the container. Affected lot numbers for units sold without a pump are 211102 and affected lot numbers for units sold with a pump are between 220402 and 240152."
+   },
+   "name": {
+    "id": "24257",
+    "score": 0.7980988082723806
+   },
+   "bar": "24257"
+  },
+  {
+   "key": "99094685d654f3ee",
+   "product": "Boon Flair & Flair Elite High Chair",
+   "real": true,
+   "us": [
+    "23272"
+   ],
+   "candidates": [
+    "23272",
+    "25706",
+    "24362",
+    "23134",
+    "26061"
+   ],
+   "rightInFive": true,
+   "picked": "23272",
+   "answer": "check",
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "B701",
+     "recall_words": "B701"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Boon Flair",
+     "recall_words": "Boon Flair"
+    }
+   ],
+   "differences": [],
+   "lookFor": "label located under the base of the highchair",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Boon Flair",
+      "recall_words": "Boon Flair"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Flair Elite High Chair",
+      "recall_words": "Flair Elite highchairs"
+     },
+     {
+      "kind": "code",
+      "listing_words": "B701",
+      "recall_words": "B701"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "label located under the base of the highchair"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "The model number and manufacturing date code are printed on a label located under the base of the highchair."
+   },
+   "name": {
+    "id": "23272",
+    "score": 0.7327796191573436
+   },
+   "bar": ""
+  },
+  {
+   "key": "8e53ccb0d2ada764",
+   "product": "Patagonia Infant Capilene Midweight Base Layer Set",
+   "real": true,
+   "us": [
+    "23138"
+   ],
+   "candidates": [
+    "23138",
+    "24145",
+    "25291"
+   ],
+   "rightInFive": true,
+   "picked": "23138",
+   "answer": "check",
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "style number 60910",
+     "recall_words": "style number 60910"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Patagonia Infant Capilene Midweight Base Layer Set",
+     "recall_words": "Patagonia Infant Capilene Midweight Base Layer Sets"
+    },
+    {
+     "kind": "look",
+     "listing_words": "knitted polyester long sleeved bodysuit",
+     "recall_words": "knitted polyester long sleeved bodysuit"
+    }
+   ],
+   "differences": [],
+   "lookFor": "The style number is printed on a sewn-in label inside the garment in the form STY60910FA21 for the Fall 2021 style and STY60910FA22",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Patagonia Infant Capilene Midweight Base Layer Set",
+      "recall_words": "Patagonia Infant Capilene Midweight Base Layer Sets"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Infant Capilene Midweight Base Layer Sets",
+      "recall_words": "Infant Capilene Midweight Base Layer Sets"
+     },
+     {
+      "kind": "code",
+      "listing_words": "style number 60910",
+      "recall_words": "style number 60910"
+     },
+     {
+      "kind": "look",
+      "listing_words": "knitted polyester long sleeved bodysuit",
+      "recall_words": "knitted polyester long sleeved bodysuit"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "The style number is printed on a sewn-in label inside the garment in the form STY60910FA21 for the Fall 2021 style and STY60910FA22"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "STY60910FA21 for the Fall 2021 style and STY60910FA22 for the Fall 2022 style"
+   },
+   "name": {
+    "id": "23138",
+    "score": 1.0000000000000002
+   },
+   "bar": ""
+  },
+  {
+   "key": "df0bd918ea772410",
+   "product": "DeWalt 70,000-BTU Outdoor Portable Cordless Forced Air Propane Heater",
+   "real": true,
+   "us": [
+    "25203"
+   ],
+   "candidates": [
+    "25203",
+    "24137",
+    "26777",
+    "25367",
+    "24345"
+   ],
+   "rightInFive": true,
+   "picked": "25203",
+   "answer": "check",
+   "rule": "The doubter found a different version.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "DXH70CFAVX",
+     "recall_words": "model number DXH70CFAVX"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "DeWalt",
+     "recall_words": "DEWALT"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Outdoor Portable Cordless Forced Air Propane Heater",
+     "recall_words": "outdoor portable cordless forced air propane heaters"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "version",
+     "listing_words": "089301012424",
+     "recall_words": "089301008588",
+     "why": "The barcodes differ, which could mean another version or package, although the model number matches the recall."
+    }
+   ],
+   "lookFor": "The model number is located on the hang tag.",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "DeWalt",
+      "recall_words": "DEWALT"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Outdoor Portable Cordless Forced Air Propane Heater",
+      "recall_words": "outdoor portable cordless forced air propane heaters"
+     },
+     {
+      "kind": "code",
+      "listing_words": "DXH70CFAVX",
+      "recall_words": "model number DXH70CFAVX"
+     }
+    ],
+    "covers": "every_unit",
+    "look_for": "The model number is located on the hang tag."
+   },
+   "doubted": {
+    "differences": [
+     {
+      "kind": "version",
+      "listing_words": "089301012424",
+      "recall_words": "089301008588",
+      "why": "The barcodes differ, which could mean another version or package, although the model number matches the recall."
+     }
+    ],
+    "same_product": "cannot_tell",
+    "look_for": "model number DXH70CFAVX"
+   },
+   "name": {
+    "id": "25203",
+    "score": 0.8104141367960395
+   },
+   "bar": ""
+  },
+  {
+   "key": "92f56e168e03479b",
+   "product": "The Laundress fabric conditioners",
+   "real": true,
+   "us": [
+    "23172"
+   ],
+   "candidates": [
+    "23172",
+    "26581",
+    "24257",
+    "26734",
+    "25320"
+   ],
+   "rightInFive": true,
+   "picked": "23172",
+   "answer": "check",
+   "rule": "Only one matching fact, and pulling an item takes two.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "The Laundress fabric conditioners",
+     "recall_words": "The Laundress Fabric Conditioner products"
+    },
+    {
+     "kind": "look",
+     "listing_words": "\"The Laundress – New York\" printed at the top of the label",
+     "recall_words": "\"The Laundress - New York\" printed at the top of the label"
+    }
+   ],
+   "differences": [],
+   "lookFor": "\"The Laundress - New York\" printed at the top of the label",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "The Laundress fabric conditioners",
+      "recall_words": "The Laundress Fabric Conditioner products"
+     },
+     {
+      "kind": "name",
+      "listing_words": "fabric conditioners",
+      "recall_words": "Fabric Conditioners"
+     },
+     {
+      "kind": "look",
+      "listing_words": "\"The Laundress – New York\" printed at the top of the label",
+      "recall_words": "\"The Laundress - New York\" printed at the top of the label"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "\"The Laundress - New York\" printed at the top of the label"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "\"The Laundress - New York\" printed at the top of the label"
+   },
+   "name": {
+    "id": "23172",
+    "score": 0.9999999999999998
+   },
+   "bar": ""
+  },
+  {
+   "key": "336a6174e46e6a11",
+   "product": "Certain models of Cosori-branded Air Fryers",
+   "real": true,
+   "us": [
+    "23130"
+   ],
+   "candidates": [
+    "23130",
+    "24159",
+    "23794",
+    "24051",
+    "27069"
+   ],
+   "rightInFive": true,
+   "picked": "23130",
+   "answer": "check",
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "CP137-AF-RXB",
+     "recall_words": "CP137-AF-RXB"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Cosori-branded Air Fryers",
+     "recall_words": "Cosori air fryers"
+    }
+   ],
+   "differences": [],
+   "lookFor": "The model number is printed on the bottom label of each unit",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Cosori-branded Air Fryers",
+      "recall_words": "Cosori air fryers"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Air Fryers",
+      "recall_words": "Air Fryers"
+     },
+     {
+      "kind": "code",
+      "listing_words": "CP137-AF-RXB",
+      "recall_words": "CP137-AF-RXB"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "The model number is printed on the bottom label of each unit"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "The model number is printed on the bottom label of each unit"
+   },
+   "name": {
+    "id": "23130",
+    "score": 0.5721652285498644
+   },
+   "bar": ""
+  },
+  {
+   "key": "772bccd822a6a2bd",
+   "product": "Best Lighting High Bay LED Light Fixtures",
+   "real": true,
+   "us": [
+    "24302"
+   ],
+   "candidates": [
+    "24302",
+    "26599",
+    "25058",
+    "26278",
+    "26479"
+   ],
+   "rightInFive": true,
+   "picked": "24302",
+   "answer": "pull",
+   "rule": "Two separate facts match: code and brand and name.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "LEDFHB90, LEDFHB105, LEDFHB135",
+     "recall_words": "LEDFHB90, LEDFHB105, LEDFHB135"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Best Lighting Products",
+     "recall_words": "Best Lighting Products"
+    },
+    {
+     "kind": "name",
+     "listing_words": "LEDFHB line of high bay light fixtures",
+     "recall_words": "LEDFHB line of high bay light fixtures"
+    },
+    {
+     "kind": "look",
+     "listing_words": "sold in white",
+     "recall_words": "sold in white"
+    }
+   ],
+   "differences": [],
+   "lookFor": "The model name and number can be found on a label on the back of the recalled fixtures.",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Best Lighting Products",
+      "recall_words": "Best Lighting Products"
+     },
+     {
+      "kind": "name",
+      "listing_words": "LEDFHB line of high bay light fixtures",
+      "recall_words": "LEDFHB line of high bay light fixtures"
+     },
+     {
+      "kind": "code",
+      "listing_words": "LEDFHB90, LEDFHB105, LEDFHB135",
+      "recall_words": "LEDFHB90, LEDFHB105, LEDFHB135"
+     },
+     {
+      "kind": "look",
+      "listing_words": "sold in white",
+      "recall_words": "sold in white"
+     }
+    ],
+    "covers": "every_unit",
+    "look_for": "The model name and number can be found on a label on the back of the recalled fixtures."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "LEDFHB90, LEDFHB105, LEDFHB135, LEDFHB178, LEDFHB180, LEDFHB215, LEDFHB265, LEDFHB320 and LEDFHB425"
+   },
+   "name": {
+    "id": "24302",
+    "score": 0.9999999999999999
+   },
+   "bar": ""
+  },
+  {
+   "key": "ff382265817affec",
+   "product": "C2 Detachable Crank Cocking Aid by Excalibur Crossbow Inc",
+   "real": true,
+   "us": [
+    "24180"
+   ],
+   "candidates": [
+    "24180",
+    "24174",
+    "25408",
+    "25142",
+    "25110"
+   ],
+   "rightInFive": true,
+   "picked": "24180",
+   "answer": "check",
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "model number 2199",
+     "recall_words": "part number 2199"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Excalibur Crossbow",
+     "recall_words": "Excalibur Crossbow's"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Crank Cocking Aid",
+     "recall_words": "Crank Cocking Aid"
+    }
+   ],
+   "differences": [],
+   "lookFor": "part number 2199 and the UPC number 626192021991 are located on the packaging",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Excalibur Crossbow",
+      "recall_words": "Excalibur Crossbow's"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Crank Cocking Aid",
+      "recall_words": "Crank Cocking Aid"
+     },
+     {
+      "kind": "code",
+      "listing_words": "model number 2199",
+      "recall_words": "part number 2199"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "part number 2199 and the UPC number 626192021991 are located on the packaging"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "The part number 2199 and the UPC number 626192021991"
+   },
+   "name": {
+    "id": "24180",
+    "score": 0.9407948196007007
+   },
+   "bar": ""
+  },
+  {
+   "key": "b4b430e7885e7cf4",
+   "product": "Fisher & Paykel Branded 30”, 36” & 48” Freestanding Professional Gas Ranges with a gas oven",
+   "real": true,
+   "us": [
+    "26419"
+   ],
+   "candidates": [
+    "26419",
+    "23107",
+    "24028",
+    "26756",
+    "26333"
+   ],
+   "rightInFive": true,
+   "picked": "26419",
+   "answer": "check",
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "RGV3-305-N",
+     "recall_words": "RGV3-305-N"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Fisher & Paykel",
+     "recall_words": "Fisher & Paykel"
+    }
+   ],
+   "differences": [],
+   "lookFor": "rating plate located on either the back of the product or behind the front kick strip",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Fisher & Paykel",
+      "recall_words": "Fisher & Paykel"
+     },
+     {
+      "kind": "name",
+      "listing_words": "RGV3-305-N",
+      "recall_words": "RGV3 models"
+     },
+     {
+      "kind": "code",
+      "listing_words": "RGV3-305-N",
+      "recall_words": "RGV3-305-N"
+     },
+     {
+      "kind": "code",
+      "listing_words": "822843828494",
+      "recall_words": "822843828494"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "rating plate located on either the back of the product or behind the front kick strip"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "serial number starting with EEV, ERV, EAV, EYV, EUV, ELV or RFV"
+   },
+   "name": {
+    "id": "26419",
+    "score": 0.7458032243239827
+   },
+   "bar": "26419"
+  },
+  {
+   "key": "960bf755b46157c6",
+   "product": "Hopper® M20 Soft Backpack Cooler, Hopper® M30 Soft Cooler, SideKick Dry® Gear Case",
+   "real": true,
+   "us": [
+    "23145"
+   ],
+   "candidates": [
+    "23145",
+    "26553",
+    "25253",
+    "27093",
+    "25027"
+   ],
+   "rightInFive": true,
+   "picked": "23145",
+   "answer": "check",
+   "rule": "Only one matching fact, and pulling an item takes two.",
+   "facts": [
+    {
+     "kind": "name",
+     "listing_words": "Hopper® M20 Soft Backpack Cooler",
+     "recall_words": "Hopper M20 Soft Backpack Cooler"
+    }
+   ],
+   "differences": [],
+   "lookFor": "brand name YETI displayed on the front",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "name",
+      "listing_words": "Hopper® M20 Soft Backpack Cooler",
+      "recall_words": "Hopper M20 Soft Backpack Cooler"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Hopper® 1.0 M30. Soft Cooler.",
+      "recall_words": "Hopper M30 Soft Cooler 1.0 and 2.0"
+     },
+     {
+      "kind": "name",
+      "listing_words": "SideKick Dry®. Gear Case/Pouch.",
+      "recall_words": "SideKick Dry Gear Case"
+     }
+    ],
+    "covers": "every_unit",
+    "look_for": "YETI displayed on the front. hang tag with the product name"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "brand name YETI displayed on the front"
+   },
+   "name": {
+    "id": "23145",
+    "score": 0.3773783479786978
+   },
+   "bar": ""
+  },
+  {
+   "key": "6bb3c2c5a6b623c1",
+   "product": "Thule RideAlong Child Bike Seat",
+   "real": true,
+   "us": [
+    "24182"
+   ],
+   "candidates": [
+    "24182",
+    "26151",
+    "24092"
+   ],
+   "rightInFive": true,
+   "picked": "24182",
+   "answer": "check",
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "100107",
+     "recall_words": "model number 100107"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Thule",
+     "recall_words": "Thule"
+    },
+    {
+     "kind": "name",
+     "listing_words": "RideAlong Child Bike Seat",
+     "recall_words": "RideAlong rear-mounted Child Bike Seats"
+    },
+    {
+     "kind": "look",
+     "listing_words": "Grey with black seat",
+     "recall_words": "sold in gray with a black 3-point harness padding"
+    }
+   ],
+   "differences": [],
+   "lookFor": "model number and date code can be found on the bottom side of the seat",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Thule",
+      "recall_words": "Thule"
+     },
+     {
+      "kind": "name",
+      "listing_words": "RideAlong Child Bike Seat",
+      "recall_words": "RideAlong rear-mounted Child Bike Seats"
+     },
+     {
+      "kind": "code",
+      "listing_words": "100107",
+      "recall_words": "model number 100107"
+     },
+     {
+      "kind": "look",
+      "listing_words": "Grey with black seat",
+      "recall_words": "sold in gray with a black 3-point harness padding"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "model number and date code can be found on the bottom side of the seat"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "model number 100107 and date codes 21/3-23/10"
+   },
+   "name": {
+    "id": "24182",
+    "score": 0.791797720881634
+   },
+   "bar": ""
+  },
+  {
+   "key": "3eb03c6877d7ebe1",
+   "product": "Maverick Coastal 60-Inch Outdoor Ceiling Fan",
+   "real": true,
+   "us": [
+    "24094"
+   ],
+   "candidates": [
+    "24094",
+    "26702",
+    "26177",
+    "25468",
+    "26661"
+   ],
+   "rightInFive": true,
+   "picked": "24094",
+   "answer": "pull",
+   "rule": "Two separate facts match: code and brand and name.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "3MGMR60XXX",
+     "recall_words": "Model number 3MGMR60XXX"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Visual Comfort & Co.",
+     "recall_words": "Visual Comfort & Co.'s"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Maverick Coastal 60-Inch Outdoor Ceiling Fan",
+     "recall_words": "Maverick Coastal 60-inch Outdoor Ceiling Fans"
+    },
+    {
+     "kind": "look",
+     "listing_words": "white (SKU number",
+     "recall_words": "white and black finishes"
+    }
+   ],
+   "differences": [],
+   "lookFor": "Model number 3MGMR60XXX is printed on a white label located at the top of the fan motor.",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Visual Comfort & Co.",
+      "recall_words": "Visual Comfort & Co.'s"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Maverick Coastal 60-Inch Outdoor Ceiling Fan",
+      "recall_words": "Maverick Coastal 60-inch Outdoor Ceiling Fans"
+     },
+     {
+      "kind": "code",
+      "listing_words": "3MGMR60XXX",
+      "recall_words": "Model number 3MGMR60XXX"
+     },
+     {
+      "kind": "look",
+      "listing_words": "white (SKU number",
+      "recall_words": "white and black finishes"
+     }
+    ],
+    "covers": "every_unit",
+    "look_for": "Model number 3MGMR60XXX is printed on a white label located at the top of the fan motor."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "Model number 3MGMR60XXX is printed on a white label located at the top of the fan motor."
+   },
+   "name": {
+    "id": "24094",
+    "score": 0.794949370344793
+   },
+   "bar": ""
+  },
+  {
+   "key": "193810ad3d150b82",
+   "product": "Lexmark specialty printers",
+   "real": true,
+   "us": [
+    "25090"
+   ],
+   "candidates": [
+    "25090",
+    "23167",
+    "24264",
+    "26540",
+    "26064"
+   ],
+   "rightInFive": true,
+   "picked": "25090",
+   "answer": "pull",
+   "rule": "Two separate facts match: code and brand and name.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "model numbers MS725dvn and MX725adve",
+     "recall_words": "models MS725dvn and MX725adve"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Lexmark specialty printers",
+     "recall_words": "Lexmark specialty printers"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Lexmark specialty printers",
+     "recall_words": "Specialty Printers"
+    },
+    {
+     "kind": "look",
+     "listing_words": "white on the front, black on the top and sides",
+     "recall_words": "white front and black top and sides"
+    }
+   ],
+   "differences": [],
+   "lookFor": "The model numbers are located on the top cover and door of the printers.",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Lexmark specialty printers",
+      "recall_words": "Lexmark specialty printers"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Lexmark specialty printers",
+      "recall_words": "Specialty Printers"
+     },
+     {
+      "kind": "code",
+      "listing_words": "model numbers MS725dvn and MX725adve",
+      "recall_words": "models MS725dvn and MX725adve"
+     },
+     {
+      "kind": "look",
+      "listing_words": "white on the front, black on the top and sides",
+      "recall_words": "white front and black top and sides"
+     }
+    ],
+    "covers": "every_unit",
+    "look_for": "The model numbers are located on the top cover and door of the printers."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "model numbers are located on the top cover and door"
+   },
+   "name": {
+    "id": "25090",
+    "score": 0.7220179816157994
+   },
+   "bar": ""
+  },
+  {
+   "key": "004262f83c68dad7",
+   "product": "ESR HaloLock Wireless Power Bank",
+   "real": true,
+   "us": [
+    "25437"
+   ],
+   "candidates": [
+    "26011",
+    "25437",
+    "24287",
+    "26090",
+    "25061"
+   ],
+   "rightInFive": true,
+   "picked": "26011",
+   "answer": "check",
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "2G505B",
+     "recall_words": "models 2G520, 2G505B and 2G512B"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "ESR",
+     "recall_words": "ESR"
+    },
+    {
+     "kind": "name",
+     "listing_words": "ESR HaloLock Wireless Power Bank",
+     "recall_words": "ESR HaloLock wireless power banks"
+    },
+    {
+     "kind": "look",
+     "listing_words": "Dark blue",
+     "recall_words": "dark blue, light blue, gray, white and black"
+    }
+   ],
+   "differences": [],
+   "lookFor": "\"ESR\" is printed on the back and the model numbers are printed on the right side",
+   "seen": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "ESR",
+      "recall_words": "ESR"
+     },
+     {
+      "kind": "name",
+      "listing_words": "ESR HaloLock Wireless Power Bank",
+      "recall_words": "ESR HaloLock wireless power banks"
+     },
+     {
+      "kind": "code",
+      "listing_words": "2G520",
+      "recall_words": "model numbers 2G520, 2G505B and 2G512B"
+     },
+     {
+      "kind": "code",
+      "listing_words": "2G505B",
+      "recall_words": "models 2G520, 2G505B and 2G512B"
+     },
+     {
+      "kind": "code",
+      "listing_words": "2G512B",
+      "recall_words": "2G512B were sold in dark blue"
+     },
+     {
+      "kind": "look",
+      "listing_words": "Dark blue",
+      "recall_words": "dark blue, light blue, gray, white and black"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "\"ESR\" is printed on the back and the model numbers are printed on the right side"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "model numbers are printed on the right side"
+   },
+   "name": {
+    "id": "25437",
+    "score": 1.0000000000000002
+   },
+   "bar": ""
+  },
+  {
+   "key": "3f0b9b49e9d39ab7",
+   "product": "NordicTrack iSelect Voice-controlled Adjustable Dumbbells with model number NTSAW23020",
+   "real": false,
+   "us": [
+    "24102"
+   ],
+   "candidates": [
+    "24310",
+    "26431",
+    "26486",
+    "25184",
+    "25311"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   },
+   "name": {
+    "id": "26486",
+    "score": 0.20779578401996357
+   },
+   "bar": ""
+  },
+  {
+   "key": "d467e7c260f137df",
+   "product": "IKEA 365+ VÄRDEFULL Garlic press",
+   "real": false,
+   "us": [
+    "25420"
+   ],
+   "candidates": [
+    "23159",
+    "24024",
+    "23118",
+    "24344",
+    "24125"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   },
+   "name": {
+    "id": "23159",
+    "score": 0.20712998689343276
+   },
+   "bar": ""
+  },
+  {
+   "key": "8249b23c840588bd",
+   "product": "Petzl SIMBA CLIMBING, SIMBA PARK SWAN EASYFIT STEEL and SWAN EASYFIT STAINLESS harnesses",
+   "real": false,
+   "us": [
+    "26487"
+   ],
+   "candidates": [
+    "24358",
+    "26488",
+    "26347",
+    "25181",
+    "26343"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   },
+   "name": {
+    "id": "24358",
+    "score": 0.34072580576497385
+   },
+   "bar": ""
+  },
+  {
+   "key": "c7de247e92aaadd1",
+   "product": "HEAD Alpine Ski Boots",
+   "real": false,
+   "us": [
+    "26395"
+   ],
+   "candidates": [
+    "24191",
+    "23131",
+    "24021",
+    "24719",
+    "24072"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   },
+   "name": {
+    "id": "24191",
+    "score": 0.3058378051214149
+   },
+   "bar": ""
+  },
+  {
+   "key": "5ff4ba069f004ebb",
+   "product": "RYOBI branded 40V cordless 24” hedge trimmer",
+   "real": false,
+   "us": [
+    "25334"
+   ],
+   "candidates": [
+    "23212",
+    "25127",
+    "25452",
+    "25187",
+    "25071"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   },
+   "name": {
+    "id": "23212",
+    "score": 0.38773903847441105
+   },
+   "bar": ""
+  },
+  {
+   "key": "adfd29efe47ecf81",
+   "product": "SKIMS Children's Fleece Sleep Set",
+   "real": false,
+   "us": [
+    "24216"
+   ],
+   "candidates": [
+    "23744",
+    "25161",
+    "24296",
+    "24152",
+    "23122"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   },
+   "name": {
+    "id": "23724",
+    "score": 0.14271007873254657
+   },
+   "bar": ""
+  },
+  {
+   "key": "cf0eddb46dd41e09",
+   "product": "SRAM 12-speed Shift Brake Levers",
+   "real": false,
+   "us": [
+    "24103"
+   ],
+   "candidates": [
+    "27132",
+    "23169",
+    "26088",
+    "24347",
+    "24266"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   },
+   "name": {
+    "id": "27132",
+    "score": 0.20980711307550987
+   },
+   "bar": ""
+  },
+  {
+   "key": "40f121dcfe710eb5",
+   "product": "HotHands Rechargeable Hand Warmers",
+   "real": false,
+   "us": [
+    "27011"
+   ],
+   "candidates": [
+    "27009",
+    "27153",
+    "26659",
+    "27097",
+    "24067"
+   ],
+   "rightInFive": false,
+   "picked": "27153",
+   "answer": "none",
+   "rule": "The doubter found a different brand.",
+   "facts": [
+    {
+     "kind": "name",
+     "listing_words": "HotHands Rechargeable Hand Warmers",
+     "recall_words": "CLAM Rechargeable Hand Warmers"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "brand",
+     "listing_words": "HotHands",
+     "recall_words": "CLAM-branded",
+     "why": "The listing is a HotHands item, while the notice covers CLAM-branded warmers."
+    },
+    {
+     "kind": "model",
+     "listing_words": "H163650",
+     "recall_words": "OC-H01",
+     "why": "The model numbers do not match."
+    },
+    {
+     "kind": "color",
+     "listing_words": "white with orange",
+     "recall_words": "gray with blue",
+     "why": "The notice covers a different color combination."
+    }
+   ],
+   "seen": {
+    "candidate": 2,
+    "facts": [
+     {
+      "kind": "name",
+      "listing_words": "HotHands Rechargeable Hand Warmers",
+      "recall_words": "CLAM Rechargeable Hand Warmers"
+     }
+    ],
+    "covers": "every_unit",
+    "look_for": ""
+   },
+   "doubted": {
+    "differences": [
+     {
+      "kind": "brand",
+      "listing_words": "HotHands",
+      "recall_words": "CLAM-branded",
+      "why": "The listing is a HotHands item, while the notice covers CLAM-branded warmers."
+     },
+     {
+      "kind": "model",
+      "listing_words": "H163650",
+      "recall_words": "OC-H01",
+      "why": "The model numbers do not match."
+     },
+     {
+      "kind": "color",
+      "listing_words": "white with orange",
+      "recall_words": "gray with blue",
+      "why": "The notice covers a different color combination."
+     }
+    ],
+    "same_product": "no",
+    "look_for": "white “CLAM” logo is printed on the top of the hand warmers"
+   },
+   "name": {
+    "id": "27153",
+    "score": 0.4209900777049967
+   },
+   "bar": ""
+  },
+  {
+   "key": "8b1b94a7f7b7e233",
+   "product": "Medline Adult Portable Bed Rails",
+   "real": false,
+   "us": [
+    "24248"
+   ],
+   "candidates": [
+    "24370",
+    "26077",
+    "26543",
+    "26449",
+    "25282"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   },
+   "name": {
+    "id": "26387",
+    "score": 0.3693396150102399
+   },
+   "bar": ""
+  },
+  {
+   "key": "e07dcde169e583cd",
+   "product": "C.A.M.P. Nimbus Lock Carabiners",
+   "real": false,
+   "us": [
+    "25444"
+   ],
+   "candidates": [
+    "27070",
+    "26373",
+    "25130",
+    "24011",
+    "27015"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   },
+   "name": {
+    "id": "27070",
+    "score": 0.18044513001050205
+   },
+   "bar": ""
+  },
+  {
+   "key": "db33afaeb625747d",
+   "product": "Vesta Tankless Hot Water Heater",
+   "real": false,
+   "us": [
+    "26026"
+   ],
+   "candidates": [
+    "24137",
+    "26224",
+    "26539",
+    "23243",
+    "27013"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   },
+   "name": {
+    "id": "24137",
+    "score": 0.47509508572439046
+   },
+   "bar": ""
+  },
+  {
+   "key": "6a890885999e0b2c",
+   "product": "Jeune French Contemporary Upholstered Panel Crib",
+   "real": false,
+   "us": [
+    "24331"
+   ],
+   "candidates": [
+    "23775",
+    "25054",
+    "26329",
+    "24084",
+    "24372"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   },
+   "name": {
+    "id": "26177",
+    "score": 0.20262271954587255
+   },
+   "bar": ""
+  },
+  {
+   "key": "53d46798021166f3",
+   "product": "Bio Ionic One Inch Long Barrel Curling Iron",
+   "real": false,
+   "us": [
+    "26046"
+   ],
+   "candidates": [
+    "23778",
+    "23167",
+    "23189",
+    "26750",
+    "26030"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   },
+   "name": {
+    "id": "24209",
+    "score": 0.16494590625149122
+   },
+   "bar": ""
+  },
+  {
+   "key": "7cbea81480240e11",
+   "product": "Forney Industries 3/8 inch x 50-foot Pressure Washer Hose",
+   "real": false,
+   "us": [
+    "27143"
+   ],
+   "candidates": [
+    "25394",
+    "26452",
+    "26420",
+    "26723",
+    "26406"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   },
+   "name": {
+    "id": "27084",
+    "score": 0.24853812347002427
+   },
+   "bar": ""
+  },
+  {
+   "key": "8ee4f0fa0b73cf88",
+   "product": "Belkin Auto-Tracking Stand Pro",
+   "real": false,
+   "us": [
+    "26090"
+   ],
+   "candidates": [
+    "25061",
+    "25020",
+    "26388",
+    "24347",
+    "25165"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   },
+   "name": {
+    "id": "25061",
+    "score": 0.21708596449821185
+   },
+   "bar": ""
+  },
+  {
+   "key": "233c36e5db4bc09f",
+   "product": "Various Grundens children’s rain jackets with drawstrings",
+   "real": false,
+   "us": [
+    "26053"
+   ],
+   "candidates": [
+    "25135",
+    "26240",
+    "26477",
+    "26724",
+    "24152"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   },
+   "name": {
+    "id": "25135",
+    "score": 0.3152146549028413
+   },
+   "bar": ""
+  },
+  {
+   "key": "2621835a9e5315e4",
+   "product": "FURminator deShedding Ultra Premium Dog Conditioner (1 Gallon)",
+   "real": false,
+   "us": [
+    "24257"
+   ],
+   "candidates": [
+    "25027",
+    "26581",
+    "24224",
+    "26734",
+    "23779"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   },
+   "name": {
+    "id": "23172",
+    "score": 0.19781061837999597
+   },
+   "bar": ""
+  },
+  {
+   "key": "99094685d654f3ee",
+   "product": "Boon Flair & Flair Elite High Chair",
+   "real": false,
+   "us": [
+    "23272"
+   ],
+   "candidates": [
+    "25706",
+    "24362",
+    "23134",
+    "26061",
+    "26202"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   },
+   "name": {
+    "id": "26530",
+    "score": 0.24261955040939506
+   },
+   "bar": ""
+  },
+  {
+   "key": "8e53ccb0d2ada764",
+   "product": "Patagonia Infant Capilene Midweight Base Layer Set",
+   "real": false,
+   "us": [
+    "23138"
+   ],
+   "candidates": [
+    "24145",
+    "25291"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   },
+   "name": {
+    "id": "25312",
+    "score": 0.07699943465630113
+   },
+   "bar": ""
+  },
+  {
+   "key": "df0bd918ea772410",
+   "product": "DeWalt 70,000-BTU Outdoor Portable Cordless Forced Air Propane Heater",
+   "real": false,
+   "us": [
+    "25203"
+   ],
+   "candidates": [
+    "24137",
+    "26777",
+    "25367",
+    "24345",
+    "23148"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   },
+   "name": {
+    "id": "26777",
+    "score": 0.2093160623420448
+   },
+   "bar": ""
+  },
+  {
+   "key": "92f56e168e03479b",
+   "product": "The Laundress fabric conditioners",
+   "real": false,
+   "us": [
+    "23172"
+   ],
+   "candidates": [
+    "26581",
+    "24257",
+    "26734",
+    "25320",
+    "26776"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   },
+   "name": {
+    "id": "25320",
+    "score": 0.26167849824039047
+   },
+   "bar": ""
+  },
+  {
+   "key": "336a6174e46e6a11",
+   "product": "Certain models of Cosori-branded Air Fryers",
+   "real": false,
+   "us": [
+    "23130"
+   ],
+   "candidates": [
+    "24159",
+    "23794",
+    "24051",
+    "27069",
+    "24260"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   },
+   "name": {
+    "id": "23794",
+    "score": 0.3492629209542372
+   },
+   "bar": ""
+  },
+  {
+   "key": "772bccd822a6a2bd",
+   "product": "Best Lighting High Bay LED Light Fixtures",
+   "real": false,
+   "us": [
+    "24302"
+   ],
+   "candidates": [
+    "26599",
+    "25058",
+    "26278",
+    "26479",
+    "25301"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   },
+   "name": {
+    "id": "25058",
+    "score": 0.5662107943435135
+   },
+   "bar": ""
+  },
+  {
+   "key": "b4b430e7885e7cf4",
+   "product": "Fisher & Paykel Branded 30”, 36” & 48” Freestanding Professional Gas Ranges with a gas oven",
+   "real": false,
+   "us": [
+    "26419"
+   ],
+   "candidates": [
+    "23107",
+    "24028",
+    "26756",
+    "26333",
+    "25034"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   },
+   "name": {
+    "id": "23107",
+    "score": 0.2554512450339184
+   },
+   "bar": ""
+  },
+  {
+   "key": "960bf755b46157c6",
+   "product": "Hopper® M20 Soft Backpack Cooler, Hopper® M30 Soft Cooler, SideKick Dry® Gear Case",
+   "real": false,
+   "us": [
+    "23145"
+   ],
+   "candidates": [
+    "26553",
+    "25253",
+    "27093",
+    "25027",
+    "24146"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   },
+   "name": {
+    "id": "26553",
+    "score": 0.14863771091725655
+   },
+   "bar": ""
+  },
+  {
+   "key": "6bb3c2c5a6b623c1",
+   "product": "Thule RideAlong Child Bike Seat",
+   "real": false,
+   "us": [
+    "24182"
+   ],
+   "candidates": [
+    "26151",
+    "24092",
+    "26035"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   },
+   "name": {
+    "id": "25286",
+    "score": 0.12351907738470322
+   },
+   "bar": ""
+  },
+  {
+   "key": "3eb03c6877d7ebe1",
+   "product": "Maverick Coastal 60-Inch Outdoor Ceiling Fan",
+   "real": false,
+   "us": [
+    "24094"
+   ],
+   "candidates": [
+    "26702",
+    "26177",
+    "25468",
+    "26661",
+    "24735"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   },
+   "name": {
+    "id": "26702",
+    "score": 0.14445071652176816
+   },
+   "bar": ""
+  },
+  {
+   "key": "193810ad3d150b82",
+   "product": "Lexmark specialty printers",
+   "real": false,
+   "us": [
+    "25090"
+   ],
+   "candidates": [
+    "23167",
+    "24264",
+    "26540",
+    "26064",
+    "27069"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   },
+   "name": {
+    "id": "24264",
+    "score": 0.2772201657973117
+   },
+   "bar": ""
+  },
+  {
+   "key": "a233c392de14d9cc",
+   "product": "Window Opening Control Devices applied to Andersen 100 Series Casement Windows",
+   "real": false,
+   "us": [
+    "26306"
+   ],
+   "candidates": [
+    "23722",
+    "24732",
+    "25212",
+    "27152",
+    "24717"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   },
+   "name": {
+    "id": "24732",
+    "score": 0.3756677307859353
+   },
+   "bar": ""
+  },
+  {
+   "key": "ba9ca50d1d50b5ad",
+   "product": "Belkin Boost Charge USB-C PD Power Bank 20K",
+   "real": false,
+   "us": [
+    "26090"
+   ],
+   "candidates": [
+    "23147",
+    "25061",
+    "24031",
+    "24344",
+    "24350"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   },
+   "name": {
+    "id": "24031",
+    "score": 0.3342245343737163
+   },
+   "bar": ""
+  },
+  {
+   "key": "1811938ea2c0fa49",
+   "product": "Char-Broil Digital Electric Smokers",
+   "real": false,
+   "us": [
+    "24116"
+   ],
+   "candidates": [
+    "26773",
+    "26618",
+    "27069",
+    "23735",
+    "24235"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   },
+   "name": {
+    "id": "26773",
+    "score": 0.6677716127738726
+   },
+   "bar": ""
+  },
+  {
+   "key": "d4f434375d850cd0",
+   "product": "KidKraft Farm to Table Model Play Kitchen",
+   "real": false,
+   "us": [
+    "25415"
+   ],
+   "candidates": [
+    "23210",
+    "23252",
+    "27103",
+    "26502",
+    "26433"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   },
+   "name": {
+    "id": "26099",
+    "score": 0.20761320468690755
+   },
+   "bar": ""
+  },
+  {
+   "key": "9e8102c1ca580cf1",
+   "product": "Panasonic Flashxpress Toaster Oven, Model No. NB-G205S",
+   "real": false,
+   "us": [
+    "26618"
+   ],
+   "candidates": [
+    "26510",
+    "27069",
+    "24226",
+    "24159",
+    "26605"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   },
+   "name": {
+    "id": "24226",
+    "score": 0.10566910955849389
+   },
+   "bar": ""
+  },
+  {
+   "key": "96936bfc0b498b9a",
+   "product": "Shimano PRO Vibe Bicycle Stem",
+   "real": false,
+   "us": [
+    "23757"
+   ],
+   "candidates": [
+    "23294",
+    "24105",
+    "24194",
+    "24203",
+    "23239"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   },
+   "name": {
+    "id": "24729",
+    "score": 0.2817025385470866
+   },
+   "bar": ""
+  },
+  {
+   "key": "36389fd058ba6bb3",
+   "product": "Crate & Barrel Ana dining chairs",
+   "real": false,
+   "us": [
+    "26059"
+   ],
+   "candidates": [
+    "24209",
+    "23778",
+    "24314",
+    "24010",
+    "26046"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   },
+   "name": {
+    "id": "24209",
+    "score": 0.42494313348859086
+   },
+   "bar": ""
+  },
+  {
+   "key": "829c5ec697a5ce57",
+   "product": "MSR camping cooking pots",
+   "real": false,
+   "us": [
+    "24126"
+   ],
+   "candidates": [
+    "23736",
+    "24013",
+    "26120",
+    "27125",
+    "23096"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   },
+   "name": {
+    "id": "23096",
+    "score": 0.19048822467929047
+   },
+   "bar": ""
+  },
+  {
+   "key": "c29be22807cbb15e",
+   "product": "Bugaboo Dragonfly Stroller seat",
+   "real": false,
+   "us": [
+    "24730"
+   ],
+   "candidates": [
+    "25336",
+    "26568",
+    "25032",
+    "25044",
+    "23161"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   },
+   "name": {
+    "id": "25336",
+    "score": 0.3122177348951952
+   },
+   "bar": ""
+  },
+  {
+   "key": "ec1b2b638ef098b3",
+   "product": "Creativity Street Foam Rollers",
+   "real": false,
+   "us": [
+    "24221"
+   ],
+   "candidates": [
+    "24222",
+    "24019",
+    "24144",
+    "26739",
+    "26452"
+   ],
+   "rightInFive": false,
+   "picked": "24019",
+   "answer": "none",
+   "rule": "The doubter found a different product.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Creativity Street",
+     "recall_words": "Creativity Street"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "product",
+     "listing_words": "Foam Rollers",
+     "recall_words": "Assorted Craft Buttons",
+     "why": "The listing is for foam rollers, while the recall covers craft buttons."
+    },
+    {
+     "kind": "model",
+     "listing_words": "PAC5170",
+     "recall_words": "PAC6121",
+     "why": "The model numbers are different."
+    },
+    {
+     "kind": "version",
+     "listing_words": "02142230523",
+     "recall_words": "02129171221",
+     "why": "The batch number does not match the recalled lot code."
+    }
+   ],
+   "seen": {
+    "candidate": 2,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Creativity Street",
+      "recall_words": "Creativity Street"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Creativity Street Foam Rollers",
+      "recall_words": "Creativity Street Assorted Craft Buttons"
+     },
+     {
+      "kind": "code",
+      "listing_words": "021196051706",
+      "recall_words": "021196061217"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "\"PAC6121\", \"MADE IN CHINA\" and lot code \"02129171221\" are printed on the back."
+   },
+   "doubted": {
+    "differences": [
+     {
+      "kind": "product",
+      "listing_words": "Foam Rollers",
+      "recall_words": "Assorted Craft Buttons",
+      "why": "The listing is for foam rollers, while the recall covers craft buttons."
+     },
+     {
+      "kind": "model",
+      "listing_words": "PAC5170",
+      "recall_words": "PAC6121",
+      "why": "The model numbers are different."
+     },
+     {
+      "kind": "version",
+      "listing_words": "02142230523",
+      "recall_words": "02129171221",
+      "why": "The batch number does not match the recalled lot code."
+     }
+    ],
+    "same_product": "no",
+    "look_for": "\"PAC6121\", \"MADE IN CHINA\" and lot code \"02129171221\""
+   },
+   "name": {
+    "id": "24019",
+    "score": 0.4052880293400027
+   },
+   "bar": "24222"
+  },
+  {
+   "key": "2ad57f52b1527684",
+   "product": "DeWALT Circular Saw Blades",
+   "real": false,
+   "us": [
+    "27141"
+   ],
+   "candidates": [
+    "23729",
+    "25367",
+    "24345",
+    "25203",
+    "23183"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   },
+   "name": {
+    "id": "23729",
+    "score": 0.28780676008390954
+   },
+   "bar": ""
+  },
+  {
+   "key": "260d0dee202bfc77",
+   "product": "Wyze Solar Cam Pan",
+   "real": false,
+   "us": [
+    "26524"
+   ],
+   "candidates": [
+    "25159",
+    "26575",
+    "26377",
+    "24146",
+    "23777"
+   ],
+   "rightInFive": false,
+   "picked": "",
+   "answer": "none",
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "seen": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   },
+   "name": {
+    "id": "26377",
+    "score": 0.17609964221808688
+   },
+   "bar": ""
+  }
+ ]
+}
