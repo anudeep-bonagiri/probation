@@ -1,70 +1,98 @@
 {
  "recalls": {
-  "total": 1625,
-  "pulled": "2026-12-25T01:49:25.693Z",
-  "barcodeField": 55,
-  "usableBarcode": 53,
-  "someUnitsOnly": 540,
-  "withCode": 1119
+  "total": 10142,
+  "from": "1973-06-08",
+  "to": "2026-12-17",
+  "usableBarcode": 428,
+  "someUnitsOnly": 3842
  },
  "first": {
   "agent": {
    "found": 40,
-   "wrong": 7,
-   "pull": 6,
-   "check": 34
+   "wrong": 7
   },
   "names": {
    "found": 38,
    "wrong": 10
-  },
-  "barcode": {
-   "found": 3,
-   "wrong": 0
   }
  },
- "second": {
+ "retest": {
   "agent": {
    "found": 37,
-   "wrong": 0,
-   "pull": 10,
-   "check": 28
+   "wrong": 0
   },
   "names": {
    "found": 36,
    "wrong": 2
-  },
-  "barcode": {
-   "found": 2,
-   "wrong": 1
   }
  },
- "final": {
+ "spent": {
   "finds": 155,
   "nearMisses": 146,
-  "seconds": 2.381,
-  "calls": 456,
-  "usd": 0.8985,
-  "agent": {
+  "published": {
    "found": 147,
    "falseAlarms": 1,
-   "wrongRecallNamed": 2,
-   "pullOnFinds": 61,
-   "checkOnFinds": 88,
-   "pullOnNearMisses": 0,
-   "pullTooStrong": 6
+   "pull": 61
   },
-  "nameMatching": {
+  "today": {
+   "found": 148,
+   "falseAlarms": 1,
+   "pull": 59
+  },
+  "firstModelAlone": {
+   "found": 149,
+   "falseAlarms": 4
+  },
+  "ownSearchNoModel": {
+   "cutoff": 128.2,
+   "found": 135,
+   "falseAlarms": 10
+  },
+  "titleMatching": {
+   "cutoff": 0.508,
    "found": 133,
    "falseAlarms": 15
   },
   "barcode": {
    "found": 5,
    "falseAlarms": 0
-  }
+  },
+  "pullTooStrong": 9
+ },
+ "fresh": {
+  "finds": 60,
+  "nearMisses": 53,
+  "agent": {
+   "found": 56,
+   "falseAlarms": 0,
+   "pull": 15
+  },
+  "ownSearchNoModel": {
+   "cutoff": 141.6,
+   "found": 46,
+   "falseAlarms": 2
+  },
+  "titleMatching": {
+   "cutoff": 0.729,
+   "found": 28,
+   "falseAlarms": 2
+  },
+  "barcode": {
+   "found": 4,
+   "falseAlarms": 0
+  },
+  "medianSeconds": 4.794,
+  "usd": 0.5231,
+  "calls": 183,
+  "pullTooStrong": 0
  },
  "stress": {
   "ok": 24,
   "of": 24
+ },
+ "odd": {
+  "withLooks": 13,
+  "without": 11,
+  "of": 15
  }
 }

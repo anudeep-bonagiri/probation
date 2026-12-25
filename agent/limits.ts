@@ -5,8 +5,8 @@ import { createHmac, randomBytes } from "node:crypto";
 import { GiveUp, type Ask, type Model, type Said } from "./model.ts";
 
 export interface PurseLimits { day: number; address: number; hold: number; tries?: number }
-/** Dollars. One check of the sample shop costs about ten cents. */
-export const MONEY: PurseLimits = { day: 1.5, address: 0.75, hold: 0.01, tries: 60 };
+/** Dollars. One check of the sample shop costs about nine cents and is 25 requests. Visitors who come through the same proxy share an address. */
+export const MONEY: PurseLimits = { day: 1.5, address: 0.75, hold: 0.01, tries: 2000 };
 
 export class Purse {
   private readonly max: PurseLimits; private readonly salt = randomBytes(16);

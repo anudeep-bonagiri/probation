@@ -5,6 +5,7 @@ import { Other } from "./other.tsx";
 import { checkShop, keep, load, Off, start, stillForSale, type Kept } from "./run.ts";
 import { Sheet } from "./sheet.tsx";
 import type { Shown } from "./shown.ts";
+import { date } from "./when.ts";
 
 interface Tag { id: string; title: string; price: string }
 interface Hero { title: string; price: string; listed: string; recalled: string; photo: string; alt: string }
@@ -12,7 +13,6 @@ interface End { took: number; still: number; left: number; saved?: string }
 export interface Book { total: number; from: string; to: string }
 type Phase = "hero" | "running" | "stopped" | "done";
 
-export const date = (iso: string) => new Date(`${iso.slice(0, 10)}T12:00:00`).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
 const wait = (ms: number) => new Promise((r) => setTimeout(r, ms));
 const ORDER = { pull: 0, check: 1, person: 2, none: 3 };
 

@@ -1,7 +1,9 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import numbers from "../../data/numbers.json";
-import { LIMITS } from "../../agent/limits.ts";
+import { MOST_LOOKS } from "../../agent/examiner.ts";
+import { MONEY } from "../../agent/limits.ts";
+import { date } from "../when.ts";
 
 export const metadata = { title: "How it works, Still For Sale" };
 export const dynamic = "force-static";
@@ -9,47 +11,50 @@ export const dynamic = "force-static";
 const PARTS: [string, string, string][] = [
   ["Reader", "code", "Reads the recalls and the shop's list."],
   ["Finder", "code", "Keeps up to five recalls that look alike."],
-  ["Examiner", "Claude Haiku 5.5", "Picks one or none, and quotes what matches."],
+  ["Examiner", "Claude Haiku 5.5", "Picks one or none. Can search again or open a notice."],
   ["Doubter", "Claude Sonnet 5.6", "Argues it is a different product."],
   ["Gate", "code", "Drops any quote that is not real, then decides."],
 ];
 const Fold = ({ title, children }: { title: string; children: ReactNode }) => <details><summary>{title}</summary><div>{children}</div></details>;
+const Table = ({ name, rows, finds, near }: { name: string; rows: [string, { found: number; falseAlarms?: number; wrong?: number }][]; finds: number; near: number }) => <div className="scroll"><table>
+  <thead><tr><th>{name}</th><th>Found</th><th>False alarms</th></tr></thead><tbody>{rows.map(([who, x]) => <tr key={who}><td>{who}</td><td>{x.found} of {finds}</td><td>{x.falseAlarms ?? x.wrong} of {near}</td></tr>)}</tbody></table></div>;
 
 export default function How() {
-  const { first, second, final: f, stress } = numbers, pct = (a: number, b: number) => `${a} of ${b}`;
+  const { recalls: book, first, retest, spent: s, fresh: f, stress, odd } = numbers, count = book.total.toLocaleString("en-US");
   return <main className="how">
     <header><strong>Still For Sale</strong><nav><Link href="/">Back to the shop</Link></nav></header>
     <h1>How it works</h1>
-    <p>It is against US law to sell a recalled product. This checks a shop's listings against every US consumer product recall since 2023.</p>
+    <p>It is against US law to sell a recalled product. This checks a shop's listings against the {count} recalls the US consumer safety agency has on file.</p>
     <ol className="parts">{PARTS.map(([name, who, what]) => <li key={name}><b>{name}</b><span>{who}</span><p>{what}</p></li>)}</ol>
-    <Fold title="What it takes to say &quot;pull it&quot;"><p>No model can say it. The code needs two separate matching facts out of brand, product name and model number, each found word for word on both sides. The doubter must have found no difference, and the recall must not be limited to some batches or dates. Anything less is "check the label", with the words to look for copied from the recall.</p></Fold>
-    <Fold title="What happens when it stops halfway"><p>Every step is saved the moment it is done and is never changed. Its name is a hash of what went into it. So a run that is stopped or crashes picks up where it was, two runs at once share the work, and a nightly check pays only for what changed. A step that fails gets three tries, then the item goes to a person.</p></Fold>
+    <Fold title="What it takes to say &quot;pull it&quot;"><p>No model can say it. The code needs two separate facts out of brand, product name and model number, each on both sides word for word. The doubter must have found no difference, and the notice must not limit the recall to some batches or dates. Anything less is "check the label", with the limit copied from the notice.</p></Fold>
+    <Fold title="What it takes to say &quot;no match&quot;"><p>Once a recall is named, only a difference that is quoted from both texts can clear the item. If the examiner passes over a recall from the same maker for the same kind of thing, the code objects and the doubter has to prove the difference. An earlier version cleared a recalled baby sleeper because a model had misquoted the brand.</p></Fold>
+    <Fold title="What the examiner decides itself"><p>Whether to look further, and when to stop. It may search all recalls again with other words, or open a long notice in full, {MOST_LOOKS} times at most. On {odd.of} badly spelled listings of recalled products it found {odd.withLooks} with this and {odd.without} without.</p></Fold>
+    <Fold title="What happens when it stops halfway"><p>Each finished item is saved in your own browser before the next one starts, and the model steps in it are signed so they cannot be changed. Close the tab or crash, come back, and only what was in the air is asked again. The server keeps nothing. A run cannot move to another device.</p></Fold>
 
     <h2>How often is it wrong?</h2>
-    <p>Canada writes its own notices for many of the same products. I gave each one to the agent and asked for the right US recall. Then I took that recall away and counted how often it accused the item anyway.</p>
-    <div className="scroll"><table><thead><tr><th>Final test</th><th>Found</th><th>False alarms</th></tr></thead><tbody>
-      <tr><td>The agent</td><td>{pct(f.agent.found, f.finds)}</td><td>{pct(f.agent.falseAlarms, f.nearMisses)}</td></tr>
-      <tr><td>Matching names</td><td>{pct(f.nameMatching.found, f.finds)}</td><td>{pct(f.nameMatching.falseAlarms, f.nearMisses)}</td></tr>
-      <tr><td>Matching barcodes</td><td>{pct(f.barcode.found, f.finds)}</td><td>{pct(f.barcode.falseAlarms, f.nearMisses)}</td></tr>
-    </tbody></table></div>
-    <Fold title="What the numbers leave out"><p>A notice from another agency is not a shop listing, and the two often share wording, which helps name matching. Of the {f.finds} the agent said "pull it" to {f.agent.pullOnFinds} and "check the label" to {f.agent.checkOnFinds}. I read all {f.agent.pullOnFinds}: {f.agent.pullTooStrong} were too strong, because the recall covers only some serial numbers or years. Of those, 2 were a wording my rule missed, now added, and 4 were limits only the Canadian notice mentions. Name matching used one cut-off, picked on the first test.</p></Fold>
+    <p>Canada writes its own notices for many of the same products. I gave the agent the Canadian text and asked for the right US recall. Then I took that recall away and counted how often it accused the item anyway.</p>
+    <Table name="Newest test" finds={f.finds} near={f.nearMisses} rows={[["The agent", f.agent], ["Its search, no AI", f.ownSearchNoModel], ["Matching titles", f.titleMatching], ["Matching barcodes", f.barcode]]} />
+    <Fold title="What each part adds"><p>From an earlier, larger test. The rule for "no match" changed after it, so I counted its saved answers again under today's rule.</p>
+      <Table name="Earlier test" finds={s.finds} near={s.nearMisses} rows={[["All parts", s.today], ["Examiner alone", s.firstModelAlone], ["Its search, no AI", s.ownSearchNoModel], ["Matching titles", s.titleMatching]]} />
+      <p>The doubter and the gate remove 3 of the examiner's 4 false alarms and lose 1 find. Before the rule changed it was {s.published.found} found and {s.published.falseAlarms} false alarm.</p></Fold>
+    <Fold title="What the numbers leave out"><p>A notice from another agency is not a shop listing, and the two often share wording, which helps every method here. In the earlier test {s.pullTooStrong} of {s.published.pull} "pull it" answers were too strong, because the recall covers only some units: 3 said so in the US text and 6 only in the Canadian one. In the newest test it was {f.pullTooStrong} of {f.agent.pull}. Claude read them, not a person.</p></Fold>
 
     <h2>The first test failed</h2>
     <p>I had written down that more than 4 false alarms would end the idea.</p>
-    <div className="scroll"><table><thead><tr><th>First test</th><th>Found</th><th>False alarms</th></tr></thead><tbody>
-      <tr><td>The agent</td><td>{pct(first.agent.found, 40)}</td><td>{pct(first.agent.wrong, 40)}</td></tr><tr><td>Matching names</td><td>{pct(first.names.found, 40)}</td><td>{pct(first.names.wrong, 40)}</td></tr></tbody></table></div>
-    <p>All 7 were a second recall of the same product, like a cooler recalled in February and again in May. My test had counted those items as not recalled. I allowed one retest with the same agent and 40 new cases, checked by hand first.</p>
-    <div className="scroll"><table><thead><tr><th>Second test</th><th>Found</th><th>False alarms</th></tr></thead><tbody>
-      <tr><td>The agent</td><td>{pct(second.agent.found, 40)}</td><td>{pct(second.agent.wrong, 40)}</td></tr><tr><td>Matching names</td><td>{pct(second.names.found, 40)}</td><td>{pct(second.names.wrong, 40)}</td></tr></tbody></table></div>
+    <Table name="First test" finds={40} near={40} rows={[["The agent", first.agent], ["Matching titles", first.names]]} />
+    <p>All 7 were a second recall of the same product. My test had counted those items as not recalled.</p>
+    <Fold title="The one retest"><p>I allowed one, with the same agent. Its rules were written minutes after I saw the first result. Its 40 near misses were first checked against the other recalls by Claude, and 12 of them reused notices from the first test.</p>
+      <Table name="Retest" finds={40} near={40} rows={[["The agent", retest.agent], ["Matching titles", retest.names]]} /></Fold>
 
     <h2>Before you trust it</h2>
-    <p>"No match" does not mean an item is safe. It reads words, not photos.</p>
+    <p>"No match" means nothing on file from {book.from.slice(0, 4)} to {date(book.to)} was named. It does not mean the item is safe. It reads words, not photos.</p>
     <Fold title="Trying to break it"><p>{stress.ok} of {stress.of} made-up trick listings came out in a way I had allowed for beforehand: misspelled names, spare parts, fixed versions, a listing with hidden orders to the model. It reads only the first 1,500 characters of a listing, so an item named after that is missed.</p></Fold>
     <Fold title="What it does not cover"><ul>
-      <li>Recalls before January 2023, and food, drugs and cars, which other agencies recall.</li>
+      <li>Food, drugs and cars, which other agencies recall.</li>
       <li>Shops by web address. Shopify asks server programs to sign their requests, and this one does not, so you give it your own export file.</li></ul></Fold>
-    <Fold title="Limits on this page"><p>Each visitor gets {LIMITS.sampleRunsPerVisitor} sample runs, {LIMITS.itemsPerVisitor} typed items and {LIMITS.listsPerVisitor} lists a day, and everyone together shares {LIMITS.callsPerDay} model calls. After that the page plays a saved run and says so. Files you drop in are not kept. Typed items are kept without your name or address.</p></Fold>
-    <Fold title="Made with"><p>Student project. The sample shop and its listings are made up; the recalls are real. Recall data and photos: US Consumer Product Safety Commission; some photos belong to the makers. Test notices: Health Canada, under the Open Government Licence - Canada. Claude Haiku 5.5 and Claude Sonnet 5.6 through the Anthropic SDK, Next.js, React, Supabase Storage. Typefaces: Familjen Grotesk and Nanum Pen Script. Built with Claude Code.</p>
+    <Fold title="What came before"><p>Two Shopify apps, <a href="https://apps.shopify.com/recall-watch-product-safety" target="_blank" rel="noopener noreferrer">Recall Watch</a> and <a href="https://apps.shopify.com/recalldocket" target="_blank" rel="noopener noreferrer">RecallDocket</a>, already match a shop's catalog to recalls every day. What I did not find in them: a second model that argues against the match, quotes checked in both texts, and the words to look for on the label.</p></Fold>
+    <Fold title="Limits on this page"><p>Live checks have a money limit: ${MONEY.day.toFixed(2)} a day for each server, at most half of it for one address. After that the page plays a saved run and says so. Files and items you give it are not kept.</p></Fold>
+    <Fold title="Made with"><p>Student project. The sample shop and its listings are made up; the recalls are real. Recall data and photos: US Consumer Product Safety Commission; some photos belong to the makers. Test notices: Health Canada, under the Open Government Licence - Canada. Claude Haiku 5.5 and Claude Sonnet 5.6 through the Anthropic SDK, Next.js, React. Typefaces: Familjen Grotesk and Nanum Pen Script. Built with Claude Code.</p>
       <p><a href="https://github.com/anudeep-bonagiri/probation" target="_blank" rel="noopener noreferrer">The code and every test case</a></p></Fold>
     <div className="bar"><Link className="go" href="/">Check the sample shop</Link></div>
   </main>;

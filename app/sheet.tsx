@@ -1,7 +1,8 @@
 "use client";
 import { useEffect, useRef, type ReactNode } from "react";
-import { date, type Book } from "./board.tsx";
+import type { Book } from "./board.tsx";
 import type { Shown } from "./shown.ts";
+import { date } from "./when.ts";
 
 const SAY = { pull: "Pull it", check: "Check the label", none: "No match", person: "Ask a person" };
 const NAME: Record<string, string> = { brand: "the brand", name: "the product name", code: "the model number", look: "the look" };
@@ -62,7 +63,7 @@ export function Sheet({ item: x, book, onClose, next, sample, from = "The listin
         : x.answer === "check" ? plainly(x)
         : x.answer === "none" ? (r ? `The nearest recall is for a different ${/different (\w+)/.exec(x.rule)?.[1] ?? "product"}.` : "No recall names this product.")
         : x.rule}</p>
-      {x.answer === "check" && x.limit && <p className="limit"><b>Recalled:</b> <q>{bare(x.limit)}</q></p>}
+      {x.answer !== "pull" && x.limit && <p className="limit"><b>Recalled:</b> <q>{bare(x.limit)}</q></p>}
       {x.answer === "check" && x.lookFor && !x.limit?.includes(x.lookFor) && <p className="limit"><b>Look for:</b> <q>{bare(x.lookFor)}</q></p>}
       {flagged && r && <p className="limit"><b>What to do:</b> {x.answer === "pull" ? "Take it off sale." : "Keep it off sale until you have checked."} {r.remedy ? `The recall offers: ${r.remedy.toLowerCase()}. ` : ""}{r.advice && <>The notice says: <q>{first(r.advice)}</q></>}</p>}
       {x.dispute && <div className="argue"><h3>{x.dispute.between === "models" ? "The two models did not agree" : "Both models passed it over, and the code asked for proof"}</h3>

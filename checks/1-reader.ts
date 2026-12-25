@@ -1,13 +1,14 @@
 // Part 1 is done when the reader holds every recall in the feed and 30 random ones say what their public page says.
 import { createHash } from "node:crypto";
-import { readFileSync } from "node:fs";
+import { recallBook } from "../agent/book.ts";
 import { BOT } from "../agent/recalls.ts";
-import type { Recall } from "../agent/types.ts";
 import { quoted, words } from "../agent/words.ts";
 
-const { recalls } = JSON.parse(readFileSync("data/recalls.json", "utf8")) as { recalls: Recall[] };
+const { recalls } = recallBook();
 const need = (ok: boolean, what: string) => { console.log(`${ok ? "ok  " : "FAIL"} ${what}`); if (!ok) process.exitCode = 1; };
-need(recalls.length >= 1625, `${recalls.length} recalls held (1,625 on Dec 24, 2026)`);
+need(recalls.length >= 10142, `${recalls.length} recalls held (10,142 on Dec 24, 2026)`);
+need(recalls.some((r) => r.id === "21198") && recalls.some((r) => r.date < "1980"), "old recalls are there, the 2021 newborn lounger among them");
+need(recalls.every((r) => r.limits.every((s) => r.text.includes(s))), "every limit shown is a sentence copied from the recall");
 need(new Set(recalls.map((r) => r.id)).size === recalls.length, "every recall number is there once");
 need(recalls.every((r) => r.name && r.text && r.url && /^\d{4}-\d\d-\d\d$/.test(r.date)), "every recall has a product, a text, a link and a date");
 need(recalls.every((r) => r.codes.every((c) => r.text.includes(c))), "every code to look for is in the recall text letter for letter");

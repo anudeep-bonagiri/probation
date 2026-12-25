@@ -27,11 +27,5 @@
     }
   ],
   "framework": "nextjs",
-  "buildCommand": "node deploy/prepare.mjs && npm run build",
-  "crons": [
-    {
-      "path": "/hackathon/zyrelyx/api/nightly",
-      "schedule": "0 9 * * *"
-    }
-  ]
+  "buildCommand": "node deploy/prepare.mjs && npm run build"
 }
