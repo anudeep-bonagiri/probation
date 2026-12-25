@@ -131,3 +131,14 @@ The checks are in `checks/`. Recorded runs are in `docs/PROOF.md`. The scripts t
 - **Libraries:** `@anthropic-ai/sdk`, Next.js, React, TypeScript, Fontsource builds of Familjen Grotesk and Nanum Pen Script. No template.
 - **Services:** Vercel.
 - Built with Claude Code, an AI coding assistant.
+
+## Credits
+
+All the code, prompts and drawings were made in December 2026 for the Zyrelyx Global AI Hackathon, by Anudeep Bonagiri with Claude Code, an AI coding assistant.
+
+- **Recalls:** the US Consumer Product Safety Commission's public recall feed, with its product photos.
+- **Test notices:** the Government of Canada's public recall notices.
+- **Models:** Claude Haiku 5.5 and Claude Sonnet 5.6, through Anthropic's API.
+- **Code by others:** the packages in `package.json`, among them Next.js and React.
+- **Fonts:** Familjen Grotesk and Nanum Pen Script, both open.
+- **Music in the video:** Pulsar, by The Grey Room / Density & Time, from the YouTube Audio Library.
