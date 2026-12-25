@@ -25,7 +25,7 @@ export async function POST(req: Request) {
   return lines(async (send) => {
     const start = Date.now(); send({ t: "start", total: sampleProducts().length, leg });
     const run = await runSample({
-      store, space, model,
+      store, space, model, atOnce: 6,
       stop: async () => !!(await store.read(`${space}/stop-${leg}`)),
       onEvent: (e) => { if (e.step !== "decided") send({ t: "step", id: e.item, step: e.step, reused: e.reused }); },
       onDone: (c) => send({ t: "item", item: show(c) }),

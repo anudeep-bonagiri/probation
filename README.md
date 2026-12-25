@@ -1,6 +1,6 @@
 # Still For Sale
 
-It is against US law to sell a recalled product, and most shops have no quick way to check. This agent reads every US consumer product recall since 2023, checks a shop's listings against them, and says **pull it**, **check the label for these words**, or **no match**, with the recall and the reason.
+It is [against US law](https://www.foley.com/insights/publications/2025/10/what-every-consumer-products-retailer-needs-to-know-about-the-cpsc/) to sell a recalled product. This agent reads every US consumer product recall since 2023, checks a shop's listings against them, and says **pull it**, **check the label for these words**, or **no match**, with the recall and the reason.
 
 Live: https://anudeepb.tech/hackathon/zyrelyx. The sample shop there is made up. The recalls are real.
 
@@ -8,7 +8,7 @@ Live: https://anudeepb.tech/hackathon/zyrelyx. The sample shop there is made up.
 
 ## Why not just scan barcodes?
 
-Of 1,625 US recalls since January 2023, 55 have a barcode in the government feed, and none fill in the model field. About 540 cover only some batches, dates or serial numbers. So the honest answer is often "look for this code on the label", and the agent finds that code.
+Of 1,625 US recalls since January 2023, 55 have a barcode in the government feed, and none fill in the model field. By my count of the wording, about 540 cover only some batches, dates or serial numbers. So the honest answer is often "look for this code on the label", and the agent finds that code.
 
 ## How it works
 
@@ -78,7 +78,7 @@ A finding on the way: the government feed files a children's foam roller's barco
 
 ```
 npm install
-npm test                                  # 34 tests, no keys needed; one kills a run halfway and resumes it
+npm test                                  # 37 tests, no keys needed; one kills a run halfway and resumes it
 npm run dev                               # the page; without keys it plays a saved run
 ```
 

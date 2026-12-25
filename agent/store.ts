@@ -56,31 +56,40 @@ export class BucketStore implements Store {
     this.base = `${url.replace(/\/$/, "")}/storage/v1`; this.bucket = bucket;
     this.headers = { apikey: key, authorization: `Bearer ${key}` };
   }
-  private call(path: string, init: RequestInit = {}) {
-    return fetch(`${this.base}${path}`, { ...init, headers: { ...this.headers, ...(init.headers as Record<string, string>) }, signal: AbortSignal.timeout(8000), cache: "no-store" });
+  /** Storage has slow moments too. A timeout, a dropped line or a busy server gets three tries. */
+  private async call(path: string, init: RequestInit = {}): Promise<{ r: Response; tries: number }> {
+    for (let tries = 1; ; tries++) {
+      try {
+        const r = await fetch(`${this.base}${path}`, { ...init, headers: { ...this.headers, ...(init.headers as Record<string, string>) }, signal: AbortSignal.timeout(6000), cache: "no-store" });
+        if (tries === 3 || (r.status < 500 && r.status !== 429)) return { r, tries };
+        await r.body?.cancel();
+      } catch (e) { if (tries === 3) throw new Error(`store: ${(e as Error).name}`); }
+      await new Promise((ok) => setTimeout(ok, 250 * 2 ** tries));
+    }
   }
   /** Makes the private bucket if it is not there yet. */
   async open() {
-    const r = await this.call("/bucket", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ id: this.bucket, name: this.bucket, public: false, file_size_limit: 262_144, allowed_mime_types: ["application/json"] }) });
+    const { r } = await this.call("/bucket", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ id: this.bucket, name: this.bucket, public: false, file_size_limit: 262_144, allowed_mime_types: ["application/json"] }) });
     if (!r.ok && !/already exists|duplicate/i.test(await r.text())) throw new Error(`bucket: ${r.status}`);
     return this;
   }
   async create(name: string, value: unknown) {
-    const r = await this.call(`/object/${this.bucket}/${safe(name)}.json`, { method: "POST", headers: { "content-type": "application/json", "x-upsert": "false", "cache-control": "no-store" }, body: JSON.stringify(value) });
+    const { r, tries } = await this.call(`/object/${this.bucket}/${safe(name)}.json`, { method: "POST", headers: { "content-type": "application/json", "x-upsert": "false", "cache-control": "no-store" }, body: JSON.stringify(value) });
     if (r.ok) return true;
     const why = await r.text();
-    if (r.status === 409 || /duplicate|already exists/i.test(why)) return false;
+    // After a second try the record that is "already there" may be our own first one, whose answer got lost.
+    if (r.status === 409 || /duplicate|already exists/i.test(why)) return tries > 1 && JSON.stringify(await this.read(name)) === JSON.stringify(value);
     throw new Error(`store: ${r.status}`);
   }
   async read<T>(name: string) {
-    const r = await this.call(`/object/authenticated/${this.bucket}/${safe(name)}.json`);
+    const { r } = await this.call(`/object/authenticated/${this.bucket}/${safe(name)}.json`);
     if (r.ok) return (await r.json()) as T;
     const why = await r.text();
     if (r.status === 404 || /not.?found/i.test(why)) return undefined;
     throw new Error(`store: ${r.status}`);
   }
   async list(folder: string) {
-    const r = await this.call(`/object/list/${this.bucket}`, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ prefix: `${safe(folder)}/`, limit: 1000 }) });
+    const { r } = await this.call(`/object/list/${this.bucket}`, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ prefix: `${safe(folder)}/`, limit: 1000 }) });
     if (!r.ok) throw new Error(`store: ${r.status}`);
     return ((await r.json()) as { name: string; id: string | null }[]).filter((f) => f.id && f.name.endsWith(".json")).map((f) => f.name.slice(0, -5));
   }

@@ -25,8 +25,8 @@ export function Board({ listings, recalls, live, hero }: { listings: Tag[]; reca
   // A run that was cut off, by a closed tab or a crash, is offered again instead of started over.
   useEffect(() => { const s = load(); if (s.visit && s.state === "running") { visit.current = s.visit; setPhase("stopped"); } }, []);
 
-  const run = useCallback(async (fresh: boolean) => {
-    if (running.current) return; running.current = true; stopping.current = false;
+  const run = useCallback(async (fresh: boolean, again = 0) => {
+    if (running.current) return; running.current = true; stopping.current = false; let retry = false;
     if (fresh || !visit.current) visit.current = newVisit();
     keep({ visit: visit.current, state: "running" });
     setPhase("running"); setEnd(undefined); setTrouble(""); setHad(0); setBusy({}); if (fresh) setItems({});
@@ -54,8 +54,11 @@ export function Board({ listings, recalls, live, hero }: { listings: Tag[]; reca
         }
       }
       if (!finished) throw new Error();
-    } catch { if (!finished) { setTrouble("The check was cut off."); setPhase("stopped"); } }
-    finally { running.current = false; }
+    } catch {
+      // A dropped connection is picked up again by itself, twice at most. After that the button does it.
+      if (!finished) { retry = again < 2; if (!retry) { setTrouble("The check was cut off."); setPhase("stopped"); } }
+    } finally { running.current = false; }
+    if (retry) { await wait(1500); await run(false, again + 1); }
   }, []);
   const stop = () => { if (stopping.current) return; stopping.current = true; setTrouble(""); fetch("/api/stop", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ visit: visit.current, leg: leg.current }) }).catch(() => { stopping.current = false; }); };
 
@@ -83,7 +86,7 @@ export function Board({ listings, recalls, live, hero }: { listings: Tag[]; reca
           : phase === "stopped" ? (done ? `Stopped at ${done} of ${listings.length}` : "Your check was cut off")
           : `${pull} to pull, ${check} to check`}</h1>
         <p className="note">{
-          phase === "running" ? (had ? `${had} were already saved. Nothing is asked twice.` : "Every finished step is saved.")
+          phase === "running" ? (had ? `${had} were already saved, so they are not asked again.` : "Every finished step is saved.")
           : phase === "stopped" ? `${trouble ? trouble + " " : ""}What was finished is saved.`
           : end?.saved ? `A saved run from ${end.saved}. Tap a tag for the reason.`
           : end?.stillThere ? `${end.stillThere} could not be taken down. Tap a tag for the reason.`

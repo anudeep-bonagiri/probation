@@ -31,3 +31,4 @@ docs/STORY.md
 docs/ENTRY.json
 docs/script.json
 state/
+*.tsbuildinfo
