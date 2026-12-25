@@ -1,0 +1,2677 @@
+{
+ "rule": "Every one of the 155 notices is asked once with its own US recall in the pile. The near misses are the same notices with their own recall taken away, except the ones another US recall also covers.",
+ "finds": [
+  "bf2083cf8b1790f3",
+  "588379886c4a310b",
+  "815cfb3d4f2359e8",
+  "e948a64b8af1609e",
+  "a04b5f7d9061853e",
+  "6e50f4ba21110d66",
+  "c036247dcac2c8f0",
+  "657bdf1847525acd",
+  "b947bf96d9ddf6b6",
+  "5257259fcd1096c8",
+  "29d207c9abc01e24",
+  "778465083ae84bee",
+  "141dcffa672323c5",
+  "5ad455039265b7f4",
+  "59775ab1dc5eb7ad",
+  "4cb2d114cfd1a1c8",
+  "2e696a6c58c979ed",
+  "b997cc3edc25b85c",
+  "8f7926d336798a04",
+  "c5cc82bf43a04bd2",
+  "f019ca25f3b355a0",
+  "79e0e79b3ef28f5c",
+  "eadd979e7345524e",
+  "44d71c18e3130905",
+  "cb5a387cd2d27149",
+  "ff500b442dfbe476",
+  "a17026e37ab567e3",
+  "9c2d765d7af10b7a",
+  "6b64c70753a3a380",
+  "4bac3f2a7014c662",
+  "ad276e41f9363b9a",
+  "9865fdde58cf6837",
+  "354c172bf1723223",
+  "55bf10971a11a7d1",
+  "8b59e8a69a568ba9",
+  "57a8f4aef439eec6",
+  "f6b2433fd326cc0a",
+  "f7f22e4f02382516",
+  "a8337939c6d6756a",
+  "cd7f35f608d1ee62",
+  "2d1dc07dc1b68b6d",
+  "bb0dc73a2efb742e",
+  "fca615ed0ff853e0",
+  "7e21170dc5db9286",
+  "1b1e3e722caef1df",
+  "7473be275cbdab73",
+  "16031f2e684bee18",
+  "f835e6b1b83f00e4",
+  "4c6f6cfc2819d495",
+  "fea55a73d62d35d8",
+  "00e4e9e842ffdcae",
+  "642260b6399165f7",
+  "144e4c9d79810b4a",
+  "c9b45f2f67ab522c",
+  "0ab71837559820df",
+  "9103edc6f2fe6d63",
+  "ab2267599cd06704",
+  "5098165e4d3d8b78",
+  "eefef164c13abb5e",
+  "8f26ae404e3a8c9a",
+  "1d7368b557b2ea63",
+  "e2fe915807690392",
+  "44c5be76bb6a56cf",
+  "6379e705adfae533",
+  "75239290a35534e0",
+  "8001a3e51a79a872",
+  "9087f6d8b4100e4b",
+  "2e7b44f1d343dd27",
+  "91681fb6e02f4d75",
+  "92c62e1a5114c7d7",
+  "ec67031fd112a5d4",
+  "ac41bbb5169199b8",
+  "17764cab859e3651",
+  "ddf05b51673f80da",
+  "91f035c8ef58c61e",
+  "0698315773a1441e",
+  "f76d437a95d1288e",
+  "0ad20097bea7f701",
+  "1709a3229b80a983",
+  "0ee96d70605c9e09",
+  "28e13b3736defa43",
+  "9ee37de950e0e41b",
+  "a852be6d398d44d0",
+  "91c015fdea35e5e0",
+  "a72e4412a4ff83ec",
+  "da56f3d4e95dd9c0",
+  "de60fcaa68b3c552",
+  "e7dfaf079272c0e5",
+  "2d5a542b8acb089e",
+  "b94b946f58bcc108",
+  "61e1aeeda79d24d0",
+  "cfec088d40e86943",
+  "8084cf92dd5a6e3c",
+  "be8f2ee588707410",
+  "68a93c98794c8f59",
+  "5c421332f3793220",
+  "df6c3d79af152c7b",
+  "4cfe6752435b292d",
+  "cf50d8a8c4af5d2e",
+  "b6fca29179bc5fe9",
+  "18b6ed4887d7ee9f",
+  "c2335e9fc081e6d3",
+  "af7910d345fa76c4",
+  "1b29bb748abaa986",
+  "ba7d5f91f3f7f24e",
+  "89e46c1bd8452feb",
+  "a6c25b831a2ba731",
+  "569fadec3ad17e45",
+  "58a05cc93c599bdf",
+  "d8a14f9936a4b2ae",
+  "cdc3229ff99b363a",
+  "830f54976bd1542f",
+  "dd3740c93db97068",
+  "c4ab122986eacea0",
+  "14d8b7c8f829aa6a",
+  "386819687efd2a24",
+  "0f6cbe65c2ebb58d",
+  "ef96c5ed2d147a91",
+  "afcb2620ca6fea3a",
+  "29c8f072b34db6b0",
+  "548516d961fbb6ee",
+  "6397efe1e05a8350",
+  "cf8b200a354d8807",
+  "cc49ac76f0a7e1c5",
+  "cba6b4142e5d9d44",
+  "3aedc1951be832eb",
+  "617cd8b30612d1b1",
+  "6294a6c91374723e",
+  "1adc84134a363f1a",
+  "140ff88bac99cf47",
+  "7fba47185bb3fe54",
+  "f9da0f5e5c45d535",
+  "0f0bd1635c30a8f0",
+  "182b661c3c7e0427",
+  "ec3f09e663bafb34",
+  "3744e1c7a80afcbf",
+  "16c2ddc82c6d2050",
+  "b8a0a6cdb3164e46",
+  "f6f76f8847d8a8a9",
+  "4e258a5b75bbb634",
+  "57ca4c93423cd3eb",
+  "d29a01460b2d8030",
+  "96bb5ea5c62c0226",
+  "bf616c2c58ca9ea7",
+  "db3c5911fae290fd",
+  "fd9d7b368bfd14dd",
+  "48f26753985ae31b",
+  "86c0deef2d7d362b",
+  "701d78f37b99f43d",
+  "c65d7d4c9cb6e1ff",
+  "e0d357c76f2c976f",
+  "27ac677a854d26c7",
+  "09066f6fc662dd7b",
+  "886f1ee6653a5f1b",
+  "26b2822d172ceb33"
+ ],
+ "nearMisses": [
+  {
+   "key": "bf2083cf8b1790f3",
+   "product": "RIDGID 18 brushless 21-degree and 30-degree framing nailers",
+   "hidden": [
+    "25416"
+   ],
+   "brandSearched": [
+    "RIDGID"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "588379886c4a310b",
+   "product": "Isla Rae Magnetic Wireless Charger",
+   "hidden": [
+    "26179"
+   ],
+   "brandSearched": [
+    "Isla Rae"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "815cfb3d4f2359e8",
+   "product": "PIEPS Pro IPS avalanche transceivers",
+   "hidden": [
+    "25077"
+   ],
+   "brandSearched": [
+    "PIEPS"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "e948a64b8af1609e",
+   "product": "Audiovisual Carts by Luxor Workspaces LLC",
+   "hidden": [
+    "23177"
+   ],
+   "brandSearched": [
+    "Audiovisual",
+    "Audiovisual Carts"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "a04b5f7d9061853e",
+   "product": "Fisher-Price Brunch and Go Stroller Toy",
+   "hidden": [
+    "25215"
+   ],
+   "brandSearched": [
+    "Fisher-Price"
+   ],
+   "otherRecallsNamingTheBrand": 6,
+   "first": [
+    "25216 Tissue Box Toy sold with Fisher-Price 3-in-1 SnugaPuppy Activity Centers",
+    "25009 All Models of Fisher-Price Snuga Swings",
+    "24351 Dumbbell toy sold with Baby Biceps Gift Set",
+    "24167 Fisher-Price Little People Mickey and Friends Figures",
+    "24010 Thomas & Friends Wooden Railway Troublesome Truck & Crates and Thomas & Friends Wooden Railway Troublesome Truck & Paint",
+    "23088 All models of Rock 'n Play Sleepers"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "6e50f4ba21110d66",
+   "product": "BMC Kaius 01 Bicycles and Framesets",
+   "hidden": [
+    "25177"
+   ],
+   "brandSearched": [
+    "BMC"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "c036247dcac2c8f0",
+   "product": "Windsor Queen Xtrabed™ Mobile Murphy Beds",
+   "hidden": [
+    "24047"
+   ],
+   "brandSearched": [
+    "Xtrabed™"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "657bdf1847525acd",
+   "product": "Oceanic Excursion, Hera, and OceanPro QLR4 Weight Pockets",
+   "hidden": [
+    "23222"
+   ],
+   "brandSearched": [
+    "Oceanic",
+    "Oceanic Excursion,"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "b947bf96d9ddf6b6",
+   "product": "Angry Orange Stain Removers in Orange Twist and Fresh Clean scents",
+   "hidden": [
+    "26201"
+   ],
+   "brandSearched": [
+    "Angry Orange"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "5257259fcd1096c8",
+   "product": "Retrospec Scout Bicycle Helmet",
+   "hidden": [
+    "24081"
+   ],
+   "brandSearched": [
+    "Retrospec",
+    "Retrospec Scout"
+   ],
+   "otherRecallsNamingTheBrand": 1,
+   "first": [
+    "24266 Beaumont Plus ST Bikes with disc brakes"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "29d207c9abc01e24",
+   "product": "BISSELL® brand Steam Shot™ Handheld Steam Cleaner",
+   "hidden": [
+    "24309"
+   ],
+   "brandSearched": [
+    "BISSELL"
+   ],
+   "otherRecallsNamingTheBrand": 4,
+   "first": [
+    "26385 Steam Shot OmniReach and Steam Shot Omni Steam Cleaners with attachments",
+    "24107 BISSELL® brand Multi Reach Hand and Floor Vacuum Cleaners",
+    "23176 BISSELL® Cordless Multi-Surface Wet Dry Vacuums Models 2551R and 25518",
+    "23091 BISSELL® Cordless Multi-Surface Wet Dry Vacuums Models 2551, 2551W and 25519"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "778465083ae84bee",
+   "product": "Lancaster Table & Seating Brand High Chairs",
+   "hidden": [
+    "23134"
+   ],
+   "brandSearched": [
+    "Lancaster Table & Seating"
+   ],
+   "otherRecallsNamingTheBrand": 3,
+   "first": [
+    "26253 Lancaster Table & Seating Powder-Coated Aluminum Outdoor Chairs and Barstools",
+    "24311 Lancaster Table & Seating Standard Height Plastic Restaurant High Chairs",
+    "24091 Allegro plastic side chairs"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "141dcffa672323c5",
+   "product": "Aiper Elite Pro GS100 robotic swimming pool vacuum cleaner",
+   "hidden": [
+    "23784"
+   ],
+   "brandSearched": [
+    "Aiper",
+    "Aiper Elite"
+   ],
+   "otherRecallsNamingTheBrand": 1,
+   "first": [
+    "25187 Aiper Seagull Pro ZT6001 cordless robotic pool cleaners"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "5ad455039265b7f4",
+   "product": "Hydromassage Rotary jets found inside some Highlife Collection spas",
+   "hidden": [
+    "26268"
+   ],
+   "brandSearched": [
+    "Hot Spring Spas"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "59775ab1dc5eb7ad",
+   "product": "Anji Guotai Office Chair",
+   "hidden": [
+    "23137"
+   ],
+   "brandSearched": [
+    "Anji Guotai"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "4cb2d114cfd1a1c8",
+   "product": "Joolz Aer2 Car Seat Adapter Set",
+   "hidden": [
+    "26568"
+   ],
+   "brandSearched": [
+    "Joolz"
+   ],
+   "otherRecallsNamingTheBrand": 1,
+   "first": [
+    "26569 CooCooBaby Baby Loungers"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "2e696a6c58c979ed",
+   "product": "Atomi Smart Heaters",
+   "hidden": [
+    "24298"
+   ],
+   "brandSearched": [
+    "Atomi"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "b997cc3edc25b85c",
+   "product": "Quad Lock MAG Battery Pack",
+   "hidden": [
+    "25035"
+   ],
+   "brandSearched": [
+    "Quad Lock"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "8f7926d336798a04",
+   "product": "Pre-July 2019 Shimano 11-Speed Bonded Hollowtech II Road Cranksets",
+   "hidden": [
+    "23294"
+   ],
+   "brandSearched": [
+    "Pre-July",
+    "Pre-July 2019"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "c5cc82bf43a04bd2",
+   "product": "DR Power PRO MAX30 30\" Deck Wide Cut Walk-Behind Power Lawn Mower",
+   "hidden": [
+    "26648"
+   ],
+   "brandSearched": [
+    "DR Power PRO MAX30"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "f019ca25f3b355a0",
+   "product": "Ascent® Series and Venturist® Series 8-ounce and 20-ounce Blending Containers and Blade Bases",
+   "hidden": [
+    "24276"
+   ],
+   "brandSearched": [
+    "Vitamix"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "79e0e79b3ef28f5c",
+   "product": "Caframo Cabinet Heater",
+   "hidden": [
+    "24371"
+   ],
+   "brandSearched": [
+    "Caframo"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "eadd979e7345524e",
+   "product": "Baby Tummy Time Gallery",
+   "hidden": [
+    "24368"
+   ],
+   "brandSearched": [
+    "Tummy Time Gallery"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "44d71c18e3130905",
+   "product": "Battery Packs within Higdon Outdoors XS Series Motion Waterfowl Decoys and XS Replacement Battery",
+   "hidden": [
+    "23166"
+   ],
+   "brandSearched": [
+    "Battery",
+    "Battery Packs"
+   ],
+   "otherRecallsNamingTheBrand": 167,
+   "first": [
+    "27138 Arbor Scientific Digital Stopwatch Timers and Digital Calipers",
+    "27142 S1 Dry Flush Sealing Toilets and S1 Adapter Kits",
+    "27145 LiCB Lithium CR1225 Button Cell and CR1632 Coin 3V Batteries",
+    "27149 OuMuaMua Luau Tiki Bar Banners with LED Light Strips",
+    "27135 StreamerBrightz Lighted Tassels, models I2731 and I2731-AM",
+    "27130 Oitnlaughter Video Game LED Finger Lights",
+    "27129 Olliege Halloween LED Finger Lights",
+    "27107 Zero XB and XE Electric Off-Road Motorcycles",
+    "27090 Custom Leather Craft (CLC) Lighted Portfolio, Johnson Level & Tool (Johnson Level) Digital Angle Locator, Digital Caliper and Building Calculator",
+    "27097 Ororo PD10K-Pro Rechargeable Lithium-Ion Battery Packs",
+    "27086 Buzz Bicycles Cerana T2 E-Trike",
+    "27085 Kakgold 4WD Stunt Vehicle Toys"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "cb5a387cd2d27149",
+   "product": "Vuly Seat Swing V1",
+   "hidden": [
+    "27137"
+   ],
+   "brandSearched": [
+    "Vuly"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "a17026e37ab567e3",
+   "product": "Bobcat & Steiner AirFX Finish Mower Deck",
+   "hidden": [
+    "25121"
+   ],
+   "brandSearched": [
+    "Bobcat & Steiner"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "9c2d765d7af10b7a",
+   "product": "Frigidaire-Branded Rear-Control Range",
+   "hidden": [
+    "24117"
+   ],
+   "brandSearched": [
+    "Frigidaire"
+   ],
+   "otherRecallsNamingTheBrand": 8,
+   "first": [
+    "26333 Frigidaire Gas Ranges",
+    "26199 Frigidaire-brand Minifridges, model EFMIS121, with limited serial numbers",
+    "25395 Frigidaire-brand Minifridges, models EFMIS129, EFMIS137, EFMIS149 and EFMIS175, limited to the listed serial numbers",
+    "25320 U and U+ Window Air Conditioners",
+    "24235 Frigidaire and Kenmore Smooth-top Freestanding Electric Ranges",
+    "24110 Frigidaire Branded Side by Side Refrigerators with Slim Ice Buckets",
+    "23269 Frigidaire Stainless-Steel 30-inch 4 Burner and 36-inch 5 Burner Gas Cooktops",
+    "23244 Frigidaire Gas Laundry Centers"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "6b64c70753a3a380",
+   "product": "Delta Cycle Ceiling Hoist with Straps",
+   "hidden": [
+    "24354"
+   ],
+   "brandSearched": [
+    "Delta Cycle"
+   ],
+   "otherRecallsNamingTheBrand": 1,
+   "first": [
+    "24194 Delta Cycle and Dimension Stem Raisers"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "4bac3f2a7014c662",
+   "product": "DT Swiss carbon fiber wheelsets",
+   "hidden": [
+    "25445"
+   ],
+   "brandSearched": [
+    "DT Swiss"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "ad276e41f9363b9a",
+   "product": "Ovation Protégé Equestrian Helmet",
+   "hidden": [
+    "23116"
+   ],
+   "brandSearched": [
+    "Ovation"
+   ],
+   "otherRecallsNamingTheBrand": 1,
+   "first": [
+    "26151 Schwinn Ovation Bicycle Child Carriers"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "9865fdde58cf6837",
+   "product": "Sondiko Butane Torch Lighter",
+   "hidden": [
+    "25236"
+   ],
+   "brandSearched": [
+    "Sondiko",
+    "Sondiko Butane"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "354c172bf1723223",
+   "product": "Various Armada, Atomic, and Salomon brand ski bindings",
+   "hidden": [
+    "24021"
+   ],
+   "brandSearched": [
+    "Armada",
+    "Atomic",
+    "Salomon"
+   ],
+   "otherRecallsNamingTheBrand": 2,
+   "first": [
+    "27150 Vanderhall 2024, 2025 and 2026 Brawley Recreational Off-road Vehicles (ROVs)",
+    "27064 Model Year 2024-2026 Brawley GTS Electric Recreational Off-road Vehicles (ROVs)"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "55bf10971a11a7d1",
+   "product": "Various Rainbow Road Board Books",
+   "hidden": [
+    "23292"
+   ],
+   "brandSearched": [
+    "Rainbow",
+    "Rainbow Road"
+   ],
+   "otherRecallsNamingTheBrand": 26,
+   "first": [
+    "27135 StreamerBrightz Lighted Tassels, models I2731 and I2731-AM",
+    "27128 Rainbow Mystery Squishy Bun Toys",
+    "26786 Rainbow Mystery Squishy Bun Toys",
+    "26737 Rainbow Mystery Squishy Bun Toys",
+    "26719 HABA Rainbow Rattle Grasping and Teething Toy",
+    "26472 Justforjoyful Rainbow Wall Toys",
+    "26292 TheKiddoSpace Children's Story Books",
+    "26299 TheKiddoSpace Peg Dolls in Cups Toys",
+    "26240 Lola + The Boys Youth Clothing with Drawstrings",
+    "26075 Inkari Plush Alpaca Toys",
+    "26032 Belivium Baby Loungers",
+    "25473 LXDHSTRA Baby Loungers"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "8b59e8a69a568ba9",
+   "product": "Ninja Foodi Tendercrisp multi-cookers' pressure cooking lid",
+   "hidden": [
+    "25247"
+   ],
+   "brandSearched": [
+    "Ninja"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "57a8f4aef439eec6",
+   "product": "Crate & Barrel Hampshire Cribs",
+   "hidden": [
+    "24209"
+   ],
+   "brandSearched": [
+    "Crate & Barrel"
+   ],
+   "otherRecallsNamingTheBrand": 3,
+   "first": [
+    "26059 Ana Dining Chair",
+    "25199 APOTHEKE's Pumpkin Ginger 3-Wick Scented Candles",
+    "23778 Avena Mini Table Lamps"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "f6b2433fd326cc0a",
+   "product": "Baby Kithmas and Kids Kithmas Plaid Lounge Sets",
+   "hidden": [
+    "26507"
+   ],
+   "brandSearched": [
+    "Kith"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "f7f22e4f02382516",
+   "product": "First Act America’s Got Talent Microphone",
+   "hidden": [
+    "25125"
+   ],
+   "brandSearched": [
+    "First Act"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "a8337939c6d6756a",
+   "product": "Rinnai i-Series Plus Boilers",
+   "hidden": [
+    "25313"
+   ],
+   "brandSearched": [
+    "Rinnai"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "cd7f35f608d1ee62",
+   "product": "Wolf Dual Fuel range with infrared griddle",
+   "hidden": [
+    "25034"
+   ],
+   "brandSearched": [
+    "Wolf"
+   ],
+   "otherRecallsNamingTheBrand": 1,
+   "first": [
+    "24185 Grão de Gente Crib Bumper Bedding Sets"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "2d1dc07dc1b68b6d",
+   "product": "DR Power Pilot and Premier Trimmers",
+   "hidden": [
+    "27016"
+   ],
+   "brandSearched": [
+    "DR Power"
+   ],
+   "otherRecallsNamingTheBrand": 10,
+   "first": [
+    "26648 DR Power PRO MAX30 30\" Walk-Behind Power Lawn Mowers",
+    "26494 Electric Start Pressure Washers",
+    "26166 Walk-Behind Leaf Vacuums and Tow-Behind Leaf Vacuums",
+    "25355 DR Power LiPRO rechargeable lithium-ion battery packs (5.0 Ah)",
+    "25323 Battery-Powered Chainsaws",
+    "25140 Tow Behind Field and Brush Mowers",
+    "24222 Walk-Behind Leaf Blowers and Vacuums, and Tow-Behind Leaf Vacuums",
+    "24022 Tow-Behind Field & Brush Mowers",
+    "23291 DR Power Chipper Shredders",
+    "23732 DR®Power PRO XL501 Chipper Shredders"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "bb0dc73a2efb742e",
+   "product": "Brompton T-Line Bike",
+   "hidden": [
+    "24332"
+   ],
+   "brandSearched": [
+    "Brompton T-Line Bike"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "fca615ed0ff853e0",
+   "product": "SCARPA F1 LT and F1 GT ski boots",
+   "hidden": [
+    "23131"
+   ],
+   "brandSearched": [
+    "SCARPA",
+    "SCARPA F1"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "7e21170dc5db9286",
+   "product": "iStore Branded Magnetic Wireless Power Banks 5000 mAH Charger",
+   "hidden": [
+    "25390"
+   ],
+   "brandSearched": [
+    "iStore"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "1b1e3e722caef1df",
+   "product": "Wild Country Ropeman 1 Ascenders",
+   "hidden": [
+    "24259"
+   ],
+   "brandSearched": [
+    "Wild Country"
+   ],
+   "otherRecallsNamingTheBrand": 1,
+   "first": [
+    "23247 Superlight Rocks"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "7473be275cbdab73",
+   "product": "Bell Soquel Youth Helmets",
+   "hidden": [
+    "24118"
+   ],
+   "brandSearched": [
+    "Bell"
+   ],
+   "otherRecallsNamingTheBrand": 7,
+   "first": [
+    "25471 Youbeien Crib Mobiles",
+    "25359 Bell Sports Bicycle Helmets",
+    "24074 Bell Slope Adult Helmets",
+    "24708 Electric bicycles",
+    "23216 Giro Merit Bicycle Helmets",
+    "23210 Janod Sweet Cocoon Activity Tables",
+    "23135 Aderes bookcases"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "16031f2e684bee18",
+   "product": "INMO AIR3 Smart Glasses",
+   "hidden": [
+    "26797"
+   ],
+   "brandSearched": [
+    "INMO"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "f835e6b1b83f00e4",
+   "product": "VARMFRONT Power Banks (M5200mAh and 10400 mAh)",
+   "hidden": [
+    "24344"
+   ],
+   "brandSearched": [
+    "VARMFRONT"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "4c6f6cfc2819d495",
+   "product": "Tubby Tots Fizzy Flash Bath Magic",
+   "hidden": [
+    "26286"
+   ],
+   "brandSearched": [
+    "Wonderfun Brands",
+    "Surreal Brands"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "fea55a73d62d35d8",
+   "product": "Canyon Speedmax CF bike models R073 and R41 equipped with V21 Aerostem",
+   "hidden": [
+    "25156"
+   ],
+   "brandSearched": [
+    "Canyon"
+   ],
+   "otherRecallsNamingTheBrand": 3,
+   "first": [
+    "26488 Petzl ASTRO BOD FAST, ASTRO SIT FAST and CANYON GUIDE harnesses",
+    "25231 Tip-Over Restraint Kits",
+    "24203 Gossamer Pro AGX+ cranksets"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "00e4e9e842ffdcae",
+   "product": "Signature Design by Ashley Furniture Industries, LLC Party Time Loveseats, Sofas and Recliners",
+   "hidden": [
+    "23215"
+   ],
+   "brandSearched": [
+    "Signature",
+    "Signature Design"
+   ],
+   "otherRecallsNamingTheBrand": 3,
+   "first": [
+    "26068 Kirkland Signature Valdobbiadene Prosecco DOCG bottles",
+    "26069 Criblike aftermarket play yard and non-full sized crib mattresses",
+    "25053 Dorel Wall Beds"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "642260b6399165f7",
+   "product": "Fisher-Price 3-in-1 SnugaPuppy Activity Center",
+   "hidden": [
+    "25216"
+   ],
+   "brandSearched": [
+    "Fisher-Price"
+   ],
+   "otherRecallsNamingTheBrand": 6,
+   "first": [
+    "25215 Brunch & Go Stroller Toys",
+    "25009 All Models of Fisher-Price Snuga Swings",
+    "24351 Dumbbell toy sold with Baby Biceps Gift Set",
+    "24167 Fisher-Price Little People Mickey and Friends Figures",
+    "24010 Thomas & Friends Wooden Railway Troublesome Truck & Crates and Thomas & Friends Wooden Railway Troublesome Truck & Paint",
+    "23088 All models of Rock 'n Play Sleepers"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "144e4c9d79810b4a",
+   "product": "Anker 535 Power Bank (PowerCore 20k) A1366",
+   "hidden": [
+    "23147"
+   ],
+   "brandSearched": [
+    "Anker",
+    "Anker 535"
+   ],
+   "otherRecallsNamingTheBrand": 4,
+   "first": [
+    "25338 Anker PowerCore 10000 power banks (model A1263 only)",
+    "25056 Anker Soundcore (A3102) and PowerConf Bluetooth (A3302) Speakers",
+    "25011 Anker Power Banks",
+    "24146 EverFrost Battery Powered Coolers"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "c9b45f2f67ab522c",
+   "product": "Vevor Ice Crusher",
+   "hidden": [
+    "26147"
+   ],
+   "brandSearched": [
+    "Vevor"
+   ],
+   "otherRecallsNamingTheBrand": 8,
+   "first": [
+    "27073 Vevor BMX Bicycles",
+    "26591 VEVOR baby loungers",
+    "26264 Vevor Retractable Baby Gates",
+    "26142 VEVOR Garment Steamers",
+    "26074 Vevor Baby Swings",
+    "25362 Vevor Single Post Handrails",
+    "25251 Stainless steel cable railing kits",
+    "25029 Vevor Baby Gates"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "0ab71837559820df",
+   "product": "EGO Power+ Cordless Brushless Hedge Trimmers",
+   "hidden": [
+    "23212"
+   ],
+   "brandSearched": [
+    "EGO Power+"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "9103edc6f2fe6d63",
+   "product": "Skip Hop Baby Sesame Street Elmo Silicone Teether",
+   "hidden": [
+    "26739"
+   ],
+   "brandSearched": [
+    "Skip Hop"
+   ],
+   "otherRecallsNamingTheBrand": 1,
+   "first": [
+    "23117 Silver Lining Cloud Activity Gyms"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "ab2267599cd06704",
+   "product": "HTP ELU Elite Ultra Wall Hung Gas-fired Boiler",
+   "hidden": [
+    "25325"
+   ],
+   "brandSearched": [
+    "HTP"
+   ],
+   "otherRecallsNamingTheBrand": 1,
+   "first": [
+    "27051 NTI and HTP residential gas boilers"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "5098165e4d3d8b78",
+   "product": "Bose S1 Pro and S1 Pro+ System Battery Packs",
+   "hidden": [
+    "27065"
+   ],
+   "brandSearched": [
+    "Bose"
+   ],
+   "otherRecallsNamingTheBrand": 1,
+   "first": [
+    "23234 Bose Acoustimass, Lifestyle and Companion bass modules (produced before April 2006)"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "eefef164c13abb5e",
+   "product": "Kids Preferred Disney Baby \"My First\" Mickey Mouse, Minnie Mouse, Buzz Lightyear, and Stitch Figurines",
+   "hidden": [
+    "23127"
+   ],
+   "brandSearched": [
+    "Kids",
+    "Kids Preferred"
+   ],
+   "otherRecallsNamingTheBrand": 31,
+   "first": [
+    "26655 Mangohood Direct Kids Kitchen Standing Towers, Model LT003",
+    "26628 SDADI Kitchen Step Stools, models LT01 and LT05",
+    "26620 Boon PIVOT Collapsible Toddler Tower Kitchen Step Stools",
+    "26507 Kids Kithmas Plaid Lounge Sets",
+    "26554 Girls' Sleepshirt and Kids' Unisex Jogger Pajama Sets",
+    "26434 Autobrush Sonic Pro Kids Toothbrush Boxes",
+    "26386 Various Brands of Iron-Containing Dietary Supplements",
+    "26309 Forever 21 Kids Disney Mickey Mouse Pajama Pants",
+    "25472 YooxArmor Multi-Purpose Kids' Helmets",
+    "25415 KidKraft Farm to Table Model Play Kitchen",
+    "25382 SPPTTY Kids 14- and 18-inch Bicycles",
+    "25237 Kids Thrill Shape Sorter Car Toys"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "8f26ae404e3a8c9a",
+   "product": "Delta Gas Ball valves",
+   "hidden": [
+    "25255"
+   ],
+   "brandSearched": [
+    "Delta"
+   ],
+   "otherRecallsNamingTheBrand": 7,
+   "first": [
+    "26010 EcoFlow Delta Max 2000 Power Stations",
+    "25374 509 helmets and 509 for Polaris helmets",
+    "24378 Multi-Grip Tub Safety Bars",
+    "24354 Ceiling Hoists with Straps",
+    "24194 Delta Cycle and Dimension Stem Raisers",
+    "24105 BMX Race Box One Bicycle Stems",
+    "23170 2-in-1 Outdoor Kids Swings"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "1d7368b557b2ea63",
+   "product": "GIANT SureLock Bicycle Locks with LED Key",
+   "hidden": [
+    "27015"
+   ],
+   "brandSearched": [
+    "GIANT"
+   ],
+   "otherRecallsNamingTheBrand": 2,
+   "first": [
+    "27067 Little Giant ladders with Rapid Locks",
+    "25381 Momentum Vida E+ E-Bikes"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "e2fe915807690392",
+   "product": "Ergonomic Chairs",
+   "hidden": [
+    "26735"
+   ],
+   "brandSearched": [
+    "Branch"
+   ],
+   "otherRecallsNamingTheBrand": 1,
+   "first": [
+    "24346 Siemens SolarReady Meter Combos"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "44c5be76bb6a56cf",
+   "product": "MGA’s Miniverse \"Make It Mini\"",
+   "hidden": [
+    "24281"
+   ],
+   "brandSearched": [
+    "MGA's Miniverse \"Make-It-Mini\""
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "6379e705adfae533",
+   "product": "Insignia Gas Ranges",
+   "hidden": [
+    "26606"
+   ],
+   "brandSearched": [
+    "Insignia"
+   ],
+   "otherRecallsNamingTheBrand": 4,
+   "first": [
+    "25320 U and U+ Window Air Conditioners",
+    "24159 Air Fryers and Air Fryer Ovens",
+    "24013 Insignia pressure cookers",
+    "23792 Insignia and Yardbird fire tables with lava rocks"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "8001a3e51a79a872",
+   "product": "Supacaz Orbitron – CNC Alloy flat pedals",
+   "hidden": [
+    "24718"
+   ],
+   "brandSearched": [
+    "Specialized Bicycle"
+   ],
+   "otherRecallsNamingTheBrand": 3,
+   "first": [
+    "26330 Specialized Turbo Como SL 4.0 & 5.0 Bicycle Forks",
+    "25319 Haul ST and LT E-bikes with telescopic seat posts",
+    "25200 Specialized Vado and Como IGH E-Bikes with Chain Guards"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "9087f6d8b4100e4b",
+   "product": "2-piece Tommy Bahama Set (Smiley Crew Neck Long Sleeve with Twill Pant)",
+   "hidden": [
+    "24152"
+   ],
+   "brandSearched": [
+    "Tommy Bahama"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "2e7b44f1d343dd27",
+   "product": "Step2 My First Snowman",
+   "hidden": [
+    "25308"
+   ],
+   "brandSearched": [
+    "Step2"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "91681fb6e02f4d75",
+   "product": "Certain LG 86-inch Smart TVs and associated support stands",
+   "hidden": [
+    "23721"
+   ],
+   "brandSearched": [
+    "LG 86-inch"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "92c62e1a5114c7d7",
+   "product": "BISSELL® Cordless Multi-Surface Wet Dry Vacuum, Model 2551",
+   "hidden": [
+    "23091"
+   ],
+   "brandSearched": [
+    "BISSELL®",
+    "BISSELL® Cordless"
+   ],
+   "otherRecallsNamingTheBrand": 4,
+   "first": [
+    "26385 Steam Shot OmniReach and Steam Shot Omni Steam Cleaners with attachments",
+    "24309 BISSELL® Steam Shot™ Handheld Steam Cleaners",
+    "24107 BISSELL® brand Multi Reach Hand and Floor Vacuum Cleaners",
+    "23176 BISSELL® Cordless Multi-Surface Wet Dry Vacuums Models 2551R and 25518"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "ec67031fd112a5d4",
+   "product": "Raindrop Toy Component that is sold with the Skip Hop Silver Lining Activity Gym",
+   "hidden": [
+    "23117"
+   ],
+   "brandSearched": [
+    "Raindrop",
+    "Raindrop Toy"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "ac41bbb5169199b8",
+   "product": "Super Off-Road 12,000 mAh Solar Wireless Power Bank",
+   "hidden": [
+    "26575"
+   ],
+   "brandSearched": [
+    "Super Off-Road"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "17764cab859e3651",
+   "product": "Husqvarna petrol grass trimmer",
+   "hidden": [
+    "24113"
+   ],
+   "brandSearched": [
+    "Husqvarna",
+    "Husqvarna petrol"
+   ],
+   "otherRecallsNamingTheBrand": 4,
+   "first": [
+    "26710 GASGAS and Husqvarna Off-Road Motorcycles",
+    "25283 GASGAS and Husqvarna Off-Road Motorcycles",
+    "24705 Kawasaki Lawn Mower Engines used in Ariens, Gravely, Husqvarna, John Deere and RedMax brand lawn mowers",
+    "23240 Residential 300 Series Snow Blowers"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "ddf05b51673f80da",
+   "product": "NutriBullet 600 and 900 Series Personal Blending Cups",
+   "hidden": [
+    "27122"
+   ],
+   "brandSearched": [
+    "Nutribullet"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "91f035c8ef58c61e",
+   "product": "Forever 21, Too Cute t-shirt and short pajama set",
+   "hidden": [
+    "25158"
+   ],
+   "brandSearched": [
+    "Forever 21"
+   ],
+   "otherRecallsNamingTheBrand": 1,
+   "first": [
+    "26309 Forever 21 Kids Disney Mickey Mouse Pajama Pants"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "0698315773a1441e",
+   "product": "LiftMaster myQ 889LM and 041A7928-3 garage door control panels that are sold as an individual accessory and/or packed-in with wall-mount residential jackshaft openers",
+   "hidden": [
+    "23725"
+   ],
+   "brandSearched": [
+    "LiftMaster",
+    "LiftMaster myQ"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "f76d437a95d1288e",
+   "product": "StyleCraft Instinct Cordless Hair Clipper",
+   "hidden": [
+    "24269"
+   ],
+   "brandSearched": [
+    "StyleCraft"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "0ad20097bea7f701",
+   "product": "APOTHEKE Pumpkin Ginger 3 Wick Candle",
+   "hidden": [
+    "25199"
+   ],
+   "brandSearched": [
+    "APOTHEKE"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "1709a3229b80a983",
+   "product": "Stanley-Branded Stanley JR Kids Wheelbarrow and 7-piece Garden Set’s long hoe and rake",
+   "hidden": [
+    "24357"
+   ],
+   "brandSearched": [
+    "Stanley JR"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "0ee96d70605c9e09",
+   "product": "Lenovo USB-C Laptop Power Bank",
+   "hidden": [
+    "24031"
+   ],
+   "brandSearched": [
+    "Lenovo",
+    "Lenovo USB-C"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "28e13b3736defa43",
+   "product": "Little Cotton Clothes Sleepwear",
+   "hidden": [
+    "23767"
+   ],
+   "brandSearched": [
+    "Little",
+    "Little Cotton"
+   ],
+   "otherRecallsNamingTheBrand": 17,
+   "first": [
+    "27067 Little Giant ladders with Rapid Locks",
+    "26724 Little Loves & Co. Youth Clothing with Drawstrings",
+    "26671 Little Rawr Silicone Pull String Teething Toys",
+    "26525 Little Grape Land Nursing Pillows",
+    "26241 Little Cow Co. 9 oz candles in glass jars",
+    "26139 Little Bear 2-pack Soother Clip",
+    "26140 SKCAIHT Children's Little Mermaid Costumes",
+    "26132 Little Pea Shop Crib Bumpers",
+    "26096 Grow 'N Stow Folding Learning Tower",
+    "25197 Cra-Z-Art Gemex/Gel2Gem Jewelry Kits",
+    "25180 Silicone Rosary and Decade teethers",
+    "25009 All Models of Fisher-Price Snuga Swings"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "9ee37de950e0e41b",
+   "product": "SCUBAPRO Monorail Weight Pockets",
+   "hidden": [
+    "26393"
+   ],
+   "brandSearched": [
+    "SCUBAPRO"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "a852be6d398d44d0",
+   "product": "Arizer Solo II Vaporizer",
+   "hidden": [
+    "25470"
+   ],
+   "brandSearched": [
+    "Arizer"
+   ],
+   "otherRecallsNamingTheBrand": 1,
+   "first": [
+    "26565 Arizer Solo III portable electronic vaporizers (Intergalactic/Black color only)"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "91c015fdea35e5e0",
+   "product": "Wagner 900 Series Power Steamers",
+   "hidden": [
+    "26328"
+   ],
+   "brandSearched": [
+    "Wagner"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "de60fcaa68b3c552",
+   "product": "Residential Gas Boilers",
+   "hidden": [
+    "27051"
+   ],
+   "brandSearched": [
+    "Ariston  - formerly NTI Boilers “NTI”"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "e7dfaf079272c0e5",
+   "product": "Goal Zero Yeti Link Expansion Module (and associated EC8 cables)",
+   "hidden": [
+    "24270"
+   ],
+   "brandSearched": [
+    "Goal Zero"
+   ],
+   "otherRecallsNamingTheBrand": 2,
+   "first": [
+    "26712 Goal Zero YETI 3000X Portable Power Stations",
+    "25159 Goal Zero Solar Series Combiner Cables for Solar Panels"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "2d5a542b8acb089e",
+   "product": "Belkin BoostCharge Pro Fast Wireless Charger for Apple Watch + Power Bank 10K",
+   "hidden": [
+    "25061"
+   ],
+   "brandSearched": [
+    "Belkin"
+   ],
+   "otherRecallsNamingTheBrand": 1,
+   "first": [
+    "26090 Portable Power Banks and Wireless Charging Stands"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "b94b946f58bcc108",
+   "product": "Universal Broadmoore Canopy Bed Frames",
+   "hidden": [
+    "26382"
+   ],
+   "brandSearched": [
+    "Universal Broadmoore"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "61e1aeeda79d24d0",
+   "product": "Sunbeam® Queen Size Heated Blankets",
+   "hidden": [
+    "23157"
+   ],
+   "brandSearched": [
+    "Sunbeam®",
+    "Sunbeam® Queen"
+   ],
+   "otherRecallsNamingTheBrand": 1,
+   "first": [
+    "25475 Oster French Door Countertop Ovens"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "cfec088d40e86943",
+   "product": "Daikin, Amana and Goodman-branded heat pumps",
+   "hidden": [
+    "24286"
+   ],
+   "brandSearched": [
+    "Daikin",
+    "Amana",
+    "Goodman"
+   ],
+   "otherRecallsNamingTheBrand": 5,
+   "first": [
+    "26734 Amana Through the Wall (TTW) air conditioners or heat pumps",
+    "26581 Amana Window-Room-Air-Conditioners (WRAC) and Through the Wall (TTW) air conditioners or heat pumps",
+    "24260 Amana, Daikin, and Goodman branded air conditioning and heat pump packaged units",
+    "24080 Evaporator coil drain pans",
+    "23779 Amana Packaged Terminal Air Conditioners/Heat Pumps (PTACs) equipped with \"DigiAir\" modules"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "8084cf92dd5a6e3c",
+   "product": "Petzl GYM, PANDION, and PANJI Harnesses",
+   "hidden": [
+    "24358"
+   ],
+   "brandSearched": [
+    "Petzl"
+   ],
+   "otherRecallsNamingTheBrand": 3,
+   "first": [
+    "26488 Petzl ASTRO BOD FAST, ASTRO SIT FAST and CANYON GUIDE harnesses",
+    "26487 Petzl SIMBA CLIMBING and SIMBA PARK Children's Harnesses, SWAN EASYFIT STEEL and SWAN EASYFIT STAINLESS Harnesses",
+    "26347 Nomic and Ergonomic Ice Climbing Axes"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "be8f2ee588707410",
+   "product": "PowerBlock Commercial Pro 100 adjustable dumbbell system",
+   "hidden": [
+    "25020"
+   ],
+   "brandSearched": [
+    "PowerBlock"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "68a93c98794c8f59",
+   "product": "AirJet and HydroJet Spa Pumps",
+   "hidden": [
+    "24359"
+   ],
+   "brandSearched": [
+    "Saluspa",
+    "Coleman"
+   ],
+   "otherRecallsNamingTheBrand": 5,
+   "first": [
+    "27123 48-Inch and Taller Bestway and Coleman-licensed Above-Ground Pools with Compression Straps",
+    "27125 Coleman 424 Dual Fuel and 425 Single Fuel 2 Burner Camping Stoves",
+    "25393 48-inch and taller above-ground pools with compression straps running on the outside and over the vertical support legs",
+    "25353 Converta camping cots and Converta camping suspension stretchers",
+    "23231 Steam Humidifiers"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "5c421332f3793220",
+   "product": "Generac branded pressure washers",
+   "hidden": [
+    "26494"
+   ],
+   "brandSearched": [
+    "Generac"
+   ],
+   "otherRecallsNamingTheBrand": 3,
+   "first": [
+    "26407 Generac Portable Generators",
+    "24022 Tow-Behind Field & Brush Mowers",
+    "23288 Generac Portable Generators"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "df6c3d79af152c7b",
+   "product": "RYOBI 40 Volt Brushless 21” Cordless Walk-Behind Mowers",
+   "hidden": [
+    "25127"
+   ],
+   "brandSearched": [
+    "Ryobi"
+   ],
+   "otherRecallsNamingTheBrand": 2,
+   "first": [
+    "25452 RYOBI Electric Pressure Washers",
+    "25334 RYOBI 40V 24-Inch Cordless Hedge Trimmers"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "4cfe6752435b292d",
+   "product": "Yardworks and Worx electric corded chainsaws and pole saws",
+   "hidden": [
+    "25371"
+   ],
+   "brandSearched": [
+    "Yardworks",
+    "Worx"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "cf50d8a8c4af5d2e",
+   "product": "Stephan Baby Boo Bunnie and Friends Comfort Toys—Distilled Water Filled Cube Component",
+   "hidden": [
+    "26456"
+   ],
+   "brandSearched": [
+    "Stephan Baby"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "b6fca29179bc5fe9",
+   "product": "Flo Smart Water Lithium Ion Battery Backup",
+   "hidden": [
+    "23178"
+   ],
+   "brandSearched": [
+    "Moen"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "18b6ed4887d7ee9f",
+   "product": "IKEA BLÅVINGAD fishing game multicolour",
+   "hidden": [
+    "23175"
+   ],
+   "brandSearched": [
+    "IKEA",
+    "IKEA BLÅVINGAD"
+   ],
+   "otherRecallsNamingTheBrand": 6,
+   "first": [
+    "25420 IKEA 365+ VÄRDEFULL garlic presses",
+    "24344 VARMFRONT Power Banks",
+    "24125 ÅSKSTORM 40W USB Chargers",
+    "24024 IKEA LETTAN Mirrors",
+    "23159 IKEA LETTAN Mirrors",
+    "23118 IKEA ODGER Swivel Chairs, Anthracite"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "c2335e9fc081e6d3",
+   "product": "Various models of GoveeLife and Govee Smart Electric Space Heaters",
+   "hidden": [
+    "25036"
+   ],
+   "brandSearched": [
+    "GoveeLife",
+    "Govee"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "af7910d345fa76c4",
+   "product": "Sahara Folding Food Dehydrators",
+   "hidden": [
+    "23753"
+   ],
+   "brandSearched": [
+    "Brod & Taylor"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "1b29bb748abaa986",
+   "product": "Taleco Gear 2-in-1 Jumper & Swing-A",
+   "hidden": [
+    "26688"
+   ],
+   "brandSearched": [
+    "Taleco Gear"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "ba7d5f91f3f7f24e",
+   "product": "Bugaboo Giraffe High Chair",
+   "hidden": [
+    "25336"
+   ],
+   "brandSearched": [
+    "Bugaboo"
+   ],
+   "otherRecallsNamingTheBrand": 1,
+   "first": [
+    "24730 Bugaboo Dragonfly Seat Strollers"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "89e46c1bd8452feb",
+   "product": "GT LaBomba Bicycles and Framesets",
+   "hidden": [
+    "24148"
+   ],
+   "brandSearched": [
+    "GT LaBomba"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "a6c25b831a2ba731",
+   "product": "Insignia™ Digital Air Fryers, Insignia™ Analog Air Fryers and Insignia™ Digital Air Fryer Ovens",
+   "hidden": [
+    "24159"
+   ],
+   "brandSearched": [
+    "Insignia™"
+   ],
+   "otherRecallsNamingTheBrand": 1,
+   "first": [
+    "24013 Insignia pressure cookers"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "569fadec3ad17e45",
+   "product": "The Children's Place Baby and Toddler Boy Basic Stretch Straight Jeans, in Dustbowl Wash, Style #3022341, Vendor #7000541. Sizes 6-9M up to 5T",
+   "hidden": [
+    "23257"
+   ],
+   "brandSearched": [
+    "Children's",
+    "Children's Place"
+   ],
+   "otherRecallsNamingTheBrand": 174,
+   "first": [
+    "27137 Vuly Play Max 2.1 Swing Sets and Quest 2.1 Monkey Bar Playsets",
+    "27147 Preppy Goose Children’s Pajama Sets",
+    "27115 LeMieux Junior Vector Balance Stirrups",
+    "27094 Qpancy Children’s Pajama Sets",
+    "27045 QZH.DUAO Children’s Pajama Sets",
+    "27060 Harkla Sensory Swings",
+    "27028 101 Dalmatians Faux Leather Coin Purses",
+    "26789 5Color Children’s Bike Helmet and Pads Sets",
+    "26799 Light-Up Glasses, Crown Headbands, Sparkle Headbands and Ties",
+    "26752 Sweet Cubby Children’s Loungewear Sets",
+    "26749 Victgoal Children’s Bike Helmets",
+    "26766 Light-Up Children’s Toys"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "58a05cc93c599bdf",
+   "product": "BISSELL® Multi Reach® Hand and Floor Vacuum Cleaner, Models 1985, 1985C, 2151, 21518, and 2151C",
+   "hidden": [
+    "24107"
+   ],
+   "brandSearched": [
+    "BISSELL®"
+   ],
+   "otherRecallsNamingTheBrand": 4,
+   "first": [
+    "26385 Steam Shot OmniReach and Steam Shot Omni Steam Cleaners with attachments",
+    "24309 BISSELL® Steam Shot™ Handheld Steam Cleaners",
+    "23176 BISSELL® Cordless Multi-Surface Wet Dry Vacuums Models 2551R and 25518",
+    "23091 BISSELL® Cordless Multi-Surface Wet Dry Vacuums Models 2551, 2551W and 25519"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "d8a14f9936a4b2ae",
+   "product": "Amana Packaged Terminal Air Conditioners/Heat Pumps (PTACs) equipped with “DigiAir” modules",
+   "hidden": [
+    "23779"
+   ],
+   "brandSearched": [
+    "Amana"
+   ],
+   "otherRecallsNamingTheBrand": 5,
+   "first": [
+    "26734 Amana Through the Wall (TTW) air conditioners or heat pumps",
+    "26581 Amana Window-Room-Air-Conditioners (WRAC) and Through the Wall (TTW) air conditioners or heat pumps",
+    "24286 Daikin FIT, Amana Brand S-series, and Goodman SD heat pumps",
+    "24260 Amana, Daikin, and Goodman branded air conditioning and heat pump packaged units",
+    "24080 Evaporator coil drain pans"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "830f54976bd1542f",
+   "product": "Oster French Door Toaster Countertop Ovens",
+   "hidden": [
+    "25475"
+   ],
+   "brandSearched": [
+    "Oster"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "dd3740c93db97068",
+   "product": "DeWALT Battery Electric Walk Behind Lawn Mowers",
+   "hidden": [
+    "24345"
+   ],
+   "brandSearched": [
+    "DeWALT"
+   ],
+   "otherRecallsNamingTheBrand": 4,
+   "first": [
+    "27141 DEWALT DWA11060 and DWA11080 10” Circular Saw Blades",
+    "25367 DEWALT® Grinder Flap Discs",
+    "25203 DEWALT 70,000 BTU Outdoor Portable Cordless Forced Air Propane Heaters",
+    "23183 DeWALT, Stanley and Craftsman Fiberglass Sledgehammers"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "c4ab122986eacea0",
+   "product": "ARIENS DELUXE - PLATINUM - and PROFESSIONAL-Series Snow Throwers",
+   "hidden": [
+    "25124"
+   ],
+   "brandSearched": [
+    "ARIENS"
+   ],
+   "otherRecallsNamingTheBrand": 2,
+   "first": [
+    "24705 Kawasaki Lawn Mower Engines used in Ariens, Gravely, Husqvarna, John Deere and RedMax brand lawn mowers",
+    "23258 Polaris Off-Road Vehicles, Bobcat and Gravely Utility Vehicles, Fuel Pump Kits and Fuel Tank Assemblies"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "386819687efd2a24",
+   "product": "Dupray Neat Steam Cleaner",
+   "hidden": [
+    "26283"
+   ],
+   "brandSearched": [
+    "Dupray"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "0f6cbe65c2ebb58d",
+   "product": "Trek and Electra brand bicycles",
+   "hidden": [
+    "26088"
+   ],
+   "brandSearched": [
+    "Trek",
+    "Electra"
+   ],
+   "otherRecallsNamingTheBrand": 9,
+   "first": [
+    "27126 2026 and 2027 Trek-branded Marlin 4, 5, 6, and 7 Bicycles",
+    "26220 Rear wheel bolts installed on model year 2026 Trek FX+ 1 and Electra Townie Go! electric bicycles",
+    "26155 Electra Chandelier and Electra Three Tier Chandelier light fixtures",
+    "26138 Model Year 2026 Trek-branded Domane+ ALR 5, Domane+ ALR 6 AXS, Checkpoint+ SL 6 and Checkpoint+ SL 7 Electric Bicycles",
+    "25142 Fjorden iPhone Camera Grips",
+    "25137 Electra E-bikes",
+    "23295 Trek Allant+ 7 bicycles with Tektro brakes",
+    "23294 11-Speed Bonded Hollowtech II Road Cranksets",
+    "23223 Promax hydraulic disc brakes sold on Trek bicycles"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "ef96c5ed2d147a91",
+   "product": "Kimpex Rush and Arrow II ski kits and adaptors for snowmobiles",
+   "hidden": [
+    "25186"
+   ],
+   "brandSearched": [
+    "Kimpex"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "afcb2620ca6fea3a",
+   "product": "Condor HMS Triple Carabiners",
+   "hidden": [
+    "26387",
+    "26373"
+   ],
+   "brandSearched": [
+    "OCUN"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "29c8f072b34db6b0",
+   "product": "Claire's and Icing Store's Halloween Witch Hat",
+   "hidden": [
+    "24299"
+   ],
+   "brandSearched": [
+    "Claire's"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "548516d961fbb6ee",
+   "product": "Black Diamond Vision Harness",
+   "hidden": [
+    "25181"
+   ],
+   "brandSearched": [
+    "Black Diamond"
+   ],
+   "otherRecallsNamingTheBrand": 4,
+   "first": [
+    "25167 BD Recon LT Avalanche Transceivers",
+    "25077 PIEPS Pro IPS Avalanche Transceivers",
+    "24261 Neve Strap Crampons and Accessory Kits",
+    "23190 Recon LT Avalanche Transceivers"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "6397efe1e05a8350",
+   "product": "Lancaster Table & Seating Standard Height Plastic Restaurant High Chair",
+   "hidden": [
+    "24311"
+   ],
+   "brandSearched": [
+    "Lancaster Table & Seating"
+   ],
+   "otherRecallsNamingTheBrand": 3,
+   "first": [
+    "26253 Lancaster Table & Seating Powder-Coated Aluminum Outdoor Chairs and Barstools",
+    "24091 Allegro plastic side chairs",
+    "23134 Lancaster Table & Seating brand High Chairs"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "cf8b200a354d8807",
+   "product": "Fidget Bracelet",
+   "hidden": [
+    "27134"
+   ],
+   "brandSearched": [
+    "Magnicore Laboratories"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "cc49ac76f0a7e1c5",
+   "product": "Husqvarna 300 Series Snow Throwers",
+   "hidden": [
+    "23240"
+   ],
+   "brandSearched": [
+    "Husqvarna"
+   ],
+   "otherRecallsNamingTheBrand": 4,
+   "first": [
+    "26710 GASGAS and Husqvarna Off-Road Motorcycles",
+    "25283 GASGAS and Husqvarna Off-Road Motorcycles",
+    "24113 Gas-powered Grass Trimmers",
+    "24705 Kawasaki Lawn Mower Engines used in Ariens, Gravely, Husqvarna, John Deere and RedMax brand lawn mowers"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "cba6b4142e5d9d44",
+   "product": "Manual Retractable Pool Covers",
+   "hidden": [
+    "25339"
+   ],
+   "brandSearched": [
+    "Endless Pools"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "3aedc1951be832eb",
+   "product": "Workbless Electric Pressure Washers",
+   "hidden": [
+    "26715"
+   ],
+   "brandSearched": [
+    "Workbless"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "617cd8b30612d1b1",
+   "product": "Various Fieldsheer branded heated socks",
+   "hidden": [
+    "25423"
+   ],
+   "brandSearched": [
+    "Fieldsheer"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "6294a6c91374723e",
+   "product": "Fisher-Price Snuga Swings",
+   "hidden": [
+    "25009"
+   ],
+   "brandSearched": [
+    "Fisher-Price"
+   ],
+   "otherRecallsNamingTheBrand": 6,
+   "first": [
+    "25215 Brunch & Go Stroller Toys",
+    "25216 Tissue Box Toy sold with Fisher-Price 3-in-1 SnugaPuppy Activity Centers",
+    "24351 Dumbbell toy sold with Baby Biceps Gift Set",
+    "24167 Fisher-Price Little People Mickey and Friends Figures",
+    "24010 Thomas & Friends Wooden Railway Troublesome Truck & Crates and Thomas & Friends Wooden Railway Troublesome Truck & Paint",
+    "23088 All models of Rock 'n Play Sleepers"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "1adc84134a363f1a",
+   "product": "DR Power Equipment lithium-ion battery-powered chainsaws",
+   "hidden": [
+    "25323"
+   ],
+   "brandSearched": [
+    "DR Power"
+   ],
+   "otherRecallsNamingTheBrand": 10,
+   "first": [
+    "27016 DR Power Equipment Pilot and Premier Trimmer Mowers",
+    "26648 DR Power PRO MAX30 30\" Walk-Behind Power Lawn Mowers",
+    "26494 Electric Start Pressure Washers",
+    "26166 Walk-Behind Leaf Vacuums and Tow-Behind Leaf Vacuums",
+    "25355 DR Power LiPRO rechargeable lithium-ion battery packs (5.0 Ah)",
+    "25140 Tow Behind Field and Brush Mowers",
+    "24222 Walk-Behind Leaf Blowers and Vacuums, and Tow-Behind Leaf Vacuums",
+    "24022 Tow-Behind Field & Brush Mowers",
+    "23291 DR Power Chipper Shredders",
+    "23732 DR®Power PRO XL501 Chipper Shredders"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "140ff88bac99cf47",
+   "product": "Bell Cadence Youth Helmets",
+   "hidden": [
+    "25359"
+   ],
+   "brandSearched": [
+    "Bell Sports"
+   ],
+   "otherRecallsNamingTheBrand": 3,
+   "first": [
+    "24118 Bell Soquel Youth Helmets",
+    "24074 Bell Slope Adult Helmets",
+    "23216 Giro Merit Bicycle Helmets"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "7fba47185bb3fe54",
+   "product": "Prime-Line Defender Security Glass Knobs",
+   "hidden": [
+    "23271"
+   ],
+   "brandSearched": [
+    "Defender Security"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "f9da0f5e5c45d535",
+   "product": "Cannondale Dave Bicycles",
+   "hidden": [
+    "24136"
+   ],
+   "brandSearched": [
+    "Cannondale"
+   ],
+   "otherRecallsNamingTheBrand": 2,
+   "first": [
+    "24203 Gossamer Pro AGX+ cranksets",
+    "23169 Cannondale Tesoro Neo X Speed Electric Bicycles"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "0f0bd1635c30a8f0",
+   "product": "Little Sleepies Sleepyhead Loveys and Bandana Bibs",
+   "hidden": [
+    "24007"
+   ],
+   "brandSearched": [
+    "Little Sleepies Sleepyhead"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "182b661c3c7e0427",
+   "product": "Babboe N.V. Cargo bicycles",
+   "hidden": [
+    "24275"
+   ],
+   "brandSearched": [
+    "Babboe"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "ec3f09e663bafb34",
+   "product": "Boon PIVOT Toddler Tower Kids Kitchen Step Stool",
+   "hidden": [
+    "26620"
+   ],
+   "brandSearched": [
+    "Boon"
+   ],
+   "otherRecallsNamingTheBrand": 2,
+   "first": [
+    "26530 Boon NURSH 8 oz Reusable Baby Bottles",
+    "23272 Boon Flair & Flair Elite highchairs"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "3744e1c7a80afcbf",
+   "product": "Stanley FATMAX and DEWALT Fiberglass Sledgehammers",
+   "hidden": [
+    "23183"
+   ],
+   "brandSearched": [
+    "Stanley",
+    "Stanley FATMAX"
+   ],
+   "otherRecallsNamingTheBrand": 3,
+   "first": [
+    "25063 Switchback and Trigger Action travel mugs",
+    "24357 Stanley Jr. Kids Wheelbarrow and 7-piece Garden Sets",
+    "24345 DeWALT Battery Push walk-behind mowers and DeWALT Battery Self-Propelled walk-behind mowers"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "16c2ddc82c6d2050",
+   "product": "U Window Air Conditioners",
+   "hidden": [
+    "25320"
+   ],
+   "brandSearched": [
+    "Danby",
+    "Frigidaire",
+    "Insignia",
+    "Midea",
+    "Perfect Aire"
+   ],
+   "otherRecallsNamingTheBrand": 12,
+   "first": [
+    "26606 Insignia Front Control Gas Ranges",
+    "26333 Frigidaire Gas Ranges",
+    "26199 Frigidaire-brand Minifridges, model EFMIS121, with limited serial numbers",
+    "25395 Frigidaire-brand Minifridges, models EFMIS129, EFMIS137, EFMIS149 and EFMIS175, limited to the listed serial numbers",
+    "24235 Frigidaire and Kenmore Smooth-top Freestanding Electric Ranges",
+    "24159 Air Fryers and Air Fryer Ovens",
+    "24117 Frigidaire rear-controlled ranges",
+    "24110 Frigidaire Branded Side by Side Refrigerators with Slim Ice Buckets",
+    "24013 Insignia pressure cookers",
+    "23792 Insignia and Yardbird fire tables with lava rocks",
+    "23269 Frigidaire Stainless-Steel 30-inch 4 Burner and 36-inch 5 Burner Gas Cooktops",
+    "23244 Frigidaire Gas Laundry Centers"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "b8a0a6cdb3164e46",
+   "product": "Byron Emperador Dining Tables and Byron Reeded Stone Dining Tables and Desks",
+   "hidden": [
+    "26023"
+   ],
+   "brandSearched": [
+    "Byron"
+   ],
+   "otherRecallsNamingTheBrand": 1,
+   "first": [
+    "25358 Swivel Port equine bits from Bob Avila collection"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "f6f76f8847d8a8a9",
+   "product": "Certain Epic brand residential condensing boilers, combi boilers and packaged systems",
+   "hidden": [
+    "24018"
+   ],
+   "brandSearched": [
+    "Epic",
+    "Epic brand"
+   ],
+   "otherRecallsNamingTheBrand": 1,
+   "first": [
+    "27067 Little Giant ladders with Rapid Locks"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "4e258a5b75bbb634",
+   "product": "Insignia™ Multi-Function Pressure Cookers",
+   "hidden": [
+    "24013"
+   ],
+   "brandSearched": [
+    "Insignia™",
+    "Insignia™ Multi-Function"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "d29a01460b2d8030",
+   "product": "Soundcore A3102 Speaker (Black) and AnkerWork A3302 PowerConf S3 Speakerphone",
+   "hidden": [
+    "25056"
+   ],
+   "brandSearched": [
+    "Anker"
+   ],
+   "otherRecallsNamingTheBrand": 4,
+   "first": [
+    "25338 Anker PowerCore 10000 power banks (model A1263 only)",
+    "25011 Anker Power Banks",
+    "24146 EverFrost Battery Powered Coolers",
+    "23147 Anker 535 Power Banks (PowerCore 20k)"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "96bb5ea5c62c0226",
+   "product": "Lutron Power Interface for LED Tape Lights",
+   "hidden": [
+    "25317"
+   ],
+   "brandSearched": [
+    "Lutron"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "bf616c2c58ca9ea7",
+   "product": "Kubota MX5400DTC tractors",
+   "hidden": [
+    "25141"
+   ],
+   "brandSearched": [
+    "KUBOTA"
+   ],
+   "otherRecallsNamingTheBrand": 4,
+   "first": [
+    "25249 Kubota Utility Vehicles",
+    "24256 Kawasaki Engines used in Bad Boy Mowers, BigDog, Bobcat, Cub Cadet, Hustler, John Deere, and Kubota brand lawn and garden equipment",
+    "24736 Utility Vehicles",
+    "24706 Bobcat-branded and Kubota-branded stand-on zero-turn lawnmowers"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "db3c5911fae290fd",
+   "product": "Tegu Floating Stacker (Rainbow and Big top models)",
+   "hidden": [
+    "25413"
+   ],
+   "brandSearched": [
+    "Tegu"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "fd9d7b368bfd14dd",
+   "product": "Steamist Tilt-Up Bath & Shower Seat",
+   "hidden": [
+    "24086"
+   ],
+   "brandSearched": [
+    "Steamist"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "48f26753985ae31b",
+   "product": "Steam Humidifiers",
+   "hidden": [
+    "23231"
+   ],
+   "brandSearched": [
+    "Steam",
+    "Steam Humidifiers"
+   ],
+   "otherRecallsNamingTheBrand": 13,
+   "first": [
+    "26601 Metal Wire Bristle Grill Brushes",
+    "26506 Giantex and Costway 2-liter and 3-liter Portable Steam Saunas",
+    "26385 Steam Shot OmniReach and Steam Shot Omni Steam Cleaners with attachments",
+    "26328 Wagner 900 Series Power Steamers",
+    "26283 Dupray Neat Steam Cleaners",
+    "26250 PurSteam Mighty Lil Steamers and PurSteam Elite Travel Steamers",
+    "26224 NorthStar Hot Water Pressure Washers",
+    "26142 VEVOR Garment Steamers",
+    "25191 Bella Pro Series and Cooks Steam Espresso machines",
+    "24309 BISSELL® Steam Shot™ Handheld Steam Cleaners",
+    "24109 Steamfast, Vornado and Sharper Image-branded handheld garment steamers",
+    "24050 Steamfast Home & Away Travel Steam Irons"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "701d78f37b99f43d",
+   "product": "DR Power Equipment Branded Walk-Behind Leaf Vacuum, Tow Behind Leaf Vacuum, and Leaf Blower",
+   "hidden": [
+    "26166",
+    "24222"
+   ],
+   "brandSearched": [
+    "DR Power"
+   ],
+   "otherRecallsNamingTheBrand": 9,
+   "first": [
+    "27016 DR Power Equipment Pilot and Premier Trimmer Mowers",
+    "26648 DR Power PRO MAX30 30\" Walk-Behind Power Lawn Mowers",
+    "26494 Electric Start Pressure Washers",
+    "25355 DR Power LiPRO rechargeable lithium-ion battery packs (5.0 Ah)",
+    "25323 Battery-Powered Chainsaws",
+    "25140 Tow Behind Field and Brush Mowers",
+    "24022 Tow-Behind Field & Brush Mowers",
+    "23291 DR Power Chipper Shredders",
+    "23732 DR®Power PRO XL501 Chipper Shredders"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "c65d7d4c9cb6e1ff",
+   "product": "XDEEP NX700 scuba regulator",
+   "hidden": [
+    "23133"
+   ],
+   "brandSearched": [
+    "XDEEP",
+    "XDEEP NX700"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  },
+  {
+   "key": "e0d357c76f2c976f",
+   "product": "Russound Model AW70V6 Loudspeakers",
+   "hidden": [
+    "24032"
+   ],
+   "brandSearched": [
+    "Russound"
+   ],
+   "otherRecallsNamingTheBrand": 1,
+   "first": [
+    "24003 Russound MCA-88 Multizone Controller Amplifiers"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "09066f6fc662dd7b",
+   "product": "Petzl NOMIC and ERGONOMIC Ice Axes",
+   "hidden": [
+    "26347"
+   ],
+   "brandSearched": [
+    "Petzl"
+   ],
+   "otherRecallsNamingTheBrand": 3,
+   "first": [
+    "26488 Petzl ASTRO BOD FAST, ASTRO SIT FAST and CANYON GUIDE harnesses",
+    "26487 Petzl SIMBA CLIMBING and SIMBA PARK Children's Harnesses, SWAN EASYFIT STEEL and SWAN EASYFIT STAINLESS Harnesses",
+    "24358 Petzl GYM, PANDION and PANJI climbing harnesses"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "886f1ee6653a5f1b",
+   "product": "A.T.V. by POLARIS",
+   "hidden": [
+    "23720"
+   ],
+   "brandSearched": [
+    "POLARIS"
+   ],
+   "otherRecallsNamingTheBrand": 31,
+   "first": [
+    "27102 509 Youth Tactical 2.0 Helmets and 509 for Polaris Youth Tactical 2.0 Helmets",
+    "26054 Model Year 2025-2026 Ranger XP 1000 NorthStar and Ranger Crew XP 1000 NorthStar Recreational Off-Road Vehicles (ROVs)",
+    "25374 509 helmets and 509 for Polaris helmets",
+    "25343 Model Year 2023-2024 Ranger XP Kinetic and Model Year 2025 Pro XD Kinetic ROVs",
+    "25284 Model Year 2023-2025 Ranger XP 1000 NorthStar and Ranger XP 1000 NorthStar Crew Recreational Off-Road Vehicles (ROVs)",
+    "25208 Model Year 2022-2025 RZR Pro R and RZR Pro R 4 Recreational Off-Road Vehicles (ROVs)",
+    "25150 SuperATV carrier bearings for Polaris RZR XP Turbo or Turbo S Recreational Off Highway Vehicles (ROVs)",
+    "25092 Model Year 2024-2025 Ranger XD 1500 and Crew XD 1500 ROVs",
+    "25702 Model Year 2024 Ranger Recreational Off-Road Vehicles (ROVs) and ProXD and Bobcat Utility Task Vehicles (UTVs)",
+    "25703 Model Year 2024-2025 RZR XP 1000 and XP 4 1000 ROVs",
+    "25024 Model Year 2023-2024 Ranger XP Kinetic Recreational Off-Road Vehicles (ROVs)",
+    "24374 Model Year 2024 RANGER XD 1500 and Crew XD 1500 Recreational Off-Road Vehicles (ROVs)"
+   ],
+   "check": "Read: the other recalls that name this brand or word are different products or models."
+  },
+  {
+   "key": "26b2822d172ceb33",
+   "product": "Harkla Children’s Compression Sensory Swings",
+   "hidden": [
+    "27060"
+   ],
+   "brandSearched": [
+    "Harkla"
+   ],
+   "otherRecallsNamingTheBrand": 0,
+   "first": [],
+   "check": "No other recall names this brand."
+  }
+ ],
+ "covered": [
+  {
+   "key": "ff500b442dfbe476",
+   "product": "Power Steel, Steel Pro, Coleman-licensed Power Steel, Bestway, and APX 365 Above-Ground Pools (48-Inches or 52-Inches) with compression straps running inside the vertical support legs of the pool",
+   "hidden": [
+    "27123"
+   ],
+   "brandSearched": [
+    "APX 365",
+    "Bestway",
+    "Coleman-licensed Power Steel",
+    "Power Steel",
+    "Steel Pro"
+   ],
+   "otherRecallsNamingTheBrand": 2,
+   "first": [
+    "25393 48-inch and taller above-ground pools with compression straps running on the outside and over the vertical support legs",
+    "24359 AirJet and HydroJet Spa Pumps"
+   ],
+   "check": "Not a near miss: 25393 covers the same Power Steel and Steel Pro pool lines."
+  },
+  {
+   "key": "75239290a35534e0",
+   "product": "IKEA LETTAN Mirror",
+   "hidden": [
+    "23159"
+   ],
+   "brandSearched": [
+    "IKEA"
+   ],
+   "otherRecallsNamingTheBrand": 6,
+   "first": [
+    "25420 IKEA 365+ VÄRDEFULL garlic presses",
+    "24344 VARMFRONT Power Banks",
+    "24125 ÅSKSTORM 40W USB Chargers",
+    "24024 IKEA LETTAN Mirrors",
+    "23175 BLÅVINGAD fishing games",
+    "23118 IKEA ODGER Swivel Chairs, Anthracite"
+   ],
+   "check": "Not a near miss: 24024 expands this LETTAN mirror recall."
+  },
+  {
+   "key": "a72e4412a4ff83ec",
+   "product": "Lolanta Children’s Hooded Flannel Bathrobes",
+   "hidden": [
+    "24114"
+   ],
+   "brandSearched": [
+    "Lolanta"
+   ],
+   "otherRecallsNamingTheBrand": 1,
+   "first": [
+    "25171 Lolanta Children's Bathrobes"
+   ],
+   "check": "Not a near miss: 25171 covers Lolanta's green dinosaur bathrobe too."
+  },
+  {
+   "key": "da56f3d4e95dd9c0",
+   "product": "509 Youth Tactical 2.0 helmets and 509 for Polaris Youth Tactical 2.0 helmets",
+   "hidden": [
+    "27102"
+   ],
+   "brandSearched": [
+    "POLARIS",
+    "509"
+   ],
+   "otherRecallsNamingTheBrand": 31,
+   "first": [
+    "26054 Model Year 2025-2026 Ranger XP 1000 NorthStar and Ranger Crew XP 1000 NorthStar Recreational Off-Road Vehicles (ROVs)",
+    "25374 509 helmets and 509 for Polaris helmets",
+    "25343 Model Year 2023-2024 Ranger XP Kinetic and Model Year 2025 Pro XD Kinetic ROVs",
+    "25284 Model Year 2023-2025 Ranger XP 1000 NorthStar and Ranger XP 1000 NorthStar Crew Recreational Off-Road Vehicles (ROVs)",
+    "25208 Model Year 2022-2025 RZR Pro R and RZR Pro R 4 Recreational Off-Road Vehicles (ROVs)",
+    "25150 SuperATV carrier bearings for Polaris RZR XP Turbo or Turbo S Recreational Off Highway Vehicles (ROVs)",
+    "25092 Model Year 2024-2025 Ranger XD 1500 and Crew XD 1500 ROVs",
+    "25702 Model Year 2024 Ranger Recreational Off-Road Vehicles (ROVs) and ProXD and Bobcat Utility Task Vehicles (UTVs)",
+    "25703 Model Year 2024-2025 RZR XP 1000 and XP 4 1000 ROVs",
+    "25024 Model Year 2023-2024 Ranger XP Kinetic Recreational Off-Road Vehicles (ROVs)",
+    "24374 Model Year 2024 RANGER XD 1500 and Crew XD 1500 Recreational Off-Road Vehicles (ROVs)",
+    "24369 Model Year 2023-2024 Polaris Sportsman 850, XP 1000, and XP 1000 S ATVs and fuel pump kits and fuel tank assemblies"
+   ],
+   "check": "Not a near miss: 25374 covers 509 Tactical 2.0 helmets in youth sizes too."
+  },
+  {
+   "key": "cdc3229ff99b363a",
+   "product": "Snowmobile by TEXTRON",
+   "hidden": [
+    "24223"
+   ],
+   "brandSearched": [
+    "ARCTIC CAT"
+   ],
+   "otherRecallsNamingTheBrand": 7,
+   "first": [
+    "25701 Model Years 2022-2024 Arctic Cat Prowler Pro / Pro Crew and Tracker Off Road 800SX / 800SX Crew Side by Side Recreational Off Highway Vehicles (ROVs)",
+    "24317 2024 Arctic Cat Mountain 600 Snowmobiles",
+    "24228 Arctic Cat Model Year 2024 Catalyst 600 snowmobiles",
+    "24154 Model Year 2024 Arctic Cat Catalyst 600 Series Snowmobiles",
+    "24709 Model Year 2022 and 2023 Arctic Cat Prowler Pro / Pro Crew and Tracker Off Road 800SX / 800SX Crew Side by Side Recreational Off Highway Vehicles (ROVs)",
+    "23765 Arctic Cat 8000 Series Snowmobiles",
+    "23739 Arctic Cat Alterra 600 and Tracker 600 All-Terrain Vehicles (ATVs)"
+   ],
+   "check": "Not a near miss: 23765 covers Arctic Cat 8000 series snowmobiles too."
+  },
+  {
+   "key": "14d8b7c8f829aa6a",
+   "product": "BD Recon LT Avalanche Transceiver",
+   "hidden": [
+    "25167"
+   ],
+   "brandSearched": [
+    "Black Diamond"
+   ],
+   "otherRecallsNamingTheBrand": 4,
+   "first": [
+    "25181 BD Vision Climbing Harness",
+    "25077 PIEPS Pro IPS Avalanche Transceivers",
+    "24261 Neve Strap Crampons and Accessory Kits",
+    "23190 Recon LT Avalanche Transceivers"
+   ],
+   "check": "Not a near miss: 23190 is an earlier recall of the same Recon LT transceiver."
+  },
+  {
+   "key": "57ca4c93423cd3eb",
+   "product": "Finnleo, Tylo, Polar, Radiant Health, and Helo Brand Saunas and Infrared Kits",
+   "hidden": [
+    "26784"
+   ],
+   "brandSearched": [
+    "Finnleo",
+    "Tylo",
+    "Polar",
+    "Radiant Health",
+    "Helo"
+   ],
+   "otherRecallsNamingTheBrand": 4,
+   "first": [
+    "26783 Tylö Halmstad and Kiruna Hybrid Saunas",
+    "26275 Meijer one-piece footed 12-, 18-and 24-month children's sleepwear",
+    "26040 Tylö Halmstad and Kiruna Hybrid Saunas",
+    "24017 Yoocaa baby loungers"
+   ],
+   "check": "Not a near miss: 26040 and 26783 cover Kiruna Hybrid saunas too."
+  },
+  {
+   "key": "86c0deef2d7d362b",
+   "product": "Black Diamond Equipment Recon LT Avalanche Transceiver",
+   "hidden": [
+    "23190"
+   ],
+   "brandSearched": [
+    "Black Diamond"
+   ],
+   "otherRecallsNamingTheBrand": 4,
+   "first": [
+    "25181 BD Vision Climbing Harness",
+    "25167 BD Recon LT Avalanche Transceivers",
+    "25077 PIEPS Pro IPS Avalanche Transceivers",
+    "24261 Neve Strap Crampons and Accessory Kits"
+   ],
+   "check": "Not a near miss: 25167 is a later recall of the same Recon LT transceiver."
+  },
+  {
+   "key": "27ac677a854d26c7",
+   "product": "Restricted-Use Vehicle by POLARIS",
+   "hidden": [
+    "23258"
+   ],
+   "brandSearched": [
+    "POLARIS",
+    "BOBCAT"
+   ],
+   "otherRecallsNamingTheBrand": 35,
+   "first": [
+    "27102 509 Youth Tactical 2.0 Helmets and 509 for Polaris Youth Tactical 2.0 Helmets",
+    "26477 Youth Sweatshirts with Drawstrings",
+    "26054 Model Year 2025-2026 Ranger XP 1000 NorthStar and Ranger Crew XP 1000 NorthStar Recreational Off-Road Vehicles (ROVs)",
+    "25374 509 helmets and 509 for Polaris helmets",
+    "25343 Model Year 2023-2024 Ranger XP Kinetic and Model Year 2025 Pro XD Kinetic ROVs",
+    "25284 Model Year 2023-2025 Ranger XP 1000 NorthStar and Ranger XP 1000 NorthStar Crew Recreational Off-Road Vehicles (ROVs)",
+    "25208 Model Year 2022-2025 RZR Pro R and RZR Pro R 4 Recreational Off-Road Vehicles (ROVs)",
+    "25150 SuperATV carrier bearings for Polaris RZR XP Turbo or Turbo S Recreational Off Highway Vehicles (ROVs)",
+    "25121 Bobcat & Steiner AirFX Finish Mower Deck attachments",
+    "25092 Model Year 2024-2025 Ranger XD 1500 and Crew XD 1500 ROVs",
+    "25702 Model Year 2024 Ranger Recreational Off-Road Vehicles (ROVs) and ProXD and Bobcat Utility Task Vehicles (UTVs)",
+    "25703 Model Year 2024-2025 RZR XP 1000 and XP 4 1000 ROVs"
+   ],
+   "check": "Not a near miss: 23796 covers the 2023 Ranger XP 1000 too."
+  }
+ ]
+}
