@@ -1,7 +1,7 @@
 // Plain text helpers shared by the finder and the gate. No model here.
 import type { Recall } from "./types.ts";
 
-const STOP = new Set(
+export const STOP = new Set(
   "a an and any are as at be but by for from has have in into is it its of on or other our out over per that the their them these they this to was were which will with you your set sets sold new pack piece pieces size sizes about inch inches also each one two three all used use uses recall recalls recalled due risk units product products involves includes included model number numbers printed label located color colors colour colours black white blue red green gray grey pink yellow brown"
     .split(" "),
 );
@@ -36,18 +36,33 @@ export function quoted(quote: string, text: string): boolean {
   return q.length > 1 && (` ${squash(text)} `).includes(` ${q} `);
 }
 
-/** How many recalls use each word. A word few recalls use is worth more than "chair". */
+/** Words in order, as one string to search in: plural "s" dropped, and "and", "&" and "'n" all the same, so "rock and play" is "Rock 'n Play". */
+export const inOrder = (s: string): string[] => (plain(s).replace(/&/g, " n ").match(/[a-z0-9]+/g) ?? []).map((w) => (w === "and" ? "n" : one(w)));
+
+/** How many recalls use each word, or say a whole phrase. A word few recalls use is worth more than "chair". */
 export class Rarity {
   private readonly count = new Map<string, number>();
+  private readonly posts = new Map<string, number[]>();
+  private readonly starts = new Map<string, number>();
   private readonly texts: string[];
   readonly size: number;
   constructor(recalls: Recall[]) {
     this.size = recalls.length;
-    this.texts = recalls.map((r) => ` ${squash(`${r.name} . ${r.title} . ${r.text}`)} `);
-    for (const r of recalls) for (const w of new Set(words(`${r.name} ${r.title} ${r.text}`))) this.count.set(w, (this.count.get(w) ?? 0) + 1);
+    this.texts = recalls.map((r, i) => {
+      const all = `${r.name} . ${r.title} . ${r.text}`, order = inOrder(all);
+      for (const w of new Set(words(all))) this.count.set(w, (this.count.get(w) ?? 0) + 1);
+      for (const w of new Set(order)) (this.posts.get(w) ?? this.posts.set(w, []).get(w)!).push(i);
+      for (const w of new Set([inOrder(r.title)[0], inOrder(r.name)[0]])) if (w) this.starts.set(w, (this.starts.get(w) ?? 0) + 1);
+      return ` ${order.join(" ")} `;
+    });
   }
   recallsWith(w: string): number { return this.count.get(w) ?? 0; }
-  /** The same for a whole phrase, such as "rock n play", whose words alone are common. */
-  recallsSaying(phrase: string): number { const p = ` ${squash(phrase)} `; return p.length < 5 ? this.size : this.texts.reduce((n, t) => n + (t.includes(p) ? 1 : 0), 0); }
+  /** The same for a phrase such as "rock n play", whose words alone are common. Only the texts holding its rarest word are read. */
+  recallsSaying(phrase: string[]): number {
+    const lists = phrase.map((w) => this.posts.get(w)); if (!phrase.length || lists.some((l) => !l)) return 0;
+    const p = ` ${phrase.join(" ")} `; return lists.sort((a, b) => a!.length - b!.length)[0]!.reduce((n, i) => n + (this.texts[i].includes(p) ? 1 : 0), 0);
+  }
+  /** Makers' names open a notice ("Cipton Bike Helmets Recalled"). Everyday words mostly turn up in the middle of one. */
+  opens(w: string): number { return (this.starts.get(w) ?? 0) / Math.max(1, this.posts.get(w)?.length ?? 0); }
   weight(w: string): number { const n = this.recallsWith(w); return Math.log(1 + (this.size - n + 0.5) / (n + 0.5)); }
 }

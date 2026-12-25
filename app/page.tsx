@@ -1,4 +1,5 @@
-import { recallBook, sampleProducts } from "../agent/sample.ts";
+import { recallBook } from "../agent/book.ts";
+import { sampleProducts } from "../agent/sample.ts";
 import { toListings } from "../agent/shop.ts";
 import { Board } from "./board.tsx";
 import { liveStore } from "./server.ts";

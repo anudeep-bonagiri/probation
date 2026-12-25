@@ -20,3 +20,16 @@ test("a notice that says it covers all of them is taken at its word", () => {
   assert.equal(all("This recall involves all sizes of the mattress manufactured prior to October 2023."), false);
   assert.equal(all("This recall involves a gray chair."), false);
 });
+test("limits written as ids, serial tables or dates are never read as every unit", () => {
+  const read = (Description: string) => parseRecall({ RecallNumber: "1", RecallDate: "2026-01-01", Title: "", Products: [{ Name: "x" }], Description });
+  for (const s of [
+    "\"DT Swiss ID\" followed by a 7-digit code. All wheels with DT Swiss ID code 2740000 or higher are affected by this recall.",
+    "This recall involves all Razor Icon electric scooters with the following model and serial numbers. Model Numbers Serial Numbers (first 8 digits) 13110003 31EK30-01 or 31EK30-02",
+    "All bottles with an expiration date before 10-07-2027 are included in this recall.",
+    "This recall involves all tents with lot 22B and older.",
+  ]) { const r = read(s); assert.equal(r.someUnitsOnly, true, s); assert.equal(r.saysAll, false, s); }
+});
+test("the limit itself is kept, word for word", () => {
+  const r = parseRecall({ RecallNumber: "1", RecallDate: "2026-01-01", Title: "", Products: [{ Name: "x" }], Description: "This recall involves all sizes of LETTAN flat mirrors. The mirrors are frameless. LETTAN mirrors affected by this recall for repair now include: all LETTAN mirrors with a date stamp before and including 2105 (YYWW). The date stamp is located on the back of the mirror." });
+  assert.deepEqual(r.limits, ["LETTAN mirrors affected by this recall for repair now include: all LETTAN mirrors with a date stamp before and including 2105 (YYWW)."]);
+});

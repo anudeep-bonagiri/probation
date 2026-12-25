@@ -1,0 +1,32 @@
+{
+ "finds": 155,
+ "nearMisses": 146,
+ "published": {
+  "found": 147,
+  "falseAlarms": 1,
+  "pull": 61
+ },
+ "today": {
+  "found": 148,
+  "falseAlarms": 1,
+  "pull": 59
+ },
+ "firstModelAlone": {
+  "found": 149,
+  "falseAlarms": 4
+ },
+ "ownSearchNoModel": {
+  "cutoff": 128.2,
+  "found": 135,
+  "falseAlarms": 10
+ },
+ "titleMatching": {
+  "cutoff": 0.508,
+  "found": 133,
+  "falseAlarms": 15
+ },
+ "barcode": {
+  "found": 5,
+  "falseAlarms": 0
+ }
+}

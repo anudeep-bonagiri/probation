@@ -3,7 +3,7 @@ import { readFileSync, writeFileSync } from "node:fs";
 import { claude, type Model } from "../agent/model.ts";
 import { findCodes } from "../agent/recalls.ts";
 import { Runner } from "../agent/runner.ts";
-import { recallBook } from "../agent/sample.ts";
+import { recallBook } from "../agent/book.ts";
 import { FileStore } from "../agent/store.ts";
 
 const { cases } = JSON.parse(readFileSync("bench/stress.json", "utf8")); let usd = 0, calls = 0;

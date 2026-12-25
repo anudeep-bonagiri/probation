@@ -1,6 +1,11 @@
 // The two ways a shop could do this without an agent: match names, or match barcodes.
+import { findCodes } from "../agent/recalls.ts";
 import type { Listing, Recall } from "../agent/types.ts";
 import { keyWords, Rarity } from "../agent/words.ts";
+
+/** One Canadian notice, cleaned by bench/notices.ts. `us` are the US recalls whose own page links to it. */
+export interface Notice { key: string; url: string; us: string[]; product: string; brand: string; text: string }
+export const asListing = (n: Notice): Listing => ({ id: n.key, title: n.product, brand: n.brand, text: n.text, codes: findCodes(n.text) });
 
 /** Name matching: cosine similarity over product name and brand against recall name and title, rarer words counting more. */
 export class Names {

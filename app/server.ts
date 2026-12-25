@@ -4,7 +4,7 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { Limits } from "../agent/limits.ts";
 import type { Checked } from "../agent/runner.ts";
-import { recallBook } from "../agent/sample.ts";
+import { recallBook } from "../agent/book.ts";
 import { BucketStore, FileStore, type Store } from "../agent/store.ts";
 import type { Shown } from "./shown.ts";
 

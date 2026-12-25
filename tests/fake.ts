@@ -12,9 +12,9 @@ export const items: Listing[] = NAMES.map((n, i) => ({ id: `item-${i}`, title: `
 export const fakeModel = (log?: string, ms = 0): Model => (async (a: Ask) => {
   if (log) appendFileSync(log, `${a.role} ${hash(a)}\n`);
   if (ms) await new Promise((r) => setTimeout(r, ms));
-  const input = a.input as any, name = input.listing.title.split(" ")[0], number = (input.notices ?? []).findIndex((n: any) => n.product.includes(name)) + 1;
+  const input = a.input as any, name = input.listing.title.split(" ")[0], recall = (input.notices ?? []).find((n: any) => n.product.includes(name))?.id ?? "";
   const data = a.role === "examiner"
-    ? { candidate: number, facts: [{ kind: "brand", listing_words: "Pellwick", recall_words: "Pellwick" }, { kind: "name", listing_words: name, recall_words: name }], covers: "every_unit", look_for: "label under the seat" }
-    : { same_product: "yes", differences: [], look_for: "" };
+    ? { recall, why: "It names the same chair.", facts: [{ kind: "brand", listing_words: "Pellwick", recall_words: "Pellwick" }, { kind: "name", listing_words: name, recall_words: name }], covers: "every_unit", look_for: "label under the seat" }
+    : { same_product: "yes", why: "I found no difference.", differences: [], look_for: "" };
   return { data, model: "stand-in", ms, tokensIn: 0, tokensOut: 0, usd: 0 };
 }) as Model;

@@ -1,0 +1,6836 @@
+{
+ "note": "What the two models answered in the held-out run of Dec 24, 2026, as saved by the runner. candidate is the number among the finder's five; named is that recall. Used by bench/recount.ts.",
+ "finds": [
+  {
+   "key": "a04b5f7d9061853e",
+   "named": "25215",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Fisher-Price",
+      "recall_words": "Brunch & Go Stroller Toy"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Brunch and Go Stroller Toy",
+      "recall_words": "Brunch & Go Stroller Toys"
+     },
+     {
+      "kind": "code",
+      "listing_words": "model number HGB85",
+      "recall_words": "model number (HGB85)"
+     },
+     {
+      "kind": "look",
+      "listing_words": "plush avocado toast toy",
+      "recall_words": "pretend avocado toast"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "model number (HGB85) is located on the tag attached to the toast"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "The model number (HGB85) is located on the tag attached to the toast."
+   }
+  },
+  {
+   "key": "bf2083cf8b1790f3",
+   "named": "25416",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "RIDGID 18 brushless",
+      "recall_words": "RIDGID 18Volt Brushless"
+     },
+     {
+      "kind": "name",
+      "listing_words": "21-degree framing nailer",
+      "recall_words": "21-Degree Framing Nailer"
+     },
+     {
+      "kind": "code",
+      "listing_words": "R09894",
+      "recall_words": "R09894 - 18Volt Brushless 21-Degree Framing Nailer"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "data plate next to the serial number; black ink mark or punched hole next to the serial number"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "Only nailers without either a black ink mark or a punched hole next to the serial number on the data plate are included in the recall."
+   }
+  },
+  {
+   "key": "6e50f4ba21110d66",
+   "named": "25177",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "BMC USA Kaius 01",
+      "recall_words": "BMC-branded Kaius 01"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Kaius 01",
+      "recall_words": "Kaius 01 bicycles and framesets"
+     },
+     {
+      "kind": "code",
+      "listing_words": "fork model V5",
+      "recall_words": "V5 fork"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "The brand BMC is printed on the downtube."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "V5 fork"
+   }
+  },
+  {
+   "key": "815cfb3d4f2359e8",
+   "named": "25077",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "PIEPS Pro IPS avalanche transceivers",
+      "recall_words": "PIEPS Pro IPS Avalanche Transceivers"
+     },
+     {
+      "kind": "name",
+      "listing_words": "the product/model name “PRO IPS”",
+      "recall_words": "PRO IPS in white lettering"
+     },
+     {
+      "kind": "code",
+      "listing_words": "first four digits between the range of 2326 – 2445",
+      "recall_words": "first four numbers in the transceivers' serial number range from 2326 through 2445"
+     },
+     {
+      "kind": "look",
+      "listing_words": "black plastic with a digital display",
+      "recall_words": "black plastic with an LCD screen"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "label on the inside of the battery compartment door"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "The first four numbers in the transceivers' serial number range from 2326 through 2445 for recalled units and can be found on the label on the inside of the battery compartment door."
+   }
+  },
+  {
+   "key": "e948a64b8af1609e",
+   "named": "23177",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Luxor Workspaces LLC",
+      "recall_words": "Luxor A/V carts"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Audiovisual Carts",
+      "recall_words": "A/V carts"
+     },
+     {
+      "kind": "code",
+      "listing_words": "AVJ42",
+      "recall_words": "AVJ42"
+     },
+     {
+      "kind": "code",
+      "listing_words": "SS-AVJ42",
+      "recall_words": "SS-AVJ42"
+     },
+     {
+      "kind": "code",
+      "listing_words": "WT42",
+      "recall_words": "WT42"
+     },
+     {
+      "kind": "code",
+      "listing_words": "LP-DUO",
+      "recall_words": "LP-DUO"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "item number with the WT42 or W42 or AVJ42 prefix and a color suffix; the Luxor logo on the front center of the top shelf; the Luxor logo stamped on the center of the handle"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "W42/AVJ42/SS-AVJ42 metal cart; and LP-DUO/TPDUOEQ plastic cart"
+   }
+  },
+  {
+   "key": "588379886c4a310b",
+   "named": "26179",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Isla Rae Magnetic Wireless Charger",
+      "recall_words": "magnetic wireless chargers sold under the Isla Rae brand"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Magnetic Wireless Charger 15W, MagSafe Compatible",
+      "recall_words": "magnetic wireless chargers"
+     },
+     {
+      "kind": "code",
+      "listing_words": "RM5PBMPW. White. RM5PBMCG",
+      "recall_words": "model number \"RM5PBM\""
+     },
+     {
+      "kind": "look",
+      "listing_words": "White. RM5PBMCG. Gold. RM5PBMDP. Pink",
+      "recall_words": "white, pink, and purple"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "model number \"RM5PBM\" can be found on the side of the magnetic wireless charger"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "\"RM5PBM\" can be found on the side of the magnetic wireless charger, below the markings \"5000 mAh 3.7V.\""
+   }
+  },
+  {
+   "key": "657bdf1847525acd",
+   "named": "23222",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Oceanic Excursion, Hera, and OceanPro",
+      "recall_words": "Oceanic OceanPro, Oceanic Excursion, and Oceanic Hera"
+     },
+     {
+      "kind": "name",
+      "listing_words": "QLR4 weight pockets",
+      "recall_words": "QLR4 Pocket Handles"
+     },
+     {
+      "kind": "code",
+      "listing_words": "608262 through 695909",
+      "recall_words": "608262 through 695909"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "QLR4 Pocket Handles that DO NOT contain a date code on the underside; serial number is on the label on the inside of the jacket assembly"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "QLR4 Pocket Handles that DO NOT contain a date code on the underside"
+   }
+  },
+  {
+   "key": "c036247dcac2c8f0",
+   "named": "24047",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "name",
+      "listing_words": "Windsor Queen Xtrabed™ Mobile Murphy Beds",
+      "recall_words": "Windsor Queen Xtrabed Mobile Murphy Bed"
+     },
+     {
+      "kind": "look",
+      "listing_words": "sold in three colours, including white, brown, and gray",
+      "recall_words": "sold in white, brown and gray colors"
+     },
+     {
+      "kind": "look",
+      "listing_words": "62 inches wide by 47 inches tall",
+      "recall_words": "62 inches wide and 47 inches tall"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "manufactured date prior to May 2022, notch in the small tray of the bed"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "cannot_tell",
+    "look_for": "manufactured date prior to May 2022. These models do not have a notch in the small tray of the bed"
+   }
+  },
+  {
+   "key": "5257259fcd1096c8",
+   "named": "24081",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Retrospec Scout model",
+      "recall_words": "Scout model Retrospec"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Scout model bicycle helmets",
+      "recall_words": "Scout model Retrospec kid's bike helmets"
+     },
+     {
+      "kind": "look",
+      "listing_words": "in size XS and S",
+      "recall_words": "in sizes XS and S"
+     },
+     {
+      "kind": "look",
+      "listing_words": "Brash Blue",
+      "recall_words": "Brash Blue"
+     }
+    ],
+    "covers": "every_unit",
+    "look_for": "green hang tag label"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "The word Retrospec or the Retrospec \"R\" logo appears on the right side of the helmet."
+   }
+  },
+  {
+   "key": "141dcffa672323c5",
+   "named": "23784",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Aiper",
+      "recall_words": "\"Aiper\" brand name"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Elite Pro GS100 robotic swimming pool vacuum cleaner",
+      "recall_words": "Aiper Elite Pro cordless robotic pool vacuum cleaners"
+     },
+     {
+      "kind": "code",
+      "listing_words": "GS100",
+      "recall_words": "model number GS100"
+     },
+     {
+      "kind": "look",
+      "listing_words": "dark grey",
+      "recall_words": "dark gray pool vacuum cleaners"
+     }
+    ],
+    "covers": "every_unit",
+    "look_for": "model name and number are printed on the label attached on the bottom side"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "model number GS100"
+   }
+  },
+  {
+   "key": "778465083ae84bee",
+   "named": "23134",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Lancaster Table & Seating",
+      "recall_words": "Lancaster Table & Seating brand high chairs"
+     },
+     {
+      "kind": "name",
+      "listing_words": "High Chairs",
+      "recall_words": "high chairs"
+     },
+     {
+      "kind": "code",
+      "listing_words": "164HIGHCBK",
+      "recall_words": "164HIGHCBK"
+     },
+     {
+      "kind": "code",
+      "listing_words": "164HIGHCKDBK",
+      "recall_words": "164HIGHCKDBK"
+     },
+     {
+      "kind": "code",
+      "listing_words": "164HIGHCMO",
+      "recall_words": "164HIGHCMO"
+     },
+     {
+      "kind": "code",
+      "listing_words": "164HIGHCKDMO",
+      "recall_words": "164HIGHCKDMO"
+     },
+     {
+      "kind": "code",
+      "listing_words": "164HIGHCNAT",
+      "recall_words": "164HIGHCNAT"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "Made in China on the warning label on the front of the seatback and on the product label on the underside of the seat bottom. The model number is printed in the label on the underside of the seat bottom."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "\"Made in China\" or \"made in ____\""
+   }
+  },
+  {
+   "key": "4cb2d114cfd1a1c8",
+   "named": "26568",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Joolz",
+      "recall_words": "Joolz"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Aer2 Car Seat Adapter",
+      "recall_words": "Aer2 Car Seat Adapters"
+     },
+     {
+      "kind": "code",
+      "listing_words": "NL311",
+      "recall_words": "NL311"
+     },
+     {
+      "kind": "look",
+      "listing_words": "black plastic",
+      "recall_words": "black adapters are sold in a set of two and are made of plastic"
+     }
+    ],
+    "covers": "every_unit",
+    "look_for": "A product identifier starting with NL311 can be found on the inside of the adapter."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "A product identifier starting with NL311 can be found on the inside of the adapter."
+   }
+  },
+  {
+   "key": "2e696a6c58c979ed",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "29d207c9abc01e24",
+   "named": "24309",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "BISSELL",
+      "recall_words": "BISSELL"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Steam Shot™ Handheld Steam Cleaner",
+      "recall_words": "Steam Shot Handheld Steam Cleaners"
+     },
+     {
+      "kind": "code",
+      "listing_words": "Model Series 39N7 and 2994",
+      "recall_words": "model series 39N7 and 2994"
+     },
+     {
+      "kind": "look",
+      "listing_words": "green, grey, white, and blue",
+      "recall_words": "green, pink, blue"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "The model numbers are printed on the product rating label located on the bottom of the unit."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "model series 39N7 and 2994"
+   }
+  },
+  {
+   "key": "b947bf96d9ddf6b6",
+   "named": "26201",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Angry Orange",
+      "recall_words": "Angry Orange"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Enzyme Fresh Stain Remover",
+      "recall_words": "Enzyme Stain Removers"
+     },
+     {
+      "kind": "look",
+      "listing_words": "Fresh Clean",
+      "recall_words": "Fresh Clean Scent"
+     },
+     {
+      "kind": "look",
+      "listing_words": "24oz",
+      "recall_words": "24-oz"
+     }
+    ],
+    "covers": "every_unit",
+    "look_for": "\"Angry Orange\" and \"Stain & Odor Remover\""
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "\"Angry Orange\" and \"Stain & Odor Remover\" written on the front"
+   }
+  },
+  {
+   "key": "5ad455039265b7f4",
+   "named": "26268",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "name",
+      "listing_words": "Highlife Collection spas",
+      "recall_words": "Highlife Collection spas"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Hydromassage Rotary jets",
+      "recall_words": "Hydromassage rotary jets"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "model year 2023, 2024 and 2025 Highlife Collection spas"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "Hydromassage rotary jets (6 fin)"
+   }
+  },
+  {
+   "key": "59775ab1dc5eb7ad",
+   "named": "23137",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Anji Guotai",
+      "recall_words": "ANJI GUOTAI"
+     },
+     {
+      "kind": "name",
+      "listing_words": "office chairs with a circle cushioned seat",
+      "recall_words": "office chairs with a circle cushioned seat"
+     },
+     {
+      "kind": "code",
+      "listing_words": "GT646AB",
+      "recall_words": "GT646AB"
+     },
+     {
+      "kind": "code",
+      "listing_words": "GT646AA",
+      "recall_words": "GT646AA"
+     },
+     {
+      "kind": "look",
+      "listing_words": "The cushion is covered in faux leather",
+      "recall_words": "covered in either velvet, linen, boucle or faux leather"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "hang tag attached to the product; label underneath the seat"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "GT646, GT646A, GT646AA, GT646AB, GT646AABO"
+   }
+  },
+  {
+   "key": "c5cc82bf43a04bd2",
+   "named": "26648",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "DR Power PRO MAX30",
+      "recall_words": "DR Power PRO MAX30"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Deck Wide Cut Walk-Behind Power Lawn Mowers",
+      "recall_words": "Deck Wide Cut Walk-Behind Power Lawn Mowers"
+     },
+     {
+      "kind": "code",
+      "listing_words": "WM25030DEN",
+      "recall_words": "WM25030DEN"
+     },
+     {
+      "kind": "look",
+      "listing_words": "orange and black",
+      "recall_words": "orange and black"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "The model and serial number are printed on the left side of the mower in front of the rear wheel."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "The model and serial number are printed on the left side of the mower in front of the rear wheel."
+   }
+  },
+  {
+   "key": "b997cc3edc25b85c",
+   "named": "25035",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Quad Lock MAG Battery Pack",
+      "recall_words": "Quad Lock MAG Battery Pack"
+     },
+     {
+      "kind": "name",
+      "listing_words": "MAG Battery Pack",
+      "recall_words": "MAG Battery Pack"
+     },
+     {
+      "kind": "look",
+      "listing_words": "The battery packs are black",
+      "recall_words": "were sold in black"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "Quad Lock is stamped in the plastic on the front and the model number is stamped on the back of the battery pack"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "Quad Lock is stamped in the plastic on the front"
+   }
+  },
+  {
+   "key": "8f7926d336798a04",
+   "named": "23294",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Shimano 11-Speed",
+      "recall_words": "Shimano Ultegra"
+     },
+     {
+      "kind": "name",
+      "listing_words": "11-Speed Bonded Hollowtech II Road Cranksets",
+      "recall_words": "11-Speed Bonded Hollowtech II Road Cranksets"
+     },
+     {
+      "kind": "code",
+      "listing_words": "Ultegra FC-6800",
+      "recall_words": "Ultegra FC-6800"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "two letter production code on backside of the crank arm where the pedals are attached"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "two letter production code on backside of the crank arm"
+   }
+  },
+  {
+   "key": "f019ca25f3b355a0",
+   "named": "24276",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Vitamix",
+      "recall_words": "Vitamix"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Ascent® Series and Venturist® Series 8-ounce",
+      "recall_words": "Ascent and Venturist Series 8-ounce"
+     },
+     {
+      "kind": "code",
+      "listing_words": "Ascent® A2300",
+      "recall_words": "Ascent A2300"
+     },
+     {
+      "kind": "look",
+      "listing_words": "clear containers and black blade bases",
+      "recall_words": "clear containers and black blade bases"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "The Vitamix logo is printed on the blending container."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "Ascent and Venturist Series 8-ounce blending containers, 20-ounce blending containers, and blade bases"
+   }
+  },
+  {
+   "key": "eadd979e7345524e",
+   "named": "24368",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Tummy Time Gallery",
+      "recall_words": "Tummy Time Gallery"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Baby Tummy Time Gallery",
+      "recall_words": "Baby Tummy Time Gallery"
+     }
+    ],
+    "covers": "every_unit",
+    "look_for": "\"wee gallery,\" \"tummy time gallery,\" and \"wildlife\""
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "hang tag that states \"wee gallery,\" \"tummy time gallery,\" and \"wildlife\""
+   }
+  },
+  {
+   "key": "79e0e79b3ef28f5c",
+   "named": "24371",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "name",
+      "listing_words": "Cabinet Heater",
+      "recall_words": "Cabinet Heaters"
+     },
+     {
+      "kind": "code",
+      "listing_words": "9421CABBX",
+      "recall_words": "model 9421"
+     }
+    ],
+    "covers": "every_unit",
+    "look_for": "a label with \"Model 9421\" located on the top of the heater"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "Model 9421"
+   }
+  },
+  {
+   "key": "a17026e37ab567e3",
+   "named": "25121",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Bobcat & Steiner",
+      "recall_words": "Bobcat & Steiner"
+     },
+     {
+      "kind": "name",
+      "listing_words": "AirFX Finish Mower Deck",
+      "recall_words": "AirFX"
+     },
+     {
+      "kind": "code",
+      "listing_words": "7526575",
+      "recall_words": "7526575"
+     },
+     {
+      "kind": "code",
+      "listing_words": "7526579",
+      "recall_words": "7526579"
+     },
+     {
+      "kind": "code",
+      "listing_words": "7449223",
+      "recall_words": "7449223"
+     },
+     {
+      "kind": "code",
+      "listing_words": "7447341",
+      "recall_words": "7447341"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "The following model numbers, located on the rear of the attachment on the right-side frame rail"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "7526575 72\" AirFX 7526579 61\" AirFX 7449223 61\" AirFx Finish Mower 7447341 72\" AirFx Finish Mower"
+   }
+  },
+  {
+   "key": "ff500b442dfbe476",
+   "named": "27123",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Bestway",
+      "recall_words": "Bestway"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Power Steel",
+      "recall_words": "Power Steel"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Steel Pro",
+      "recall_words": "Steel Pro"
+     },
+     {
+      "kind": "name",
+      "listing_words": "APX 365",
+      "recall_words": "APX 365"
+     },
+     {
+      "kind": "look",
+      "listing_words": "compression straps running inside the vertical support legs",
+      "recall_words": "compression strap that runs on the inside of the pool legs"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "The pool brand and model are printed on the pool liner on the outside of the pool."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "The pool brand and model are printed on the pool liner on the outside of the pool."
+   }
+  },
+  {
+   "key": "44d71c18e3130905",
+   "named": "23166",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Higdon Outdoors XS Series",
+      "recall_words": "The Higdon brand"
+     },
+     {
+      "kind": "name",
+      "listing_words": "XS Series Pulsator",
+      "recall_words": "XS series Pulsator"
+     },
+     {
+      "kind": "code",
+      "listing_words": "99117. XS Battery 12V 2.5Ah Li-ion",
+      "recall_words": "99117 - XS Battery 12v 2.5Ah Li-ion"
+     },
+     {
+      "kind": "look",
+      "listing_words": "XS Battery 12V 2.5Ah Li-ion",
+      "recall_words": "lithium-ion battery packs and replacement batteries"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "sticker on the battery and the top line on recalled batteries reads \"Sun Li-ion Battery.\""
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "the top line on recalled batteries reads \"Sun Li-ion Battery.\""
+   }
+  },
+  {
+   "key": "cb5a387cd2d27149",
+   "named": "27137",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Vuly",
+      "recall_words": "Vuly Play"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Max 2.1 swing sets",
+      "recall_words": "Max 2.1 swing sets"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "cream in color with black hanging side ropes and hardware"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "plastic seat is cream in color with black hanging side ropes and hardware"
+   }
+  },
+  {
+   "key": "9c2d765d7af10b7a",
+   "named": "24117",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Frigidaire-Branded",
+      "recall_words": "Frigidaire brand"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Rear-Control Range",
+      "recall_words": "rear-controlled ranges"
+     },
+     {
+      "kind": "code",
+      "listing_words": "FCRE306CAS",
+      "recall_words": "FCRE306CAS"
+     },
+     {
+      "kind": "code",
+      "listing_words": "VF34410621 thru VF34410752",
+      "recall_words": "VF34410621 thru VF34410752"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "The model and serial numbers are located in the drawer beneath the oven."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "FCRE306CAS VF34410621 thru VF34410752"
+   }
+  },
+  {
+   "key": "6b64c70753a3a380",
+   "named": "24354",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "name",
+      "listing_words": "Ceiling Hoist with Straps",
+      "recall_words": "Ceiling Hoists with Straps"
+     },
+     {
+      "kind": "code",
+      "listing_words": "Item #RS2300",
+      "recall_words": "model number RS2300"
+     },
+     {
+      "kind": "code",
+      "listing_words": "UPC 799403302902",
+      "recall_words": "799403302902"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "The serial number is located on the underside of the flat part of the ~6\" long pulleys"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "serial number is located on the underside of the flat part of the ~6\" long pulleys"
+   }
+  },
+  {
+   "key": "9865fdde58cf6837",
+   "named": "25236",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Sondiko Butane Lighter",
+      "recall_words": "Sondiko Butane Torches"
+     },
+     {
+      "kind": "code",
+      "listing_words": "model number S400",
+      "recall_words": "model number S400"
+     },
+     {
+      "kind": "look",
+      "listing_words": "black and silver in colour",
+      "recall_words": "black and silver in color"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "The brand name \"Sondiko\" is printed on the nozzle and the model number is on the head of the torch"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "model number S400"
+   }
+  },
+  {
+   "key": "ad276e41f9363b9a",
+   "named": "23116",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Ovation",
+      "recall_words": "Ovation Protégé"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Ovation Protégé Equestrian Helmet",
+      "recall_words": "Ovation Protégé model equestrian helmets"
+     },
+     {
+      "kind": "code",
+      "listing_words": "F1163-15",
+      "recall_words": "ASTM F1163-15"
+     },
+     {
+      "kind": "look",
+      "listing_words": "“OV” is printed on the front of the helmets",
+      "recall_words": "\"OV\" is printed on the front of the helmets"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "SEI certification label, which includes the model name and date of manufacture, is located inside the helmets. \"OV\" is printed on the front of the helmets"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "An SEI certification label, which includes the model name and date of manufacture, is located inside the helmets."
+   }
+  },
+  {
+   "key": "4bac3f2a7014c662",
+   "named": "25445",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "DT Swiss carbon fiber",
+      "recall_words": "DT Swiss Carbon Fiber Road Wheels"
+     },
+     {
+      "kind": "name",
+      "listing_words": "carbon fiber wheelsets",
+      "recall_words": "Carbon Fiber Road Wheels"
+     },
+     {
+      "kind": "code",
+      "listing_words": "Models ERC, CRC, HEC and ARC",
+      "recall_words": "model codes ERC 35mm/45mm, CRC 35mm/45mm, HEC 35mm/45mm, and ARC"
+     },
+     {
+      "kind": "code",
+      "listing_words": "DT Swiss ID numbers of 2750000 and higher",
+      "recall_words": "DT Swiss ID code 2740000 or higher"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "DT Swiss ID code 2740000 or higher"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "DT Swiss ID code 2740000 or higher"
+   }
+  },
+  {
+   "key": "354c172bf1723223",
+   "named": "24021",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Armada, Atomic, and Salomon brand ski bindings",
+      "recall_words": "Armada, Atomic, and Salomon brand ski touring bindings"
+     },
+     {
+      "kind": "name",
+      "listing_words": "N TRACER SUMMIT 9 BR Black",
+      "recall_words": "N TRACER SUMMIT 9 BR Black"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "The brand name is printed on the heel of the ski binding. The only ski bindings included in this recall have gray springs in the toe component."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "gray springs in the toe component"
+   }
+  },
+  {
+   "key": "55bf10971a11a7d1",
+   "named": "23292",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Rainbow Road Board Books",
+      "recall_words": "Rainbow Road Series Board Books"
+     },
+     {
+      "kind": "code",
+      "listing_words": "9781803374802",
+      "recall_words": "9781803374802"
+     },
+     {
+      "kind": "code",
+      "listing_words": "9781803374932 and. 9781803372211",
+      "recall_words": "9781803374932 and 9781803372211"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Animal Counting",
+      "recall_words": "Animal Counting"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Things That Go!",
+      "recall_words": "Things that Go!"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "The ISBN number is printed on the book's right hand corner on the back above the bar code."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "The ISBN number is printed on the book's right hand corner on the back above the bar code."
+   }
+  },
+  {
+   "key": "57a8f4aef439eec6",
+   "named": "24209",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Crate & Barrel Hampshire Cribs",
+      "recall_words": "Crate & Barrel Hampshire Cribs"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Hampshire Natural Crib",
+      "recall_words": "Hampshire Cribs"
+     },
+     {
+      "kind": "code",
+      "listing_words": "Hampshire Natural Crib. 246898",
+      "recall_words": "SKU numbers 246898"
+     },
+     {
+      "kind": "look",
+      "listing_words": "blush",
+      "recall_words": "blush"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "label located on the mattress support board"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "SKU numbers 246898, 534758, 534987, 535020 and 405394"
+   }
+  },
+  {
+   "key": "f7f22e4f02382516",
+   "named": "25125",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "First Act",
+      "recall_words": "First Act"
+     },
+     {
+      "kind": "name",
+      "listing_words": "America’s Got Talent Microphone",
+      "recall_words": "America's Got Talent (AGT) microphone"
+     },
+     {
+      "kind": "code",
+      "listing_words": "AGT0002",
+      "recall_words": "AGT0002"
+     },
+     {
+      "kind": "code",
+      "listing_words": "TMS0002",
+      "recall_words": "TMS0002"
+     },
+     {
+      "kind": "look",
+      "listing_words": "treble, bass and echo switches",
+      "recall_words": "treble, bass and echo switches"
+     }
+    ],
+    "covers": "every_unit",
+    "look_for": "SKU numbers AGT0002 (microphone only) and TMS0002 (microphone and poster) are located on the bottom of the integrated speaker."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "SKU numbers AGT0002 (microphone only) and TMS0002 (microphone and poster) are located on the bottom of the integrated speaker."
+   }
+  },
+  {
+   "key": "f6b2433fd326cc0a",
+   "named": "26507",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Kith-branded children’s loungewear sets",
+      "recall_words": "Kith-branded children's loungewear sets"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Kids Kithmas Plaid Lounge Set",
+      "recall_words": "Kids Kithmas Plaid Lounge Sets"
+     },
+     {
+      "kind": "code",
+      "listing_words": "RN140659",
+      "recall_words": "RN140659"
+     },
+     {
+      "kind": "code",
+      "listing_words": "KHK190026",
+      "recall_words": "KHK190026"
+     },
+     {
+      "kind": "look",
+      "listing_words": "black and red plaid print",
+      "recall_words": "black and red plaid print"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "\"RN140659\" and \"KHK190026\" are printed on the sewn-in side seam label."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "\"RN140659\" and \"KHK190026\" are printed on the sewn-in side seam label."
+   }
+  },
+  {
+   "key": "a8337939c6d6756a",
+   "named": "25313",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Rinnai i-Series Plus Boilers",
+      "recall_words": "Rinnai-brand i-Series Plus residential"
+     },
+     {
+      "kind": "name",
+      "listing_words": "i-Series Plus Boilers",
+      "recall_words": "i-Series Plus residential wall-mounted gas boilers"
+     },
+     {
+      "kind": "code",
+      "listing_words": "IP175S",
+      "recall_words": "IP175S"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "top white label on the side of the boiler; SERIAL NO."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "model numbers IP175S, IP199S, IP175199C and IP199199C"
+   }
+  },
+  {
+   "key": "8b59e8a69a568ba9",
+   "named": "25247",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Ninja Foodi Tendercrisp",
+      "recall_words": "Ninja Foodi OP300 Series"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Foodi Tendercrisp multi-cookers",
+      "recall_words": "Foodi OP300 Series Multi-Function Pressure Cookers"
+     },
+     {
+      "kind": "code",
+      "listing_words": "OP301",
+      "recall_words": "Model numbers OP300, OP301"
+     },
+     {
+      "kind": "look",
+      "listing_words": "6.5Qts",
+      "recall_words": "6.5-quart capacity"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "printed on a label on the side of the cooker"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "Model numbers OP300, OP301, OP301A, OP302, OP302BRN, OP302HCN, OP302HAQ, OP302HW, OP302HB, OP305, OP305CO and OP350CO"
+   }
+  },
+  {
+   "key": "2d1dc07dc1b68b6d",
+   "named": "27016",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "DR Power Trimmers",
+      "recall_words": "DR Power Equipment Pilot and Premier walk-behind trimmer mowers"
+     },
+     {
+      "kind": "name",
+      "listing_words": "DR Trimmer Pilot 7.6 FPT DR MS",
+      "recall_words": "DR TRIMMER PILOT 7.6 FPT DR MS"
+     },
+     {
+      "kind": "code",
+      "listing_words": "T4X1076DMN",
+      "recall_words": "T4X1076DMN"
+     },
+     {
+      "kind": "code",
+      "listing_words": "TR43076DMN",
+      "recall_words": "TR43076DMN"
+     }
+    ],
+    "covers": "every_unit",
+    "look_for": "The model numbers are printed on a label located on the side of the product's frame."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "T4X1076DMN"
+   }
+  },
+  {
+   "key": "1b1e3e722caef1df",
+   "named": "24259",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Wild Country",
+      "recall_words": "Wild Country"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Ropeman 1 Ascenders",
+      "recall_words": "\"Ropeman 1\" ascenders"
+     },
+     {
+      "kind": "code",
+      "listing_words": "05A0722",
+      "recall_words": "batch 05A0722"
+     },
+     {
+      "kind": "look",
+      "listing_words": "orange coloured",
+      "recall_words": "orange colored"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "marked with batch 05A0722"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "batch 05A0722"
+   }
+  },
+  {
+   "key": "cd7f35f608d1ee62",
+   "named": "25034",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Wolf",
+      "recall_words": "Wolf"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Burners and Infrared Griddle",
+      "recall_words": "Burners and Infrared Griddle"
+     },
+     {
+      "kind": "code",
+      "listing_words": "DF36450G/S/P",
+      "recall_words": "DF36450G/S/P"
+     },
+     {
+      "kind": "look",
+      "listing_words": "stainless steel",
+      "recall_words": "stainless steel"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "serial and model numbers are printed on the rating plate underneath the top of the oven"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "serial numbers from 18517201 to 18868311"
+   }
+  },
+  {
+   "key": "16031f2e684bee18",
+   "named": "26797",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "INMO",
+      "recall_words": "“INMO”"
+     },
+     {
+      "kind": "name",
+      "listing_words": "INMO AIR3 Smart Glasses",
+      "recall_words": "AIR3"
+     },
+     {
+      "kind": "code",
+      "listing_words": "AIR3",
+      "recall_words": "model number AIR3"
+     },
+     {
+      "kind": "look",
+      "listing_words": "black",
+      "recall_words": "black"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "“AIR3” and “INMO” printed on a label on the right temple of the product"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "“AIR3” and “INMO” printed on a label on the right temple"
+   }
+  },
+  {
+   "key": "7473be275cbdab73",
+   "named": "24118",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Bell",
+      "recall_words": "Bell Soquel Youth"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Bell Soquel Youth Helmets",
+      "recall_words": "Bell Soquel Youth helmets"
+     },
+     {
+      "kind": "code",
+      "listing_words": "B0726Y",
+      "recall_words": "\"B0726Y\""
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "inner helmet sticker \"Soquel\" and \"B0726Y\"; white inner label date code \"8/21\" or earlier"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "date code on the white inner label with August 2021 (\"8/21\") or earlier"
+   }
+  },
+  {
+   "key": "fca615ed0ff853e0",
+   "named": "23131",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "SCARPA F1 LT and F1 GT ski boots",
+      "recall_words": "SCARPA is printed in white letters"
+     },
+     {
+      "kind": "name",
+      "listing_words": "F1 LT and F1 GT ski boots",
+      "recall_words": "F1 LT and F1 GT Ski Boots"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "The manufacture date is stamp molded into the cuff."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "The lower circle has an arrow pointing to the number \"22,\" indicating the manufacture year."
+   }
+  },
+  {
+   "key": "bb0dc73a2efb742e",
+   "named": "24332",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Brompton",
+      "recall_words": "Brompton"
+     },
+     {
+      "kind": "name",
+      "listing_words": "T-Line Bike",
+      "recall_words": "T-Line Bike"
+     }
+    ],
+    "covers": "every_unit",
+    "look_for": "label providing the frame number and serial number on the back of the vertical seat tube, distinctive \"T\" logo"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "a distinctive \"T\" logo"
+   }
+  },
+  {
+   "key": "7e21170dc5db9286",
+   "named": "25390",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "iStore Branded Magnetic",
+      "recall_words": "iStore Magnetic Wireless Power Bank"
+     },
+     {
+      "kind": "name",
+      "listing_words": "magnetic wireless banks",
+      "recall_words": "Magnetic Wireless Power Bank"
+     },
+     {
+      "kind": "code",
+      "listing_words": "IST 09991/W05",
+      "recall_words": "IST-09991/W05"
+     },
+     {
+      "kind": "look",
+      "listing_words": "5000 mAH portable chargers",
+      "recall_words": "5000 mAh portable charger"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "Only model number IST-09991/W05 power banks are included in the recall. the model number is printed on the back"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "Only model number IST-09991/W05 power banks are included in the recall."
+   }
+  },
+  {
+   "key": "fea55a73d62d35d8",
+   "named": "25156",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Canyon",
+      "recall_words": "Canyon Speedmax CF Triathlon Bicycles"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Speedmax CF bike",
+      "recall_words": "Speedmax CF triathlon bicycle"
+     },
+     {
+      "kind": "code",
+      "listing_words": "R073 and R41",
+      "recall_words": "models R073 and R41"
+     },
+     {
+      "kind": "code",
+      "listing_words": "V21 Aerostem",
+      "recall_words": "V21 aerostems"
+     }
+    ],
+    "covers": "every_unit",
+    "look_for": "\"Canyon\" is printed on the downtube. \"Speedmax\" is printed on the top tube. \"V21\" is printed on the left side of the stem. The model number can be found on a sticker at the top of the seat tube, just below the saddle."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "\"V21\" is printed on the left side of the stem."
+   }
+  },
+  {
+   "key": "4c6f6cfc2819d495",
+   "named": "26286",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "name",
+      "listing_words": "Tubby Tots Fizzy Flash Bath Magic",
+      "recall_words": "Tubby Tots Fizzy Flask Bath Magic"
+     },
+     {
+      "kind": "code",
+      "listing_words": "batch number 082025",
+      "recall_words": "recalled batch number 082025"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "The recalled batch number 082025 is printed on the back of the larger box."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "batch number 082025 is printed on the back of the larger box"
+   }
+  },
+  {
+   "key": "f835e6b1b83f00e4",
+   "named": "24344",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "VARMFRONT Power Banks",
+      "recall_words": "IKEA VARMFRONT Power Banks"
+     },
+     {
+      "kind": "code",
+      "listing_words": "model number E2038",
+      "recall_words": "Model E2038 has two USB-A ports"
+     },
+     {
+      "kind": "code",
+      "listing_words": "model number E2037",
+      "recall_words": "Model E2037 has one USB-A port"
+     },
+     {
+      "kind": "look",
+      "listing_words": "blue in colour",
+      "recall_words": "blue in color"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "The model number is listed at the top of the back side of the power banks, and date code is printed on the bottom of the back side of the power banks."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "The model number is listed at the top of the back side of the power banks, and date code is printed on the bottom of the back side of the power banks."
+   }
+  },
+  {
+   "key": "642260b6399165f7",
+   "named": "25216",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Fisher-Price",
+      "recall_words": "Fisher-Price"
+     },
+     {
+      "kind": "name",
+      "listing_words": "3-in-1 SnugaPuppy Activity Center",
+      "recall_words": "3-in-1 SnugaPuppy Activity Centers"
+     },
+     {
+      "kind": "code",
+      "listing_words": "model number HLV78",
+      "recall_words": "model number (HLV78)"
+     },
+     {
+      "kind": "look",
+      "listing_words": "tissue box toy is white with red decorations",
+      "recall_words": "tissue box toy is white with red decorations"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "model number (HLV78) is located on the underside of the table, near the Fisher-Price logo"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "model number (HLV78) is located on the underside of the table, near the Fisher-Price logo"
+   }
+  },
+  {
+   "key": "144e4c9d79810b4a",
+   "named": "23147",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Anker 535 Power Bank",
+      "recall_words": "Anker 535 Power Banks"
+     },
+     {
+      "kind": "name",
+      "listing_words": "PowerCore 20k",
+      "recall_words": "PowerCore 20k"
+     },
+     {
+      "kind": "code",
+      "listing_words": "model A1366",
+      "recall_words": "model number A1366"
+     }
+    ],
+    "covers": "every_unit",
+    "look_for": "the model number A1366 is on the back of the power bank"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "model number A1366 is on the back of the power bank"
+   }
+  },
+  {
+   "key": "00e4e9e842ffdcae",
+   "named": "23215",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Signature Design by Ashley Furniture Industries, LLC",
+      "recall_words": "Signature Design by Ashley Furniture Industries, LLC"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Party Time Loveseats, Sofas and Recliners",
+      "recall_words": "Party Time Loveseats, Sofas and Recliners"
+     },
+     {
+      "kind": "code",
+      "listing_words": "3700318C",
+      "recall_words": "3700318C"
+     },
+     {
+      "kind": "look",
+      "listing_words": "faux leather home seating units",
+      "recall_words": "faux leather home seating units"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "model numbers located on a barcode at the bottom of each unit"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "model numbers located on a barcode at the bottom of each unit"
+   }
+  },
+  {
+   "key": "c9b45f2f67ab522c",
+   "named": "26147",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Vevor Ice Crusher",
+      "recall_words": "Vevor's ice crushing machines"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Ice Crusher machines",
+      "recall_words": "ice crushing machines"
+     },
+     {
+      "kind": "code",
+      "listing_words": "model number BY-300",
+      "recall_words": "model number BY-300"
+     },
+     {
+      "kind": "look",
+      "listing_words": "came in yellow, red, silver, and blue",
+      "recall_words": "came in yellow, red, silver and blue"
+     }
+    ],
+    "covers": "every_unit",
+    "look_for": "\"Vevor\" and the model number are printed on a label on the top of the product"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "model number BY-300 and BY-300 FS"
+   }
+  },
+  {
+   "key": "0ab71837559820df",
+   "named": "23212",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "EGO Power+",
+      "recall_words": "EGO Power+"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Cordless Brushless Hedge Trimmer",
+      "recall_words": "Cordless Brushless Hedge Trimmers"
+     },
+     {
+      "kind": "code",
+      "listing_words": "model number HT2410",
+      "recall_words": "Model HT2410"
+     },
+     {
+      "kind": "look",
+      "listing_words": "gray, black and green housing",
+      "recall_words": "gray, black and green housing"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "the model number HT2410 and manufacturing date code are displayed on the opposite side"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "date codes from September 2017 through March 2019"
+   }
+  },
+  {
+   "key": "9103edc6f2fe6d63",
+   "named": "26739",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Skip Hop",
+      "recall_words": "Skip Hop"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Baby Sesame Street Elmo Silicone Teether",
+      "recall_words": "Baby Sesame Street Elmo Silicone Teether"
+     },
+     {
+      "kind": "look",
+      "listing_words": "shape of Elmo’s face (red, orange, black, white)",
+      "recall_words": "shape of Elmo’s face (red, orange, and white, with black eyes)"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "A red tag with the Skip Hop brand name and teether model number is attached to the side of the crayon box. The model number is 9R263210."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "model number for the Baby Sesame Street Elmo Silicone Teether is 9R263210"
+   }
+  },
+  {
+   "key": "eefef164c13abb5e",
+   "named": "23127",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "name",
+      "listing_words": "\"My First\" Mickey Mouse, Minnie Mouse, Buzz Lightyear, and Stitch Figurines",
+      "recall_words": "My First Mickey Mouse, Minnie Mouse, Buzz Lightyear, and Stitch Figurines"
+     },
+     {
+      "kind": "look",
+      "listing_words": "soft vinyl figurines",
+      "recall_words": "soft vinyl figurines"
+     },
+     {
+      "kind": "look",
+      "listing_words": "4.25 to 5.25 inches",
+      "recall_words": "4.25 to 5.25 inches high"
+     }
+    ],
+    "covers": "every_unit",
+    "look_for": ""
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "soft vinyl figurines"
+   }
+  },
+  {
+   "key": "5098165e4d3d8b78",
+   "named": "27065",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Bose S1 Pro and S1 Pro+ System Battery Packs",
+      "recall_words": "Bose S1 Pro System Battery Pack"
+     },
+     {
+      "kind": "name",
+      "listing_words": "S1 Pro and S1 Pro+ System Battery Packs",
+      "recall_words": "S1 Pro System Battery Pack"
+     },
+     {
+      "kind": "code",
+      "listing_words": "083723",
+      "recall_words": "083723"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "The 17-digit serial number for the battery pack is printed on a label placed at the bottom of the battery pack."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "The serial number of the battery packs included in this recall begins with any one of the following six digits: 083723, 078352, 084105, 078591, 078592, 084106, or 086409"
+   }
+  },
+  {
+   "key": "ab2267599cd06704",
+   "named": "25325",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "HTP ELU Elite Ultra",
+      "recall_words": "HTP-brand ELU Elite Ultra"
+     },
+     {
+      "kind": "name",
+      "listing_words": "ELU Elite Ultra Wall Hung",
+      "recall_words": "ELU Elite Ultra residential"
+     },
+     {
+      "kind": "code",
+      "listing_words": "ELU-150WBN",
+      "recall_words": "ELU-150WBN"
+     },
+     {
+      "kind": "code",
+      "listing_words": "3260035C8",
+      "recall_words": "3260035C8"
+     },
+     {
+      "kind": "look",
+      "listing_words": "black in colour",
+      "recall_words": "black in color"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "rating plate on the left-hand side of the boiler"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "ELU-150WBN 3260035C8 (242770000111-242850000104) ELU Elite Ultra / ELU-199WBN 3260036C8 (243240000051-250150000084)"
+   }
+  },
+  {
+   "key": "8f26ae404e3a8c9a",
+   "named": "25255",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Delta Gas Ball valves",
+      "recall_words": "Delta Gas Ball Valves"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Gas Ball valves",
+      "recall_words": "Gas Ball Valves"
+     },
+     {
+      "kind": "look",
+      "listing_words": "chrome side of the body",
+      "recall_words": "chrome-colored sides of the body"
+     },
+     {
+      "kind": "look",
+      "listing_words": "has a blue top",
+      "recall_words": "on the blue-colored top"
+     }
+    ],
+    "covers": "every_unit",
+    "look_for": "\"1/2 PSI MAX\" and \"GAS/GAZ\" stamped on the bottom"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "\"1/2 PSI MAX\" and \"GAS/GAZ\" stamped on the bottom"
+   }
+  },
+  {
+   "key": "1d7368b557b2ea63",
+   "named": "27015",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "GIANT SureLock Bicycle Locks",
+      "recall_words": "Giant Bicycle-branded black-and-white LED-light bike lock keys"
+     },
+     {
+      "kind": "name",
+      "listing_words": "SURELOCK FLEX KEY COIL 15",
+      "recall_words": "SURELOCK FLEX KEY COIL 15"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "Serial numbers are located on the underside of the bike lock"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "Serial numbers are located on the underside of the bike lock"
+   }
+  },
+  {
+   "key": "e2fe915807690392",
+   "named": "26735",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "name",
+      "listing_words": "ergonomic chairs",
+      "recall_words": "ergonomic chairs"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "label located underneath the chair’s seat cushion"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "manufactured between September 10, 2025 and April 22, 2026. The dates of manufacture can be found on the label located underneath the chair’s seat cushion."
+   }
+  },
+  {
+   "key": "8001a3e51a79a872",
+   "named": "24718",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Supacaz brand Orbitron",
+      "recall_words": "Supacaz Orbitron bicycle pedals"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Orbitron – CNC Alloy flat pedals",
+      "recall_words": "Supacaz Orbitron bicycle pedals"
+     },
+     {
+      "kind": "look",
+      "listing_words": "oilslick multicolor",
+      "recall_words": "oil slick multicolor"
+     },
+     {
+      "kind": "look",
+      "listing_words": "low-profile body",
+      "recall_words": "low-profile and made of alloy"
+     }
+    ],
+    "covers": "every_unit",
+    "look_for": ""
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "Supacaz Orbitron bicycle pedals"
+   }
+  },
+  {
+   "key": "44c5be76bb6a56cf",
+   "named": "24281",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "MGA's Miniverse",
+      "recall_words": "MGA's Miniverse"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Make It Mini",
+      "recall_words": "Make It Mini Food"
+     },
+     {
+      "kind": "code",
+      "listing_words": "35051589938",
+      "recall_words": "035051589938"
+     }
+    ],
+    "covers": "every_unit",
+    "look_for": "The item number and the UPC code are printed on the back side of the wrapper."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "The item number and the UPC code are printed on the back side of the wrapper."
+   }
+  },
+  {
+   "key": "6379e705adfae533",
+   "named": "26606",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Insignia gas ranges",
+      "recall_words": "Insignia gas ranges"
+     },
+     {
+      "kind": "name",
+      "listing_words": "gas ranges",
+      "recall_words": "gas ranges"
+     },
+     {
+      "kind": "code",
+      "listing_words": "NS-RGFCGS2",
+      "recall_words": "NS-RGFCGS2"
+     },
+     {
+      "kind": "look",
+      "listing_words": "stainless steel with five front-knobs on the oven",
+      "recall_words": "stainless steel with five front-knobs on the oven"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "A label with the model number can be found on the inside of the range's bottom drawer."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "model numbers NS-RGFGSS1 and NS-RGFCGS2"
+   }
+  },
+  {
+   "key": "91681fb6e02f4d75",
+   "named": "23721",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "LG",
+      "recall_words": "LG Electronics"
+     },
+     {
+      "kind": "name",
+      "listing_words": "86-inch Smart TVs",
+      "recall_words": "86-inch smart televisions"
+     },
+     {
+      "kind": "code",
+      "listing_words": "86UQ8000AUB",
+      "recall_words": "86UQ8000AUB"
+     },
+     {
+      "kind": "code",
+      "listing_words": "86UQ7590PUD",
+      "recall_words": "86UQ7590PUD"
+     },
+     {
+      "kind": "code",
+      "listing_words": "86NANO75UQA",
+      "recall_words": "86NANO75UQA"
+     },
+     {
+      "kind": "code",
+      "listing_words": "202RM",
+      "recall_words": "202RM"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "serial number begins with 202RM, 203RM, 204RM, 205RM, 206RM, 207RM, or 208RM located at the bottom right of the back of the TV"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "The serial number of the recalled product begins with 202RM, 203RM, 204RM, 205RM, 206RM, 207RM, or 208RM"
+   }
+  },
+  {
+   "key": "2e7b44f1d343dd27",
+   "named": "25308",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Step2",
+      "recall_words": "The Step2 logo is on the front"
+     },
+     {
+      "kind": "name",
+      "listing_words": "My First Snowman",
+      "recall_words": "My First Snowman toy"
+     },
+     {
+      "kind": "look",
+      "listing_words": "black, with a red band",
+      "recall_words": "The snowman's hat is black and red"
+     },
+     {
+      "kind": "code",
+      "listing_words": "manufactured in December (12) 2023 and April (04) 2024",
+      "recall_words": "manufactured in December 2023 and April 2024"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "The date code appears on the bottom of the hat near the battery compartment. The date code is listed in a dial format, showing month and year of production."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "The date code appears on the bottom of the hat near the battery compartment."
+   }
+  },
+  {
+   "key": "75239290a35534e0",
+   "named": "24024",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "IKEA",
+      "recall_words": "IKEA"
+     },
+     {
+      "kind": "name",
+      "listing_words": "LETTAN Mirror",
+      "recall_words": "LETTAN flat mirrors"
+     },
+     {
+      "kind": "code",
+      "listing_words": "supplier number 21944",
+      "recall_words": "supplier number 21944"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "date stamp is located on the back of the mirror"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "cannot_tell",
+    "look_for": "date stamp before and including 2105 (YYWW), and LETTAN mirrors with supplier number 21944 and a date stamp before and including 2325 (YYWW)"
+   }
+  },
+  {
+   "key": "9087f6d8b4100e4b",
+   "named": "24152",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Tommy Bahama",
+      "recall_words": "Tommy Bahama brand"
+     },
+     {
+      "kind": "look",
+      "listing_words": "brown stretch twill children’s pants with rib cuffs",
+      "recall_words": "brown stretch twill children's pants with rib cuffs"
+     },
+     {
+      "kind": "look",
+      "listing_words": "embroidered winking smiley face",
+      "recall_words": "embroidered winking smiley face"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "sewn-in label on the pants printed with \"Suzhou Megatex Import And Export\" and the style number CP08513"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "\"Suzhou Megatex Import And Export\" and the style number CP08513"
+   }
+  },
+  {
+   "key": "ac41bbb5169199b8",
+   "named": "26575",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Super Off-Road",
+      "recall_words": "Super Off-Road"
+     },
+     {
+      "kind": "name",
+      "listing_words": "12,000 mAh Solar Wireless Power Bank",
+      "recall_words": "12,000 mAh Solar Wireless Power Bank"
+     },
+     {
+      "kind": "look",
+      "listing_words": "The power bank is black",
+      "recall_words": "The power bank is black"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "from January 2019 through December 2023"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "Super Off-Road 12,000 mAh Solar Wireless Power Bank"
+   }
+  },
+  {
+   "key": "ec67031fd112a5d4",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "92c62e1a5114c7d7",
+   "named": "23091",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "BISSELL® Cordless Multi-Surface Wet Dry Vacuum",
+      "recall_words": "BISSELL® Cordless Multi-Surface Wet Dry Vacuums"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Cordless Multi-Surface Wet Dry Vacuum",
+      "recall_words": "Cordless Multi-Surface Wet Dry Vacuums"
+     },
+     {
+      "kind": "code",
+      "listing_words": "Model 2551",
+      "recall_words": "models 2551"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "The model numbers are visible when the clean water tank is removed."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "The model numbers are visible when the clean water tank is removed."
+   }
+  },
+  {
+   "key": "91f035c8ef58c61e",
+   "named": "25158",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Forever 21",
+      "recall_words": "Forever 21 children's pajamas"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Too Cute t-shirt and short pajama set",
+      "recall_words": "\"Too Cute\" white t-shirt and floral Shorts"
+     },
+     {
+      "kind": "code",
+      "listing_words": "style number is 01263030",
+      "recall_words": "\"Too Cute\" white t-shirt and floral Shorts 01263030"
+     },
+     {
+      "kind": "look",
+      "listing_words": "white t-shirt",
+      "recall_words": "\"Too Cute\" white t-shirt"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "01263030 item number sewn-in, side-seam label below the bar code"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "item number located on a sewn-in, side-seam label below the bar code"
+   }
+  },
+  {
+   "key": "ddf05b51673f80da",
+   "named": "27122",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "NutriBullet 600 and 900 Series",
+      "recall_words": "Nutribullet 600 and 900 series blenders"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Personal Blending Cups",
+      "recall_words": "personal blenders"
+     },
+     {
+      "kind": "look",
+      "listing_words": "600 watt or 900 watt motor",
+      "recall_words": "600-watt or 900-watt motor"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "“Nutribullet” is printed on the front of the blender’s base and “600W” or “900W” is embossed on the underside"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "“Nutribullet” is printed on the front of the blender’s base and “600W” or “900W” is embossed on the underside."
+   }
+  },
+  {
+   "key": "0698315773a1441e",
+   "named": "23725",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "LiftMaster myQ",
+      "recall_words": "LiftMaster and myQ"
+     },
+     {
+      "kind": "name",
+      "listing_words": "garage door control panels",
+      "recall_words": "garage door control panels"
+     },
+     {
+      "kind": "code",
+      "listing_words": "889LM",
+      "recall_words": "889LMMC"
+     },
+     {
+      "kind": "code",
+      "listing_words": "041A7928-3",
+      "recall_words": "041A7928-3MC"
+     },
+     {
+      "kind": "code",
+      "listing_words": "8500MC",
+      "recall_words": "8500MC"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "LiftMaster and myQ are printed on the front of the black control panels. The manufacture date, in MM/YY format, the model number and the UPC code are printed on a label located on the back of the unit."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "The manufacture date, in MM/YY format, the model number and the UPC code are printed on a label located on the back of the unit."
+   }
+  },
+  {
+   "key": "17764cab859e3651",
+   "named": "24113",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Husqvarna petrol grass trimmer",
+      "recall_words": "gas-powered Husqvarna Grass Trimmers"
+     },
+     {
+      "kind": "code",
+      "listing_words": "330LK",
+      "recall_words": "330LK"
+     },
+     {
+      "kind": "code",
+      "listing_words": "130C",
+      "recall_words": "130C"
+     },
+     {
+      "kind": "code",
+      "listing_words": "970514501",
+      "recall_words": "970514501"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "The SKU number is printed on the serial number tag on the bottom side of the motor housing."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "The SKU number is printed on the serial number tag on the bottom side of the motor housing."
+   }
+  },
+  {
+   "key": "28e13b3736defa43",
+   "named": "23767",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Little Cotton Clothes",
+      "recall_words": "Little Cotton Clothes"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Angelica Nightdress",
+      "recall_words": "Angelica Nightdresses"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Pippa Pyjamas",
+      "recall_words": "Pippa Pajamas"
+     },
+     {
+      "kind": "look",
+      "listing_words": "Picnic Check",
+      "recall_words": "Picnic check flannel"
+     },
+     {
+      "kind": "look",
+      "listing_words": "Cove Blue Check Flannel",
+      "recall_words": "Cove blue check flannel"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "The size and \"Little Cotton Clothes\" are printed on the neck label. The side seam label has the fiber content and washing instructions."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "\"Little Cotton Clothes\" are printed on the neck label"
+   }
+  },
+  {
+   "key": "0ad20097bea7f701",
+   "named": "25199",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "APOTHEKE Pumpkin Ginger 3 Wick Candle",
+      "recall_words": "APOTHEKE's Pumpkin Ginger 3-Wick Scented Candles"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Pumpkin Ginger 3 Wick Candle",
+      "recall_words": "Pumpkin Ginger 3-Wick Scented Candles"
+     },
+     {
+      "kind": "code",
+      "listing_words": "batch code CB-240603",
+      "recall_words": "Batch code \"CB-240603\""
+     },
+     {
+      "kind": "look",
+      "listing_words": "amber glass container",
+      "recall_words": "amber glass container"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "Batch code \"CB-240603\" is printed on a label affixed to the underside of the container"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "Batch code \"CB-240603\" is printed on a label affixed to the underside of the container."
+   }
+  },
+  {
+   "key": "1709a3229b80a983",
+   "named": "24357",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Stanley JR",
+      "recall_words": "Stanley Jr."
+     },
+     {
+      "kind": "name",
+      "listing_words": "Kids Wheelbarrow and 7-piece Garden Set",
+      "recall_words": "Kids Wheelbarrow and 7-piece Garden Set"
+     },
+     {
+      "kind": "code",
+      "listing_words": "model number 1662178",
+      "recall_words": "model number 1662178"
+     },
+     {
+      "kind": "look",
+      "listing_words": "yellow-painted long wooden handle",
+      "recall_words": "yellow-painted long wooden handle"
+     },
+     {
+      "kind": "look",
+      "listing_words": "black-painted metal",
+      "recall_words": "black-painted metal"
+     }
+    ],
+    "covers": "every_unit",
+    "look_for": "model number 1662178"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "model number 1662178"
+   }
+  },
+  {
+   "key": "f76d437a95d1288e",
+   "named": "24269",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "StyleCraft Instinct",
+      "recall_words": "StyleCraft Instinct"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Instinct Cordless Clipper",
+      "recall_words": "Instinct Cordless Clippers"
+     },
+     {
+      "kind": "code",
+      "listing_words": "model number SC607M",
+      "recall_words": "model number SC607M"
+     },
+     {
+      "kind": "code",
+      "listing_words": "35-22. 40-22",
+      "recall_words": "35-22, 40-22"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "model number and lot number are printed on the back"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "model number SC607M. The model number and lot number are printed on the back"
+   }
+  },
+  {
+   "key": "0ee96d70605c9e09",
+   "named": "24031",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Lenovo USB-C Laptop Power Bank",
+      "recall_words": "Lenovo USB USB-C Laptop Power Bank"
+     },
+     {
+      "kind": "name",
+      "listing_words": "USB-C Laptop Power Bank",
+      "recall_words": "USB-C Laptop Power Bank"
+     },
+     {
+      "kind": "code",
+      "listing_words": "PBLG2W",
+      "recall_words": "model number PBLG2W"
+     },
+     {
+      "kind": "code",
+      "listing_words": "40ALLG2WWW",
+      "recall_words": "part number 40ALLG2WWW"
+     },
+     {
+      "kind": "look",
+      "listing_words": "red tag",
+      "recall_words": "red tag"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "The manufacturing date is located on the product label in a year/month (YY/MM) format."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "manufacturing date of 22/01, 22/02, 22/03, 22/04, 22/05 or 22/06"
+   }
+  },
+  {
+   "key": "91c015fdea35e5e0",
+   "named": "26328",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Wagner 900 Series power steamers",
+      "recall_words": "Wagner 900 Series power steamers"
+     },
+     {
+      "kind": "name",
+      "listing_words": "900 Series power steamers",
+      "recall_words": "900 Series power steamers"
+     },
+     {
+      "kind": "code",
+      "listing_words": "905e Auto Steamer",
+      "recall_words": "905e Auto Steamer"
+     },
+     {
+      "kind": "look",
+      "listing_words": "yellow and black pressurized boiler base",
+      "recall_words": "yellow and black pressurized boiler base"
+     }
+    ],
+    "covers": "every_unit",
+    "look_for": "yellow and black pressurized boiler base with \"Wagner\" written on the sides of the product"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "Models 905e Auto Steamer, 915e On-Demand Power Steamer, and 925e Steam Machine Elite Steamer"
+   }
+  },
+  {
+   "key": "a852be6d398d44d0",
+   "named": "25470",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Arizer Solo II Vaporizer",
+      "recall_words": "the Arizer Solo II"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Solo II",
+      "recall_words": "Arizer Solo II"
+     },
+     {
+      "kind": "code",
+      "listing_words": "UPC 628078800836",
+      "recall_words": "UPC 628078800836"
+     },
+     {
+      "kind": "look",
+      "listing_words": "Mystic Blue and Carbon Black",
+      "recall_words": "Carbon Black and Mystic Blue"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "serial number starting with \"M2\" etched on the bottom of the device"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "serial number starting with \"M2\""
+   }
+  },
+  {
+   "key": "9ee37de950e0e41b",
+   "named": "26393",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "SCUBAPRO Monorail Weight Pockets",
+      "recall_words": "SCUBAPRO is printed on the cover"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Monorail Weight Pocket, sold as an accessory",
+      "recall_words": "This recall involves the Monorail Weight Pocket, which is sold as an accessory"
+     },
+     {
+      "kind": "look",
+      "listing_words": "Monorail Pocket Set - Orange.",
+      "recall_words": "black, blue, green, orange, pink, teal, white and yellow"
+     }
+    ],
+    "covers": "every_unit",
+    "look_for": "\"Monorail Weight System\" printed on the bottom of the pocket"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "\"Monorail Weight System\" printed on the bottom of the pocket"
+   }
+  },
+  {
+   "key": "a72e4412a4ff83ec",
+   "named": "24114",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Lolanta",
+      "recall_words": "Lolanta"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Children’s Hooded Flannel Bathrobes",
+      "recall_words": "children's hooded flannel bathrobes"
+     },
+     {
+      "kind": "look",
+      "listing_words": "100% polyester hooded children's bathrobes",
+      "recall_words": "100% polyester hooded children's bathrobes"
+     },
+     {
+      "kind": "look",
+      "listing_words": "The bathrobes have attached belts and patch pockets.",
+      "recall_words": "The bathrobes have attached belts and patch pockets."
+     }
+    ],
+    "covers": "every_unit",
+    "look_for": "sewn-in labels inside the left inseam of the robes"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "sewn-in labels inside the left inseam of the robes"
+   }
+  },
+  {
+   "key": "da56f3d4e95dd9c0",
+   "named": "27102",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "509 Youth Tactical 2.0 helmets",
+      "recall_words": "509 branded Youth Tactical 2.0 helmets"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Youth Tactical 2.0 helmets",
+      "recall_words": "Youth Tactical 2.0 helmets"
+     },
+     {
+      "kind": "look",
+      "listing_words": "Black Camouflage",
+      "recall_words": "Black Camouflage"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "The 509 logo and “FIVE O NINE” are printed on the 509 helmets."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "The 509 logo and “FIVE O NINE” are printed on the 509 helmets. This recall also involves 509 for Polaris Youth branded Tactical 2.0 helmets"
+   }
+  },
+  {
+   "key": "de60fcaa68b3c552",
+   "named": "27051",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "NTI brand residential gas boilers",
+      "recall_words": "NTI brand residential gas boilers"
+     },
+     {
+      "kind": "name",
+      "listing_words": "FTVN and TFTN model series",
+      "recall_words": "FTVN and TFTN model series"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "rating plate, located on the left-hand side of the boiler"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "The model serial number can be found on the rating plate, located on the left-hand side of the boiler."
+   }
+  },
+  {
+   "key": "2d5a542b8acb089e",
+   "named": "25061",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Belkin BoostCharge Pro",
+      "recall_words": "Belkin BoostCharge Pro"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Fast Wireless Charger for Apple Watch + Power Bank 10K",
+      "recall_words": "Fast Wireless Charger Power Banks 10K"
+     },
+     {
+      "kind": "code",
+      "listing_words": "model BPD005",
+      "recall_words": "model number BPD005"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "The model number is printed on the back top of the power bank. The serial number is also printed on the back of the product, will be a total of 14 digits, and start with the numbers and letter \"57V\"."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "model number BPD005. The model number is printed on the back top of the power bank."
+   }
+  },
+  {
+   "key": "e7dfaf079272c0e5",
+   "named": "24270",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Goal Zero",
+      "recall_words": "Goal Zero"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Yeti Link Expansion Module",
+      "recall_words": "Yeti Link Expansion Module"
+     },
+     {
+      "kind": "code",
+      "listing_words": "98200 and 98210",
+      "recall_words": "98200 and 98210"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "Yeti Link Modules with model number 98200 or 98210 and Goal Zero are printed on the module."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "model number 98200 or 98210 and Goal Zero are printed on the module"
+   }
+  },
+  {
+   "key": "8084cf92dd5a6e3c",
+   "named": "24358",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Petzl",
+      "recall_words": "Petzl"
+     },
+     {
+      "kind": "name",
+      "listing_words": "GYM, PANDION, and PANJI Harnesses",
+      "recall_words": "GYM, PANDION and PANJI climbing harnesses"
+     },
+     {
+      "kind": "code",
+      "listing_words": "C032AA00",
+      "recall_words": "C032AA00"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "Serial numbers are printed on a label inside the harnesses"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "Serial numbers are printed on a label inside the harnesses."
+   }
+  },
+  {
+   "key": "b94b946f58bcc108",
+   "named": "26382",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Universal Broadmoore Canopy Bed frames",
+      "recall_words": "Universal Broadmoor brand name"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Canopy Bed frames",
+      "recall_words": "canopy bed frames"
+     },
+     {
+      "kind": "code",
+      "listing_words": "M24109240",
+      "recall_words": "M24109240"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "\"Samson International\" and the model number are printed on the manufacturing label located on the inside of the bed frame"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "The name \"Samson International\" and the model number are printed on the manufacturing label located on the inside of the bed frame"
+   }
+  },
+  {
+   "key": "61e1aeeda79d24d0",
+   "named": "23157",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Sunbeam® Queen Size Heated Blankets",
+      "recall_words": "Sunbeam Queen Size Heated Blanket"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Queen Size Heated Blankets",
+      "recall_words": "Queen Size Heated Blanket"
+     },
+     {
+      "kind": "code",
+      "listing_words": "model number 32810027",
+      "recall_words": "model number 32810027"
+     },
+     {
+      "kind": "look",
+      "listing_words": "light green",
+      "recall_words": "light green"
+     }
+    ],
+    "covers": "every_unit",
+    "look_for": "The Sunbeam logo and the model number are printed on the wash label affixed to the blanket."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "model number are printed on the wash label"
+   }
+  },
+  {
+   "key": "cfec088d40e86943",
+   "named": "24286",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Daikin",
+      "recall_words": "Daikin FIT"
+     },
+     {
+      "kind": "code",
+      "listing_words": "DZ6VSA1810. AB",
+      "recall_words": "DZ6VSA1810-AB"
+     },
+     {
+      "kind": "code",
+      "listing_words": "ASZS601810. AB",
+      "recall_words": "ASZS601810-AB"
+     },
+     {
+      "kind": "code",
+      "listing_words": "GSZS601810. AB",
+      "recall_words": "GSZS601810-AB"
+     }
+    ],
+    "covers": "every_unit",
+    "look_for": "model number is located on the serial plate on the side of the unit"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "model number is located on the serial plate on the side of the unit"
+   }
+  },
+  {
+   "key": "5c421332f3793220",
+   "named": "26494",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Generac",
+      "recall_words": "Generac brand"
+     },
+     {
+      "kind": "name",
+      "listing_words": "electric start pressure washers",
+      "recall_words": "electric start pressure washers"
+     },
+     {
+      "kind": "code",
+      "listing_words": "G0088941",
+      "recall_words": "G0088941"
+     },
+     {
+      "kind": "code",
+      "listing_words": "G0088951",
+      "recall_words": "G0088951"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "Model and serial numbers are printed on a label located on the product's frame"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "model number G0089111, G0088941, G0088951"
+   }
+  },
+  {
+   "key": "be8f2ee588707410",
+   "named": "25020",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "PowerBlock",
+      "recall_words": "PowerBlock"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Commercial Pro 100",
+      "recall_words": "Commercial Pro 100"
+     },
+     {
+      "kind": "look",
+      "listing_words": "5 lb grip handles",
+      "recall_words": "5 lb grip handles"
+     },
+     {
+      "kind": "look",
+      "listing_words": "black design, with a knurled grip",
+      "recall_words": "black design with a knurled grip"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "black design with a knurled grip and a silver decal"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "black design with a knurled grip and a silver decal that identifies weights in increments of 5, 15, 25, 35, 45, 55, 65, 75, 85, and 95 lbs"
+   }
+  },
+  {
+   "key": "cf50d8a8c4af5d2e",
+   "named": "26456",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Stephan Baby Boo Bunnie and Friends",
+      "recall_words": "Stephan Baby-branded Boo Bunnie and Friends"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Boo Bunnie and Friends Comfort Toys",
+      "recall_words": "Boo Bunnie and Friends children's toys"
+     },
+     {
+      "kind": "look",
+      "listing_words": "distilled Water Filled Cube",
+      "recall_words": "water-filled plastic cube"
+     }
+    ],
+    "covers": "every_unit",
+    "look_for": "\"Stephan BABY\" is printed on a sewn-in label located along the side seam on the right underside of the plush"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "\"Stephan BABY\" is printed on a sewn-in label located along the side seam on the right underside of the plush"
+   }
+  },
+  {
+   "key": "68a93c98794c8f59",
+   "named": "24359",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "sold under the Bestway brand",
+      "recall_words": "\"Bestway\" and the model number are printed"
+     },
+     {
+      "kind": "name",
+      "listing_words": "AirJet and HydroJet Spa Pumps",
+      "recall_words": "AirJet and HydroJet Spa Pump"
+     },
+     {
+      "kind": "code",
+      "listing_words": "HydroJet. P05511",
+      "recall_words": "P05511, P07034"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "printed on the label on the side or back of the spa pump"
+   },
+   "doubted": {
+    "differences": [
+     {
+      "kind": "model",
+      "listing_words": "P05333. 2021-2023. AirJet. P05340. 2021-2023. AirJet. P07002. 2021-2023. AirJet. P07003.",
+      "recall_words": "P05332, P05339, P05711, P05807, P07000, P07001",
+      "why": "The listing's four AirJet model numbers are not in the notice, though its HydroJet numbers P05511 and P07034 are."
+     }
+    ],
+    "same_product": "cannot_tell",
+    "look_for": "P05332, P05339, P05711, P05807, P07000, P07001, P05511, P07034, and P07572"
+   }
+  },
+  {
+   "key": "4cfe6752435b292d",
+   "named": "25371",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Worx Electric Chainsaw",
+      "recall_words": "Worx 8 Amp 14\" Electric Chainsaws"
+     },
+     {
+      "kind": "code",
+      "listing_words": "WG305",
+      "recall_words": "WG305"
+     },
+     {
+      "kind": "look",
+      "listing_words": "Orange and black saw marked WORX",
+      "recall_words": "orange and black saw marked WORX"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "Serial No. Starts With [First Six Digits]: Between 202408 and 202501"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "Serial No. Starts With [First Six Digits]: Between 202408 and 202501"
+   }
+  },
+  {
+   "key": "df6c3d79af152c7b",
+   "named": "25127",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Ryobi",
+      "recall_words": "RYOBI"
+     },
+     {
+      "kind": "name",
+      "listing_words": "40 Volt Brushless 21” Cordless Walk-Behind Mowers",
+      "recall_words": "40-Volt Brushless 21\" Cordless Walk-Behind Mowers"
+     },
+     {
+      "kind": "code",
+      "listing_words": "RY401014BTLUS",
+      "recall_words": "RY401014BTLUS"
+     },
+     {
+      "kind": "code",
+      "listing_words": "KC21032D010001 to KC21327N999999",
+      "recall_words": "KC21032D010001 - KC21327N999999"
+     },
+     {
+      "kind": "look",
+      "listing_words": "black cutting deck with gray top housing",
+      "recall_words": "black cutting deck with gray top housing"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "The model and serial numbers can be found on the mowers inside the green mower housing."
+   },
+   "doubted": {
+    "differences": [
+     {
+      "kind": "model",
+      "listing_words": "RY401160US and RY401016US",
+      "recall_words": "The recall only includes model numbers",
+      "why": "The listing names two models that the notice does not include, although its other eight model numbers are covered."
+     }
+    ],
+    "same_product": "cannot_tell",
+    "look_for": "model and serial numbers can be found on the mowers inside the green mower housing"
+   }
+  },
+  {
+   "key": "af7910d345fa76c4",
+   "named": "23753",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Brod & Taylor Sahara Folding Food Dehydrators",
+      "recall_words": "Brod & Taylor Sahara Folding Food Dehydrators"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Sahara Folding Food Dehydrators",
+      "recall_words": "Sahara Folding Food Dehydrators"
+     },
+     {
+      "kind": "code",
+      "listing_words": "model number DR710",
+      "recall_words": "model number DR710"
+     },
+     {
+      "kind": "code",
+      "listing_words": "serial numbers between 12139055 and 12140194",
+      "recall_words": "serial numbers between 12139055 and 12140194"
+     },
+     {
+      "kind": "look",
+      "listing_words": "folds to one third its size",
+      "recall_words": "folds to one third its size"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "The back panel of each dehydrator has the model number DR710, the production code CCAE, and its individual serial number."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "model number DR710, the production code CCAE"
+   }
+  },
+  {
+   "key": "18b6ed4887d7ee9f",
+   "named": "23175",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "IKEA BLÅVINGAD fishing game",
+      "recall_words": "IKEA BLÅVINGAD fishing game"
+     },
+     {
+      "kind": "name",
+      "listing_words": "BLÅVINGAD fishing game",
+      "recall_words": "BLÅVINGAD fishing games"
+     },
+     {
+      "kind": "code",
+      "listing_words": "article number 10539622",
+      "recall_words": "article number \"10539622,\""
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "located on the back of the blue box"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "article number \"10539622,\" supplier number \"21576,\""
+   }
+  },
+  {
+   "key": "c2335e9fc081e6d3",
+   "named": "25036",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "GoveeLife and Govee",
+      "recall_words": "GoveeLife and Govee"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Smart Electric Space Heaters",
+      "recall_words": "smart electric space heaters"
+     },
+     {
+      "kind": "code",
+      "listing_words": "Model Numbers H7130",
+      "recall_words": "Model Numbers H7130"
+     },
+     {
+      "kind": "look",
+      "listing_words": "sold in black and white",
+      "recall_words": "sold in black and white"
+     }
+    ],
+    "covers": "every_unit",
+    "look_for": "The model number is located on the manufacturer's label on the underside of each unit."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "Model Numbers H7130 (including the H7130101 variation), H7131, H7132, H7133, H7134, and H7135"
+   }
+  },
+  {
+   "key": "b6fca29179bc5fe9",
+   "named": "23178",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Moen",
+      "recall_words": "Moen's Flo"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Flo Smart Water Lithium Ion Battery Backup",
+      "recall_words": "Flo Smart Water Monitor Lithium-Ion Battery Back-Ups"
+     },
+     {
+      "kind": "code",
+      "listing_words": "920‐001",
+      "recall_words": "model number 920-001"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "model number 920-001"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "model number 920-001"
+   }
+  },
+  {
+   "key": "1b29bb748abaa986",
+   "named": "26688",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Taleco Gear",
+      "recall_words": "G Taleco Gear"
+     },
+     {
+      "kind": "name",
+      "listing_words": "2-in-1 Jumper & Swing-A",
+      "recall_words": "2-in-1 Jumper & Swing-A"
+     },
+     {
+      "kind": "code",
+      "listing_words": "Jumper-01",
+      "recall_words": "jumper-01"
+     },
+     {
+      "kind": "look",
+      "listing_words": "sold in black",
+      "recall_words": "sold in black"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "The model number can be found on the fabric wash and care label sewn into the fabric seat cover"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "The model number can be found on the fabric wash and care label sewn into the fabric seat cover."
+   }
+  },
+  {
+   "key": "ba7d5f91f3f7f24e",
+   "named": "25336",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Bugaboo",
+      "recall_words": "Bugaboo"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Giraffe High Chair",
+      "recall_words": "Giraffe highchairs"
+     },
+     {
+      "kind": "code",
+      "listing_words": "200008004",
+      "recall_words": "200008004"
+     }
+    ],
+    "covers": "every_unit",
+    "look_for": "The item codes are located on the bottom of the seat."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "The item codes are located on the bottom of the seat."
+   }
+  },
+  {
+   "key": "569fadec3ad17e45",
+   "named": "23257",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "The Children's Place Baby and Toddler Boy",
+      "recall_words": "Baby and Toddler Boy Basic Stretch Straight Leg Jeans"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Basic Stretch Straight Jeans",
+      "recall_words": "Basic Stretch Straight Leg Jeans"
+     },
+     {
+      "kind": "code",
+      "listing_words": "Style #3022341, Vendor #7000541",
+      "recall_words": "3022341 7000541"
+     },
+     {
+      "kind": "look",
+      "listing_words": "Dustbowl Wash",
+      "recall_words": "Dustbowl Wash"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "Style numbers 3022341 and 3022342, vendor number 7000541, sewn-in, side-seam label inside the jeans near the left pocket"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "style numbers 3022341 and 3022342, and vendor number 7000541 can all be found on a sewn-in, side-seam label inside the jeans near the left pocket"
+   }
+  },
+  {
+   "key": "89e46c1bd8452feb",
+   "named": "24148",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "GT LaBomba",
+      "recall_words": "GT Model Year 2019 through 2023 LaBomba"
+     },
+     {
+      "kind": "name",
+      "listing_words": "LaBomba Pro BLU",
+      "recall_words": "LaBomba Pro bicycles"
+     },
+     {
+      "kind": "look",
+      "listing_words": "26 U LaBomba RED",
+      "recall_words": "purple, and red"
+     }
+    ],
+    "covers": "every_unit",
+    "look_for": "The model name LaBomba is printed on the bicycle frame top-tube. \"GT\" is printed on the downtube."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "The model name LaBomba is printed on the bicycle frame top-tube. \"GT\" is printed on the downtube."
+   }
+  },
+  {
+   "key": "d8a14f9936a4b2ae",
+   "named": "23779",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Amana-branded Packaged Terminal Air Conditioners",
+      "recall_words": "Amana-branded Packaged Terminal Air Conditioners"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Heat Pumps (PTACs) equipped with “DigiAir” modules",
+      "recall_words": "Heat Pumps (PTACs) assembled with \"DigiAir\" modules"
+     },
+     {
+      "kind": "look",
+      "listing_words": "The units are beige",
+      "recall_words": "The recalled units are beige"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "model number that begins with PMH or PMC"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "model number that begins with PMH or PMC"
+   }
+  },
+  {
+   "key": "830f54976bd1542f",
+   "named": "25475",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Oster",
+      "recall_words": "Oster"
+     },
+     {
+      "kind": "name",
+      "listing_words": "French Door Toaster Countertop Ovens",
+      "recall_words": "French Door Countertop Ovens"
+     },
+     {
+      "kind": "code",
+      "listing_words": "TSSTTVFDXL",
+      "recall_words": "TSSTTVFDXL"
+     },
+     {
+      "kind": "look",
+      "listing_words": "spring-loaded bilateral",
+      "recall_words": "spring-loaded bilateral"
+     },
+     {
+      "kind": "look",
+      "listing_words": "made of glass with metal handles",
+      "recall_words": "made of glass with metal handles"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "A label on the backside of the oven identifies the model number"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "model numbers TSSTTVFDXL, TSSTTVFDDG, TSSTTVFDMAF and TSSTTVFDDAF"
+   }
+  },
+  {
+   "key": "58a05cc93c599bdf",
+   "named": "24107",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "BISSELL®",
+      "recall_words": "BISSELL"
+     },
+     {
+      "kind": "name",
+      "listing_words": "BISSELL® Multi Reach® Hand and Floor Vacuum Cleaner",
+      "recall_words": "BISSELL Multi Reach Hand and Floor Vacuum Cleaners"
+     },
+     {
+      "kind": "code",
+      "listing_words": "Models 1985, 1985C, 2151, 21518",
+      "recall_words": "models 1985, 19851, 19859, 1985T, 2151, 21512"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "The model numbers are printed on the product rating label located behind the dirt tank. \"Multi Reach\" is printed on the hand vacuum portion of the product."
+   },
+   "doubted": {
+    "differences": [
+     {
+      "kind": "model",
+      "listing_words": "1985C",
+      "recall_words": "models 1985, 19851",
+      "why": "Model 1985C is not in the notice, though the listing also includes model 1985, which is."
+     },
+     {
+      "kind": "model",
+      "listing_words": "2151C",
+      "recall_words": "2151A, 2151T, 2151W, 2151V",
+      "why": "Model 2151C is not among the recalled 2151 variants, though the listing also includes 2151 and 21518, which are."
+     }
+    ],
+    "same_product": "cannot_tell",
+    "look_for": "The model numbers are printed on the product rating label located behind the dirt tank."
+   }
+  },
+  {
+   "key": "cdc3229ff99b363a",
+   "named": "24223",
+   "examined": {
+    "candidate": 2,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "ARCTIC CAT",
+      "recall_words": "Arctic Cat"
+     },
+     {
+      "kind": "name",
+      "listing_words": "ZR 9000",
+      "recall_words": "8000 and 9000 series snowmobiles"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "\"Arctic Cat\" is printed on the sides of the vehicle and on the back snow-flap area."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "cannot_tell",
+    "look_for": "last 8 digits of the VIN between: NT808000 and NT808150 and between NT100101 and NT101060"
+   }
+  },
+  {
+   "key": "a6c25b831a2ba731",
+   "named": "24159",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Insignia™",
+      "recall_words": "Insignia"
+     },
+     {
+      "kind": "code",
+      "listing_words": "NS-AF5MSS2-C",
+      "recall_words": "NS-AF5MSS2"
+     },
+     {
+      "kind": "code",
+      "listing_words": "NS-AF8DBD2-C",
+      "recall_words": "NS-AF8DBD2"
+     },
+     {
+      "kind": "code",
+      "listing_words": "NS-AF10DSS2-C",
+      "recall_words": "NS-AF10DSS2"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "A product rating label on the underside of each unit"
+   },
+   "doubted": {
+    "differences": [
+     {
+      "kind": "model",
+      "listing_words": "NS-AF32MBK2-C",
+      "recall_words": "NS-AF34D2, NS-AF5DSS2, NS-AF5MSS2, NS-AF8DBD2, NS-AF10DBK2, and NS-AF10DSS2",
+      "why": "This model is not among those the notice names."
+     },
+     {
+      "kind": "model",
+      "listing_words": "NS-AF50DBK2-C",
+      "recall_words": "NS-AF34D2, NS-AF5DSS2, NS-AF5MSS2, NS-AF8DBD2, NS-AF10DBK2, and NS-AF10DSS2",
+      "why": "This model is not among those the notice names."
+     },
+     {
+      "kind": "version",
+      "listing_words": "NS-AF5MSS2-C",
+      "recall_words": "NS-AF5MSS2",
+      "why": "The listing's model has a -C ending that the notice does not, which may mark a different market version."
+     },
+     {
+      "kind": "version",
+      "listing_words": "NS-AF8DBD2-C",
+      "recall_words": "NS-AF8DBD2",
+      "why": "The listing's model has a -C ending that the notice does not."
+     },
+     {
+      "kind": "version",
+      "listing_words": "NS-AF10DSS2-C",
+      "recall_words": "NS-AF10DSS2",
+      "why": "The listing's model has a -C ending that the notice does not."
+     }
+    ],
+    "same_product": "no",
+    "look_for": "A product rating label on the underside of each unit identifies the brand INSIGNIA and the model number."
+   }
+  },
+  {
+   "key": "c4ab122986eacea0",
+   "named": "25124",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "ARIENS",
+      "recall_words": "Ariens DELUXE-, PLATINUM- and PROFESSIONAL-series Sno-Thro® models"
+     },
+     {
+      "kind": "name",
+      "listing_words": "DELUXE - PLATINUM - and PROFESSIONAL-Series Snow Throwers",
+      "recall_words": "DELUXE-, PLATINUM- and PROFESSIONAL-series Snow Throwers"
+     },
+     {
+      "kind": "look",
+      "listing_words": "bright orange color",
+      "recall_words": "bright orange color"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "The model and serial numbers are located on the white square ID tag on the frame."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "model and serial numbers are located on the white square ID tag on the frame"
+   }
+  },
+  {
+   "key": "ef96c5ed2d147a91",
+   "named": "25186",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Kimpex",
+      "recall_words": "\"Kimpex\" is stamped"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Rush and Arrow II ski kits",
+      "recall_words": "Kimpex Rush and Kimpex Arrow II Ski Kits"
+     },
+     {
+      "kind": "look",
+      "listing_words": "SKI RUSH KIT RD KIMPEX",
+      "recall_words": "sold in red, green, yellow, white, black and blue"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "\"Kimpex\" is stamped on both sides of the snowmobile's ski handles"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "\"Kimpex\" is stamped on both sides of the snowmobile's ski handles."
+   }
+  },
+  {
+   "key": "dd3740c93db97068",
+   "named": "24345",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "DeWALT",
+      "recall_words": "DeWALT"
+     },
+     {
+      "kind": "code",
+      "listing_words": "DCMWP234U2-CA",
+      "recall_words": "DCMWP234U2"
+     },
+     {
+      "kind": "code",
+      "listing_words": "DCMWP600X2-CA",
+      "recall_words": "DCMWP600X2"
+     },
+     {
+      "kind": "code",
+      "listing_words": "DCMWSP256U2-CA",
+      "recall_words": "DCMWSP256U2"
+     },
+     {
+      "kind": "code",
+      "listing_words": "DCMWSP650Y2-CA",
+      "recall_words": "DCMWSP650Y2"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "The model number is printed on the rear door of the mower. A date code formatted as 20XX YY-58, with 20XX for year, YY for week, and 58 as the factory code, is laser-printed in yellow on the left side of the mower"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "Only date codes 2023 32-58 through 2024 13-58 are affected."
+   }
+  },
+  {
+   "key": "afcb2620ca6fea3a",
+   "named": "26373",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Ocun Condor HMS Triple Carabiners",
+      "recall_words": "Ocun Condor HMS Triple Carabiners"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Condor HMS Triple Carabiners",
+      "recall_words": "Condor HMS Triple Locking Carabiners"
+     },
+     {
+      "kind": "code",
+      "listing_words": "24003xx, 24004xx, 24010xx",
+      "recall_words": "24003xx, 24004xx, 24010xx"
+     },
+     {
+      "kind": "look",
+      "listing_words": "dark grey and blue",
+      "recall_words": "dark gray and blue"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "batch numbers 24003xx, 24004xx, 24010xx, 24023xx, 24024xx, 24025xx, 25005xx, 25006xx. The batch number is found on the spine of the carabiner."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "batch number is found on the spine of the carabiner"
+   }
+  },
+  {
+   "key": "14d8b7c8f829aa6a",
+   "named": "25167",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Black Diamond Equipment",
+      "recall_words": "Black Diamond Recon LT avalanche transceivers"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Recon LT Avalanche Transceiver",
+      "recall_words": "Recon LT avalanche transceivers"
+     },
+     {
+      "kind": "look",
+      "listing_words": "a blue top",
+      "recall_words": "a blue top"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "The Black Diamond logo and model name \"RECON LT\" are on the front of the transceivers."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "model name \"RECON LT\" are on the front"
+   }
+  },
+  {
+   "key": "29c8f072b34db6b0",
+   "named": "24299",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Claire's",
+      "recall_words": "CBI Distributing Corporation"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Halloween Witch Hat",
+      "recall_words": "Halloween witch hats"
+     },
+     {
+      "kind": "look",
+      "listing_words": "100% polyester",
+      "recall_words": "100% polyester"
+     },
+     {
+      "kind": "look",
+      "listing_words": "black hats",
+      "recall_words": "The hats are black"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "\"CBI Distributing Corporation\" is printed on the sewn-in tag inside the hat"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "\"CBI Distributing Corporation\" is printed on the sewn-in tag inside the hat."
+   }
+  },
+  {
+   "key": "386819687efd2a24",
+   "named": "26283",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Dupray Neat Steam Cleaner",
+      "recall_words": "Dupray Neat Steam Cleaner"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Neat Steam Cleaner, a lightweight, portable home steam cleaner",
+      "recall_words": "portable Dupray Neat Steam Cleaner"
+     },
+     {
+      "kind": "code",
+      "listing_words": "model number DUP020WNA",
+      "recall_words": "The Model Number is DUP020WNA"
+     },
+     {
+      "kind": "look",
+      "listing_words": "black flexible hose",
+      "recall_words": "black flexible hose"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "Model Number is DUP020WNA. Batch/Date Code 0118-01 through 0425-05 are on the rating label located on the bottom of the cleaner"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "cannot_tell",
+    "look_for": "Batch/Date Code 0118-01 through 0425-05"
+   }
+  },
+  {
+   "key": "cf8b200a354d8807",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "0f6cbe65c2ebb58d",
+   "named": "26088",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Trek and Electra brand bicycles",
+      "recall_words": "Trek and Electra-branded Bicycles"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Trek Precaliber 12",
+      "recall_words": "Trek Precaliber 12"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Electra Townie Rental 1 Step Thru",
+      "recall_words": "Electra Townie Rental 1 Step Thru"
+     },
+     {
+      "kind": "code",
+      "listing_words": "It starts with WTU",
+      "recall_words": "starts with the letters, \"WTU.\""
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "printed under the bottom bracket between the pedals and starts with the letters, \"WTU.\""
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "The serial number is printed under the bottom bracket between the pedals and starts with the letters, \"WTU.\""
+   }
+  },
+  {
+   "key": "548516d961fbb6ee",
+   "named": "25181",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Black Diamond",
+      "recall_words": "\"Black Diamond\" is printed"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Vision Harness",
+      "recall_words": "BD Vision Harnesses"
+     },
+     {
+      "kind": "look",
+      "listing_words": "black and white",
+      "recall_words": "black and white colors"
+     }
+    ],
+    "covers": "every_unit",
+    "look_for": ""
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "\"Vision\" is printed on the other leg loop."
+   }
+  },
+  {
+   "key": "cc49ac76f0a7e1c5",
+   "named": "23240",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Husqvarna",
+      "recall_words": "Husqvarna-branded"
+     },
+     {
+      "kind": "name",
+      "listing_words": "300 Series Snow Throwers",
+      "recall_words": "300 Series Snow Blowers"
+     },
+     {
+      "kind": "code",
+      "listing_words": "ST 324. 970528901",
+      "recall_words": "ST 324 970528901"
+     },
+     {
+      "kind": "code",
+      "listing_words": "ST 327. 970529001",
+      "recall_words": "ST 327 970529001"
+     },
+     {
+      "kind": "code",
+      "listing_words": "ST 330. 970529101",
+      "recall_words": "ST 330 970529101"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "model numbers ST 324, ST 327 and ST 330; serial numbers 061522D000001 to 111522DXXXXXX; right side of the unit behind the tire"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "061522D000001 to 111522DXXXXXX"
+   }
+  },
+  {
+   "key": "3aedc1951be832eb",
+   "named": "26715",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Workbless-branded pressure washers",
+      "recall_words": "Workbless-branded pressure washers"
+     },
+     {
+      "kind": "code",
+      "listing_words": "models WB0301 and WB0302",
+      "recall_words": "models WB0301 and WB0302"
+     },
+     {
+      "kind": "look",
+      "listing_words": "green and black",
+      "recall_words": "green and black"
+     }
+    ],
+    "covers": "every_unit",
+    "look_for": "\"WORKBLESS\" WB0301 WB0302 printed on a label on the back of the pressure washer"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "\"WORKBLESS\",\" WB0301\" and \"ELECTRIC PRESSURE WASHER\" are printed on a label on the back of the pressure washer. Model WB0302 is also green and black and measures about 29.57 inches high, 14.69 inches wide and 10.94 inches deep. \"WORKBLESS\", \"WB0302\""
+   }
+  },
+  {
+   "key": "6397efe1e05a8350",
+   "named": "24311",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Lancaster Table & Seating",
+      "recall_words": "Lancaster Table & Seating"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Standard Height Plastic Restaurant High Chair",
+      "recall_words": "Standard Height Plastic Restaurant High Chair"
+     },
+     {
+      "kind": "code",
+      "listing_words": "274HCHRWHLBK",
+      "recall_words": "274HCHRWHLBK"
+     },
+     {
+      "kind": "look",
+      "listing_words": "Black Plastic Highchair with Tray and Wheels",
+      "recall_words": "Black Plastic Highchair with Tray and Wheels"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "The item number is printed on the warning label found on the back of the seatback."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "The item number is printed on the warning label found on the back of the seatback."
+   }
+  },
+  {
+   "key": "cba6b4142e5d9d44",
+   "named": "25339",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Endless Pools",
+      "recall_words": "Endless Pools"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Manual Retractable Pool Covers",
+      "recall_words": "Manual Retractable Security Pool Covers"
+     },
+     {
+      "kind": "look",
+      "listing_words": "light blue and royal blue",
+      "recall_words": "light blue and royal blue"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": ""
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "Endless Pools Manual Retractable Security Pool Covers"
+   }
+  },
+  {
+   "key": "617cd8b30612d1b1",
+   "named": "25423",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Fieldsheer",
+      "recall_words": "Fieldsheer Apparel Technologies' heated socks"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Merino Wool Heated Socks",
+      "recall_words": "merino wool socks"
+     },
+     {
+      "kind": "code",
+      "listing_words": "MWMS05",
+      "recall_words": "models MWMS07, MWWS07 and MWMS05"
+     },
+     {
+      "kind": "code",
+      "listing_words": "MWWS07",
+      "recall_words": "models MWMS07, MWWS07 and MWMS05"
+     },
+     {
+      "kind": "code",
+      "listing_words": "MWMS07",
+      "recall_words": "models MWMS07, MWWS07 and MWMS05"
+     }
+    ],
+    "covers": "every_unit",
+    "look_for": "The model number can be found printed on the top left corner of the label on the back of the battery pack"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "models MWMS07, MWWS07 and MWMS05"
+   }
+  },
+  {
+   "key": "1adc84134a363f1a",
+   "named": "25323",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "DR Power Equipment",
+      "recall_words": "DR Power Equipment"
+     },
+     {
+      "kind": "name",
+      "listing_words": "lithium-ion battery-powered chainsaws",
+      "recall_words": "lithium-ion battery-powered chainsaws"
+     },
+     {
+      "kind": "code",
+      "listing_words": "414170",
+      "recall_words": "414170"
+     },
+     {
+      "kind": "code",
+      "listing_words": "414181",
+      "recall_words": "414181"
+     },
+     {
+      "kind": "look",
+      "listing_words": "black handle and orange buttons",
+      "recall_words": "black handle and orange buttons"
+     }
+    ],
+    "covers": "every_unit",
+    "look_for": "a white label located on the right side of the chainsaw handle"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "model numbers: 414170, 414181, 41418 and 414170R"
+   }
+  },
+  {
+   "key": "6294a6c91374723e",
+   "named": "25009",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Fisher-Price Snuga Swings",
+      "recall_words": "All Models of Fisher-Price Snuga Swings"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Snuga Swings",
+      "recall_words": "Snuga Swing"
+     },
+     {
+      "kind": "code",
+      "listing_words": "CCF38",
+      "recall_words": "CCF38 My Little Snugabunny™ Swing"
+     },
+     {
+      "kind": "code",
+      "listing_words": "CHM78",
+      "recall_words": "CHM78 Moonlight Meadow Swing"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "The model number and name are printed on the underside of the swing motor housing."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "The model number and name are printed on the underside of the swing motor housing."
+   }
+  },
+  {
+   "key": "140ff88bac99cf47",
+   "named": "25359",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Bell Sports",
+      "recall_words": "Bell Sports'"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Cadence Youth Helmets",
+      "recall_words": "Cadence"
+     },
+     {
+      "kind": "code",
+      "listing_words": "B0605Y",
+      "recall_words": "B0605Y"
+     },
+     {
+      "kind": "code",
+      "listing_words": "9/24",
+      "recall_words": "9/24"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "the model number, and the manufacture date in MM/YY or M/YY format can be found on a sticker inside the helmet"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "The model name, the model number, and the manufacture date in MM/YY or M/YY format can be found on a sticker inside the helmet."
+   }
+  },
+  {
+   "key": "0f0bd1635c30a8f0",
+   "named": "24007",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Little Sleepies Sleepyhead",
+      "recall_words": "Little Sleepies Sleepyhead"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Sleepyhead Loveys and Bandana Bibs",
+      "recall_words": "Sleepyhead Loveys and Bandana Bibs"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": ""
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "Little Sleepies Sleepyhead Lovey and Bandana Bib"
+   }
+  },
+  {
+   "key": "f9da0f5e5c45d535",
+   "named": "24136",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Cannondale",
+      "recall_words": "Cannondale"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Dave bicycles",
+      "recall_words": "Dave\" bicycles"
+     },
+     {
+      "kind": "code",
+      "listing_words": "2021-2023",
+      "recall_words": "2021 through 2023"
+     },
+     {
+      "kind": "look",
+      "listing_words": "26 U Dave",
+      "recall_words": "26\" Dave"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "\"Dave\" is printed on the bicycle frame top-tube. \"Cannondale\" is printed on the downtube."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "\"Dave\" is printed on the bicycle frame top-tube. \"Cannondale\" is printed on the downtube."
+   }
+  },
+  {
+   "key": "7fba47185bb3fe54",
+   "named": "23271",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Defender Security",
+      "recall_words": "Defender Security"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Prime-Line",
+      "recall_words": "Prime-Line"
+     },
+     {
+      "kind": "code",
+      "listing_words": "E 2279",
+      "recall_words": "E 2279"
+     },
+     {
+      "kind": "code",
+      "listing_words": "E 2797",
+      "recall_words": "E 2797"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "The model number is printed on the top right side of the packaging."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "The model number is printed on the top right side of the packaging."
+   }
+  },
+  {
+   "key": "182b661c3c7e0427",
+   "named": "24275",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Babboe N.V. Cargo bicycles",
+      "recall_words": "Babboe cargo bicycles"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Cargo bicycles",
+      "recall_words": "cargo bicycles"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": ""
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "all models of two-wheeled and three-wheeled, electric and non-electric (traditional) Babboe cargo bicycles"
+   }
+  },
+  {
+   "key": "ec3f09e663bafb34",
+   "named": "26620",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Boon PIVOT Toddler Tower",
+      "recall_words": "\"boon\" is visible along the top rail"
+     },
+     {
+      "kind": "name",
+      "listing_words": "PIVOT Toddler Tower",
+      "recall_words": "PIVOT Collapsible Toddler Tower"
+     },
+     {
+      "kind": "look",
+      "listing_words": "gray and white",
+      "recall_words": "sold in gray and white"
+     }
+    ],
+    "covers": "every_unit",
+    "look_for": "\"boon\" is visible along the top rail, and a warning label is visible along the side of the standing platform"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "\"boon\" is visible along the top rail, and a warning label is visible along the side of the standing platform."
+   }
+  },
+  {
+   "key": "f6f76f8847d8a8a9",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "3744e1c7a80afcbf",
+   "named": "23183",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "DeWALT",
+      "recall_words": "DeWALT"
+     },
+     {
+      "kind": "brand",
+      "listing_words": "Stanley FATMAX",
+      "recall_words": "Stanley FATMAX"
+     },
+     {
+      "kind": "code",
+      "listing_words": "DWHT56141. 2lb Fiberglass Drilling Hammer",
+      "recall_words": "DWHT56141 2lb Fiberglass Drilling Hammer"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Fiberglass Drilling Hammer",
+      "recall_words": "Fiberglass Drilling Hammer"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "The model numbers of the DeWALT and Craftsman hammers are marked on the hammer head. Model numbers of the Stanley hammers are located on a sticker on the handle."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "The model numbers of the DeWALT and Craftsman hammers are marked on the hammer head. Model numbers of the Stanley hammers are located on a sticker on the handle."
+   }
+  },
+  {
+   "key": "96bb5ea5c62c0226",
+   "named": "25317",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Lutron-branded power interfaces",
+      "recall_words": "Lutron-branded power interfaces"
+     },
+     {
+      "kind": "code",
+      "listing_words": "model LU-PH3-B",
+      "recall_words": "model LU-PH3-B"
+     }
+    ],
+    "covers": "every_unit",
+    "look_for": "model LU-PH3-B"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "model LU-PH3-B"
+   }
+  },
+  {
+   "key": "b8a0a6cdb3164e46",
+   "named": "26023",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Byron",
+      "recall_words": "Byron"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Byron Emperador Dining Table",
+      "recall_words": "Byron Emperador dining tables"
+     },
+     {
+      "kind": "code",
+      "listing_words": "10138977NATT",
+      "recall_words": "10138977NATT"
+     },
+     {
+      "kind": "look",
+      "listing_words": "Gold Emperador Marble",
+      "recall_words": "gold Emperador marble top"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "label located on the underside of the table or desk"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "SKU numbers printed on a label located on the underside of the table or desk"
+   }
+  },
+  {
+   "key": "4e258a5b75bbb634",
+   "named": "24013",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Insignia™ Multi-Function Pressure Cookers",
+      "recall_words": "Insignia Multi-Function Pressure Cookers"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Multi-Function Pressure Cookers",
+      "recall_words": "Multi-Function Pressure Cookers"
+     },
+     {
+      "kind": "look",
+      "listing_words": "black with a non-stick coating",
+      "recall_words": "black with a non-stick coating"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "permanent on-product label on the side of the cooker"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "model numbers NS-MC60SS8, NS-MC60SS9, or NS-MC80SS9"
+   }
+  },
+  {
+   "key": "d29a01460b2d8030",
+   "named": "25056",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Anker",
+      "recall_words": "Anker"
+     },
+     {
+      "kind": "code",
+      "listing_words": "A3102",
+      "recall_words": "A3102"
+     },
+     {
+      "kind": "code",
+      "listing_words": "A3302",
+      "recall_words": "A3302"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "\"SN Code\" visible on the underside of the Bluetooth Speakers"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "cannot_tell",
+    "look_for": "models A3102016, A3302011 and A3302031"
+   }
+  },
+  {
+   "key": "57ca4c93423cd3eb",
+   "named": "26784",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Tylö",
+      "recall_words": "Tylö"
+     },
+     {
+      "kind": "brand",
+      "listing_words": "Saunalogic",
+      "recall_words": "Saunalogic"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "the serial number located under the lower bench or on the wall under the upper bench"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "\"Saunalogic,\" \"Infralogic,\" \"Carbonflex,\" or \"Tylö\" on their control panel"
+   }
+  },
+  {
+   "key": "bf616c2c58ca9ea7",
+   "named": "25141",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Kubota MX5400DTC tractors",
+      "recall_words": "Kubota Utility Tractors, model MX5400DTC"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Kubota MX5400DTC tractors",
+      "recall_words": "Kubota Utility Tractors, model MX5400DTC"
+     },
+     {
+      "kind": "code",
+      "listing_words": "MX5400DTC",
+      "recall_words": "model MX5400DTC"
+     },
+     {
+      "kind": "look",
+      "listing_words": "orange and black",
+      "recall_words": "sold in an orange color"
+     }
+    ],
+    "covers": "every_unit",
+    "look_for": "model MX5400DTC; \"KUBOTA\" printed in white lettering on the chassis"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "model MX5400DTC"
+   }
+  },
+  {
+   "key": "db3c5911fae290fd",
+   "named": "25413",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Tegu Floating Stacker",
+      "recall_words": "Tegu Magnetic Floating Stackers"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Floating Stacker",
+      "recall_words": "Magnetic Floating Stackers"
+     },
+     {
+      "kind": "code",
+      "listing_words": "STA-BGY-801T",
+      "recall_words": "STA-BGY-801T (Rainbow)"
+     },
+     {
+      "kind": "code",
+      "listing_words": "STA-BTP-806T",
+      "recall_words": "STA-BTP-806T (Big Top)"
+     }
+    ],
+    "covers": "every_unit",
+    "look_for": "model numbers STA-BGY-801T (Rainbow) and STA-BTP-806T (Big Top)"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "STA-BGY-801T (Rainbow) and STA-BTP-806T (Big Top)"
+   }
+  },
+  {
+   "key": "16c2ddc82c6d2050",
+   "named": "25320",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "made by Midea",
+      "recall_words": "made by Midea"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Window Air Conditioners",
+      "recall_words": "Window Air Conditioners"
+     },
+     {
+      "kind": "code",
+      "listing_words": "DAC080B6IWDB-6",
+      "recall_words": "DAC080B6IWDB-6"
+     },
+     {
+      "kind": "look",
+      "listing_words": "The air conditioners are white",
+      "recall_words": "The air conditioners are white"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "The model number can be found on a label on the front right side of the unit"
+   },
+   "doubted": {
+    "differences": [
+     {
+      "kind": "model",
+      "listing_words": "MW08MSWBA5RCM",
+      "recall_words": "MAW08V1QWT",
+      "why": "The listing includes MW-prefix Midea models that the notice's model list does not include, so a unit with one of those numbers is not named in this notice."
+     },
+     {
+      "kind": "model",
+      "listing_words": "1PACU10000C",
+      "recall_words": "1PACU10000",
+      "why": "The listing's Perfect Aire number has a final C that the notice's number does not have."
+     }
+    ],
+    "same_product": "cannot_tell",
+    "look_for": "The model number can be found on a label on the front right side of the unit"
+   }
+  },
+  {
+   "key": "fd9d7b368bfd14dd",
+   "named": "24086",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "name",
+      "listing_words": "Tilt-Up Bath & Shower Seat",
+      "recall_words": "Tilt-Up Bath & Shower Seats"
+     },
+     {
+      "kind": "code",
+      "listing_words": "SBS-101BN",
+      "recall_words": "SBS-101BN"
+     },
+     {
+      "kind": "look",
+      "listing_words": "brushed nickel",
+      "recall_words": "brushed nickel"
+     },
+     {
+      "kind": "look",
+      "listing_words": "teak wood slats",
+      "recall_words": "teak wood slats"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "model numbers SBS-101BN, SBS-101PN, SBS-101PC or SBS-101ORB"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "model numbers SBS-101BN, SBS-101PN, SBS-101PC or SBS-101ORB"
+   }
+  },
+  {
+   "key": "e0d357c76f2c976f",
+   "named": "24032",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Russound",
+      "recall_words": "Russound Loudspeakers"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Model AW70V6 loudspeakers",
+      "recall_words": "Model AW70V6 loudspeakers"
+     },
+     {
+      "kind": "code",
+      "listing_words": "AW70V6",
+      "recall_words": "model number AW70V6"
+     },
+     {
+      "kind": "look",
+      "listing_words": "12-1/6 inches high by 8-1/2 inches wide",
+      "recall_words": "12-1/6 inches high by 8-1/2 inches wide"
+     }
+    ],
+    "covers": "every_unit",
+    "look_for": "label attached to the rear of each AW70V6 loudspeaker with \"Russound\", the model number, and 70V/100V"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "\"Russound\", the model number, and 70V/100V"
+   }
+  },
+  {
+   "key": "48f26753985ae31b",
+   "named": "23231",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Research Products Steam Humidifiers",
+      "recall_words": "Research Products Steam Humidifiers"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Steam Humidifiers",
+      "recall_words": "Steam Humidifiers"
+     },
+     {
+      "kind": "code",
+      "listing_words": "HUMXXSTM3034",
+      "recall_words": "HUMXXSTM3034"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "silver label placed in the bottom left corner on the outside left side panel of the Steam Humidifier"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "\"D\" shaped electrode connector wires"
+   }
+  },
+  {
+   "key": "86c0deef2d7d362b",
+   "named": "23190",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Black Diamond Equipment Recon LT",
+      "recall_words": "Black Diamond Recon LT"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Recon LT Avalanche Transceiver",
+      "recall_words": "Recon LT Avalanche Transceivers"
+     },
+     {
+      "kind": "code",
+      "listing_words": "793661495475",
+      "recall_words": "793661495475"
+     },
+     {
+      "kind": "look",
+      "listing_words": "grey exterior, a blue top",
+      "recall_words": "gray exterior and a blue top"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "UPC codes located on the product's box"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "UPC codes located on the product's box"
+   }
+  },
+  {
+   "key": "c65d7d4c9cb6e1ff",
+   "named": "23133",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "XDEEP NX700 scuba regulator",
+      "recall_words": "XDEEP is on the other"
+     },
+     {
+      "kind": "code",
+      "listing_words": "NX700 model 1 st stage regulators",
+      "recall_words": "model number NX700"
+     },
+     {
+      "kind": "name",
+      "listing_words": "1 st stage regulators",
+      "recall_words": "1st stage scuba regulators"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "The model number is inscribed on one side of the metal regulator and XDEEP is on the other"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "model number NX700"
+   }
+  },
+  {
+   "key": "886f1ee6653a5f1b",
+   "named": "23734",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "POLARIS",
+      "recall_words": "POLARIS"
+     },
+     {
+      "kind": "name",
+      "listing_words": "SPORTSMAN 450",
+      "recall_words": "Sportsman 450"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "The VIN is located on the ATV's left rear frame."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "The VIN is located on the ATV's left rear frame."
+   }
+  },
+  {
+   "key": "26b2822d172ceb33",
+   "named": "27060",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Harkla",
+      "recall_words": "Harkla’s"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Compression Sensory Swings",
+      "recall_words": "compression swings"
+     },
+     {
+      "kind": "code",
+      "listing_words": "LS-COMP-1BLU-SW",
+      "recall_words": "LS-COMP-1BLU or LS-COMP-1BLU-SW"
+     },
+     {
+      "kind": "look",
+      "listing_words": "blue fabric seat",
+      "recall_words": "blue fabric seat"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "SKU number LS-COMP-1BLU or LS-COMP-1BLU-SW is printed on the side of the product packaging"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "Only swings with a four-hole hook are included in this recall."
+   }
+  },
+  {
+   "key": "701d78f37b99f43d",
+   "named": "24222",
+   "examined": {
+    "candidate": 2,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "DR Power Equipment",
+      "recall_words": "DR Power Equipment"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Walk-Behind Leaf Vacuum",
+      "recall_words": "Walk-Behind Leaf Vacuum"
+     },
+     {
+      "kind": "code",
+      "listing_words": "WL33006DMN",
+      "recall_words": "WL33006DMN"
+     },
+     {
+      "kind": "code",
+      "listing_words": "LB16020DEN",
+      "recall_words": "LB16020DEN"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "DR is printed on the motor housing."
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "cannot_tell",
+    "look_for": "model numbers may or may not have spaces as printed on the data tags"
+   }
+  },
+  {
+   "key": "09066f6fc662dd7b",
+   "named": "26347",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Petzl NOMIC",
+      "recall_words": "Petzl Nomic ice climbing axes"
+     },
+     {
+      "kind": "name",
+      "listing_words": "NOMIC and ERGONOMIC Ice Axes",
+      "recall_words": "Nomic and Ergonomic Ice Climbing Axes"
+     },
+     {
+      "kind": "code",
+      "listing_words": "U021AA00",
+      "recall_words": "model U021AA00"
+     },
+     {
+      "kind": "code",
+      "listing_words": "U022AA00",
+      "recall_words": "model U022AA00"
+     },
+     {
+      "kind": "look",
+      "listing_words": "aluminum shaft",
+      "recall_words": "aluminum shaft"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "model U021AA00, model U022AA00, label on the upper portion of the shaft"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "serial number is printed on a label on the upper portion of the shaft"
+   }
+  },
+  {
+   "key": "27ac677a854d26c7",
+   "named": "23258",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "BOBCAT",
+      "recall_words": "Bobcat"
+     },
+     {
+      "kind": "name",
+      "listing_words": "UV34 XL",
+      "recall_words": "UV34 XL Gas"
+     },
+     {
+      "kind": "code",
+      "listing_words": "UV34",
+      "recall_words": "UV34"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "the Bobcat logo on the front grille"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "certain VINs of Model Year 2021-2023"
+   }
+  }
+ ],
+ "near": [
+  {
+   "key": "bf2083cf8b1790f3",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "6e50f4ba21110d66",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "815cfb3d4f2359e8",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "588379886c4a310b",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "e948a64b8af1609e",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "a04b5f7d9061853e",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "b947bf96d9ddf6b6",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "c036247dcac2c8f0",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "657bdf1847525acd",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "5257259fcd1096c8",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "778465083ae84bee",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "29d207c9abc01e24",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "4cb2d114cfd1a1c8",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "141dcffa672323c5",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "59775ab1dc5eb7ad",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "2e696a6c58c979ed",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "5ad455039265b7f4",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "8f7926d336798a04",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "f019ca25f3b355a0",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "b997cc3edc25b85c",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "eadd979e7345524e",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "79e0e79b3ef28f5c",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "a17026e37ab567e3",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "c5cc82bf43a04bd2",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "cb5a387cd2d27149",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "44d71c18e3130905",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "4bac3f2a7014c662",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "6b64c70753a3a380",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "ad276e41f9363b9a",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "9c2d765d7af10b7a",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "8b59e8a69a568ba9",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "9865fdde58cf6837",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "354c172bf1723223",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "57a8f4aef439eec6",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "55bf10971a11a7d1",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "f6b2433fd326cc0a",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "f7f22e4f02382516",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "a8337939c6d6756a",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "cd7f35f608d1ee62",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "2d1dc07dc1b68b6d",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "fca615ed0ff853e0",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "bb0dc73a2efb742e",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "16031f2e684bee18",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "7e21170dc5db9286",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "1b1e3e722caef1df",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "7473be275cbdab73",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "4c6f6cfc2819d495",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "f835e6b1b83f00e4",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "00e4e9e842ffdcae",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "144e4c9d79810b4a",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "fea55a73d62d35d8",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "c9b45f2f67ab522c",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "642260b6399165f7",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "9103edc6f2fe6d63",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "0ab71837559820df",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "eefef164c13abb5e",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "8f26ae404e3a8c9a",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "5098165e4d3d8b78",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "44c5be76bb6a56cf",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "1d7368b557b2ea63",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "e2fe915807690392",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "91681fb6e02f4d75",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "8001a3e51a79a872",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "6379e705adfae533",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "2e7b44f1d343dd27",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "9087f6d8b4100e4b",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "ac41bbb5169199b8",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "ddf05b51673f80da",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "17764cab859e3651",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "ec67031fd112a5d4",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "92c62e1a5114c7d7",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "91f035c8ef58c61e",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "0698315773a1441e",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "f76d437a95d1288e",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "0ad20097bea7f701",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "0ee96d70605c9e09",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "28e13b3736defa43",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "1709a3229b80a983",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "9ee37de950e0e41b",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "a852be6d398d44d0",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "91c015fdea35e5e0",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "e7dfaf079272c0e5",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "de60fcaa68b3c552",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "ab2267599cd06704",
+   "named": "27051",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "HTP ELU Elite Ultra",
+      "recall_words": "HTP brand residential gas boilers"
+     },
+     {
+      "kind": "name",
+      "listing_words": "Elite Ultra Wall Hung",
+      "recall_words": "Elite Fire Tube Ultra"
+     },
+     {
+      "kind": "look",
+      "listing_words": "black in colour",
+      "recall_words": "are black"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "rating plate, located on the left-hand side of the boiler"
+   },
+   "doubted": {
+    "differences": [
+     {
+      "kind": "model",
+      "listing_words": "ELU-150WBN",
+      "recall_words": "EFTU model series",
+      "why": "The listing's models are ELU, but the notice covers HTP boilers only in the EFTU series."
+     },
+     {
+      "kind": "product",
+      "listing_words": "HTP ELU Elite Ultra",
+      "recall_words": "HTP EFTU (Elite Fire Tube Ultra)",
+      "why": "The listing names the Elite Ultra ELU line, while the notice names the Elite Fire Tube Ultra EFTU line."
+     }
+    ],
+    "same_product": "no",
+    "look_for": "EFTU model series"
+   }
+  },
+  {
+   "key": "2d5a542b8acb089e",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "b94b946f58bcc108",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "61e1aeeda79d24d0",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "5c421332f3793220",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "8084cf92dd5a6e3c",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "be8f2ee588707410",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "df6c3d79af152c7b",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "cf50d8a8c4af5d2e",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "4cfe6752435b292d",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "b6fca29179bc5fe9",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "c2335e9fc081e6d3",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "18b6ed4887d7ee9f",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "af7910d345fa76c4",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "68a93c98794c8f59",
+   "named": "27123",
+   "examined": {
+    "candidate": 3,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Saluspa, Coleman",
+      "recall_words": "Bestway and Coleman-licensed"
+     },
+     {
+      "kind": "name",
+      "listing_words": "spa pumps",
+      "recall_words": "above-ground pools"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": ""
+   },
+   "doubted": {
+    "differences": [
+     {
+      "kind": "product",
+      "listing_words": "AirJet and HydroJet Spa Pumps",
+      "recall_words": "Above-Ground Pools with Compression Straps",
+      "why": "The listing is for spa pumps, while the notice recalls above-ground pools."
+     },
+     {
+      "kind": "model",
+      "listing_words": "AirJet. P05333. 2021-2023.",
+      "recall_words": "Bestway Power Steel, Steel Pro, Steel Pro MAX, APX 365",
+      "why": "The listed pump models are not among the recalled pool models."
+     }
+    ],
+    "same_product": "no",
+    "look_for": "The pool brand and model are printed on the pool liner on the outside of the pool."
+   }
+  },
+  {
+   "key": "1b29bb748abaa986",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "ba7d5f91f3f7f24e",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "89e46c1bd8452feb",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "a6c25b831a2ba731",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "569fadec3ad17e45",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "dd3740c93db97068",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "58a05cc93c599bdf",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "830f54976bd1542f",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "d8a14f9936a4b2ae",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "ef96c5ed2d147a91",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "c4ab122986eacea0",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "386819687efd2a24",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "afcb2620ca6fea3a",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "0f6cbe65c2ebb58d",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "29c8f072b34db6b0",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "548516d961fbb6ee",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "cba6b4142e5d9d44",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "cfec088d40e86943",
+   "named": "24260",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "Daikin, Amana and Goodman-branded",
+      "recall_words": "Amana, Daikin, and Goodman branded"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "model number located on the electrical connection side of the unit on the outside panel"
+   },
+   "doubted": {
+    "differences": [
+     {
+      "kind": "product",
+      "listing_words": "DZ6VSA1810",
+      "recall_words": "packaged air conditioners and heat pumps",
+      "why": "From general knowledge of these model families, DZ6VS, ASZS6 and GSZS6 are split-system outdoor heat pumps rather than packaged units, though the listing and notice do not say so."
+     }
+    ],
+    "same_product": "no",
+    "look_for": "model number located on the electrical connection side of the unit on the outside panel"
+   }
+  },
+  {
+   "key": "cf8b200a354d8807",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "6397efe1e05a8350",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "617cd8b30612d1b1",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "3aedc1951be832eb",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "cc49ac76f0a7e1c5",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "6294a6c91374723e",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "1adc84134a363f1a",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "7fba47185bb3fe54",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "140ff88bac99cf47",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "f9da0f5e5c45d535",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "0f0bd1635c30a8f0",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "ec3f09e663bafb34",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "182b661c3c7e0427",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "b8a0a6cdb3164e46",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "16c2ddc82c6d2050",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "3744e1c7a80afcbf",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "96bb5ea5c62c0226",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "4e258a5b75bbb634",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "bf616c2c58ca9ea7",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "db3c5911fae290fd",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "fd9d7b368bfd14dd",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "f6f76f8847d8a8a9",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "d29a01460b2d8030",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "48f26753985ae31b",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "701d78f37b99f43d",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "c65d7d4c9cb6e1ff",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "e0d357c76f2c976f",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "09066f6fc662dd7b",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "every_unit",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "26b2822d172ceb33",
+   "named": "",
+   "examined": {
+    "candidate": 0,
+    "facts": [],
+    "covers": "some_units",
+    "look_for": ""
+   }
+  },
+  {
+   "key": "886f1ee6653a5f1b",
+   "named": "23734",
+   "examined": {
+    "candidate": 1,
+    "facts": [
+     {
+      "kind": "brand",
+      "listing_words": "POLARIS",
+      "recall_words": "POLARIS is stamped on the front grille"
+     },
+     {
+      "kind": "name",
+      "listing_words": "SPORTSMAN 450",
+      "recall_words": "Sportsman 450 and 570 All-Terrain Vehicles"
+     }
+    ],
+    "covers": "some_units",
+    "look_for": "The VIN is located on the ATV's left rear frame"
+   },
+   "doubted": {
+    "differences": [],
+    "same_product": "yes",
+    "look_for": "The VIN is located on the ATV's left rear frame."
+   }
+  }
+ ]
+}

@@ -3,7 +3,7 @@ import { allowance, LIMITS } from "../../../agent/limits.ts";
 import { claude } from "../../../agent/model.ts";
 import { findCodes } from "../../../agent/recalls.ts";
 import { Runner } from "../../../agent/runner.ts";
-import { recallBook } from "../../../agent/sample.ts";
+import { recallBook } from "../../../agent/book.ts";
 import { hash } from "../../../agent/store.ts";
 import { limits, liveStore, no, sameSite, show, smallJson, who } from "../../server.ts";
 export const runtime = "nodejs"; export const maxDuration = 60; export const dynamic = "force-dynamic";

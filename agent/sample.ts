@@ -1,20 +1,13 @@
 // The sample shop, which is ours, so the agent is allowed to take things down in it.
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
-import { Finder } from "./finder.ts";
+import { recallBook } from "./book.ts";
 import type { Model } from "./model.ts";
 import { itemKey, Runner, type Checked, type Event } from "./runner.ts";
 import { toListings } from "./shop.ts";
 import type { Store } from "./store.ts";
-import type { Recall } from "./types.ts";
 
 const load = <T>(file: string): T => JSON.parse(readFileSync(join(process.cwd(), "data", file), "utf8")) as T;
-let kept: { recalls: Recall[]; finder: Finder; pulled: string } | undefined;
-export function recallBook() {
-  if (!kept) { const { recalls, pulled } = load<{ recalls: Recall[]; pulled: string }>("recalls.json"); kept = { recalls, pulled, finder: new Finder(recalls) }; }
-  return kept;
-}
-
 export const sampleProducts = (): any[] => load<{ products: any[] }>("sample-shop.json").products;
 
 /** What the sample shop answers right now for one visitor: everything except what the agent took down. */

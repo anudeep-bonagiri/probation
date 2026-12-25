@@ -14,7 +14,9 @@ export class Finder {
   private readonly mean: number;
   private readonly index = new Map<string, number[]>();
 
+  private readonly ids: Map<string, Recall>;
   constructor(recalls: Recall[]) {
+    this.ids = new Map(recalls.map((r) => [r.id, r]));
     this.rarity = new Rarity(recalls);
     this.docs = recalls.map((recall) => {
       const tf = new Map<string, number>();
@@ -28,6 +30,7 @@ export class Finder {
     this.docs.forEach((d, i) => { for (const w of d.tf.keys()) (this.index.get(w) ?? this.index.set(w, []).get(w)!).push(i); });
   }
 
+  byId(id: string): Recall | undefined { return this.ids.get(id); }
   /** The recalls most like this listing, best first. An empty list means nothing in it resembles any recall. */
   find(l: Listing, limit = 5, hide: ReadonlySet<string> = new Set()): Candidate[] {
     const ask = new Map<string, number>();

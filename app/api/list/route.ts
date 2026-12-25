@@ -2,7 +2,8 @@
 import { allowance, LIMITS } from "../../../agent/limits.ts";
 import { claude } from "../../../agent/model.ts";
 import { Runner, type Checked } from "../../../agent/runner.ts";
-import { recallBook, sampleProducts } from "../../../agent/sample.ts";
+import { recallBook } from "../../../agent/book.ts";
+import { sampleProducts } from "../../../agent/sample.ts";
 import { BadList, readList } from "../../../agent/shop.ts";
 import { MemoryStore } from "../../../agent/store.ts";
 import { limits, liveStore, no, sameSite, show, smallJson, who } from "../../server.ts";

@@ -13,13 +13,18 @@ export interface Recall {
   sold: string;
   price: string;
   hazard: string;
+  /** "Refund", "Repair", "Replace". */
   remedy: string;
+  /** What the notice tells owners to do. */
+  advice: string;
   /** Model, item, batch, date and serial codes found in the text. Each one appears in `text` word for word. */
   codes: string[];
   upcs: string[];
   colors: string[];
   /** True when the text limits the recall to some batches, dates, serials or versions. */
   someUnitsOnly: boolean;
+  /** The sentences that say which units, word for word. Empty when there is no limit. */
+  limits: string[];
   /** True when the notice says in words that it covers all of them, and nothing in it limits that. */
   saysAll: boolean;
   photo?: string;
@@ -64,15 +69,20 @@ export interface Difference {
 }
 
 export interface Examined {
-  /** 1 to 5, or 0 for none of them. */
-  candidate: number;
+  /** The number of the recall about this same product, or "" for none. */
+  recall: string;
+  /** One sentence, in the examiner's words. Shown on the page when the doubter disagrees. */
+  why: string;
   facts: Fact[];
   covers: "every_unit" | "some_units";
   look_for: string;
+  /** What it chose to look at beyond the five it was given. */
+  looked?: { tool: string; asked: string }[];
 }
 
 export interface Doubted {
   same_product: "yes" | "no" | "cannot_tell";
+  why: string;
   differences: Difference[];
   look_for: string;
 }
@@ -88,6 +98,10 @@ export interface Verdict {
   differences: Difference[];
   /** The words on the label to look for, copied from the recall. */
   lookFor?: string;
+  /** The sentence that limits the recall, copied from it: "2105 or earlier". */
+  limit?: string;
   /** One plain sentence: which rule decided it. */
   rule: string;
+  /** Set when the two models, or a model and the code, did not agree. */
+  dispute?: { examiner: string; doubter: string };
 }

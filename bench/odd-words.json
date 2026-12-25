@@ -1,0 +1,18 @@
+{ "note": "Made-up listings for products that really were recalled, worded the way a hurried seller types. Written before the run. `right` is a pattern the recall's headline or product name must match.",
+ "cases": [
+ {"title":"rocknplay infant sleeper","text":"folds up, gray","right":"rock .n play"},
+ {"title":"Bopy new born lounger pillow","text":"blue, washable cover","right":"boppy.*newborn lounger"},
+ {"title":"fisherprice snugga swing","text":"plays music","right":"snuga"},
+ {"title":"nutri bullet 900w","text":"two cups","right":"nutribullet"},
+ {"title":"peleton tread plus","text":"treadmill, barely used","right":"peloton.*tread"},
+ {"title":"swag way x1 hoverboard","text":"with charger","right":"hoverboard|swagway"},
+ {"title":"ezbake oven toy pink","text":"2006, works","right":"easy.?bake"},
+ {"title":"aquadots craft beads","text":"unopened","right":"aqua dots"},
+ {"title":"bumbo floor chair for babies","text":"purple foam","right":"bumbo"},
+ {"title":"bucky balls desk magnets","text":"216 pieces","right":"buckyballs|magnetic ball|magnet"},
+ {"title":"instapot smart cooker 65","text":"gem, 6 qt","right":"gem 65|instant pot"},
+ {"title":"galaxy phone note seven","text":"samsung, unlocked","right":"note.?7"},
+ {"title":"step 2 whisper ride buggy","text":"push car with handle","right":"whisper ride"},
+ {"title":"ikea malm chest six drawers","text":"white","right":"ikea.*(chest|dresser)"},
+ {"title":"nap nanny infant recliner","text":"with cover","right":"nap nanny"}
+ ] }

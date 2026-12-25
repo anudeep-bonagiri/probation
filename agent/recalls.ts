@@ -26,6 +26,8 @@ export function findCodes(text: string): string[] {
 }
 
 const SOME = [
+  /\b(?:or|and) (?:higher|lower|later|earlier|above|below|newer|older|prior)\b|\b(?:expir\w*|best by|use by|sell by) dates?\b/i,
+  /\bfollowing\b[^.]{0,60}\bserial\b|\bserial (?:numbers?|nos?\.?)\s*(?:\(|:|ranges?\b)/i,
   /\bcertain\b|\bVINs?\b|\bbatch|\blot (?:numbers?|codes?)|\bdate (?:codes?|stamps?)|\bproduction dates?|\bdates? of (?:manufacture|production)/i,
   /\b(?:manufactur|produc|assembl|made|built)\w* (?:dates?\b|(?:between|from|in|on|before|after|prior to|during)(?: the)?(?: \w+ of)? (?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec|spring|summer|fall|winter|\d))/i,
   /\bserial (?:numbers?|nos?\.?)[^.]{0,90}\b(?:rang\w*|between|from|begin\w*|start\w*|within|through|thru|ending)\b|\bserial number\(?s?\)?(?: or)? range|\bserial (?:break|prefix|code|suffix|range)|\bdates? rang(?:e|ing)\b|\bmodel and serial numbers? (?:within|in|are|listed)/i,
@@ -35,8 +37,20 @@ const SOME = [
   /\bcodes? ["\u201c]?[\w/-]*\d[\w/-]*["\u201d]? (?:to|through|thru|and later|or later|or earlier)\b|\b(?:purchased|sold) (?:before|after|prior to|between)\b/i,
 ];
 
+/** The sentences that limit a recall, copied whole. When some hold a number or a date, only those: "2105 or earlier" says more than "on the back". */
+function limitsIn(text: string): string[] {
+  const all = text.split(/(?<=[.!?])\s+(?=[A-Z"\u201c])/).filter((s) => s.length < 420 && SOME.some((re) => re.test(s))), exact = all.filter((s) => /\d/.test(s.replace(/\b\d+-(?:digit|inch)\b/g, "")));
+  return (exact.length ? exact : all).slice(0, 2);
+}
+
 /** The notice itself says it covers all of them: "All Rock 'n Play Sleepers are included", "This recall involves all Ninja Foodi OP300". */
 const ALL = /\binvolves all\b|\ball\b[^.]{0,80}\bare (?:included|recalled|affected)\b|^all models\b/i;
+
+/** Older notices list several products, or none and only a title: "CPSC, Acme Announce Recall of Toy Robots". */
+function productName(raw: any): string {
+  const names = [...new Set((raw.Products ?? []).map((p: any) => clean(p.Name)).filter(Boolean))].join(", ");
+  return (names || clean(raw.Title).replace(/^.*?\b(?:recalls?|recall of|recalled)\b:?\s*/i, "") || clean(raw.Title)).slice(0, 300);
+}
 
 export function parseRecall(raw: any): Recall {
   const text = clean(raw.Description), some = SOME.some((re) => re.test(text));
@@ -47,17 +61,19 @@ export function parseRecall(raw: any): Recall {
     date: String(raw.RecallDate).slice(0, 10),
     url: clean(raw.URL),
     title: clean(raw.Title),
-    name: clean(raw.Products?.[0]?.Name),
+    name: productName(raw),
     text,
     sold: sale.match(/\b(?:from|in|between|since|during) [A-Z][a-z]+ (?:\d{1,2}, )?\d{4}(?: (?:through|to|until|and) [A-Z][a-z]+ (?:\d{1,2}, )?\d{4})?/)?.[0] ?? "",
     price: sale.match(/\$[\d,.]*\d(?: (?:and|to) \$[\d,.]*\d)?/)?.[0] ?? "",
     hazard: clean(raw.Hazards?.[0]?.Name),
-    remedy: clean(raw.RemedyOptions?.[0]?.Option),
+    remedy: (raw.RemedyOptions ?? []).map((o: any) => clean(o.Option)).filter(Boolean).join(" or "),
+    advice: clean(raw.Remedies?.[0]?.Name).slice(0, 500),
     codes: findCodes(text),
     upcs: (raw.ProductUPCs ?? []).map((u: any) => clean(u.UPC).replace(/\D/g, "")).filter((u: string) => u.length >= 11),
     colors: COLORS.filter((c) => new RegExp(`\\b${c}\\b`, "i").test(text)),
     someUnitsOnly: some,
-    saysAll: !some && (ALL.test(text) || ALL.test(clean(raw.Products?.[0]?.Name))),
+    limits: some ? limitsIn(text) : [],
+    saysAll: !some && (ALL.test(text) || ALL.test(productName(raw))),
     photo: img ? clean(img.URL) : undefined,
     photoCaption: img ? clean(img.Caption) : undefined,
   };
@@ -65,7 +81,7 @@ export function parseRecall(raw: any): Recall {
 
 /** Notices for the same product carry each other's number only in the text, so the list is kept as the agency sends it. */
 export async function pullRecalls(since: string): Promise<{ raw: any[]; recalls: Recall[] }> {
-  const res = await fetch(FEED + since, { headers: { "user-agent": BOT }, signal: AbortSignal.timeout(60_000) });
+  const res = await fetch(FEED + since, { headers: { "user-agent": BOT }, signal: AbortSignal.timeout(180_000) });
   if (!res.ok) throw new Error(`CPSC feed answered ${res.status}`);
   const raw = (await res.json()) as any[];
   return { raw, recalls: raw.map(parseRecall) };

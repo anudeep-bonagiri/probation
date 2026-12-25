@@ -4,7 +4,8 @@
 import { readFileSync, writeFileSync } from "node:fs";
 import { claude, type Model } from "./model.ts";
 import { Runner } from "./runner.ts";
-import { recallBook, runSample } from "./sample.ts";
+import { recallBook } from "./book.ts";
+import { runSample } from "./sample.ts";
 import { readList } from "./shop.ts";
 import { FileStore, hash } from "./store.ts";
 
