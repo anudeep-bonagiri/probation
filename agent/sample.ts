@@ -3,35 +3,28 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { recallBook } from "./book.ts";
 import type { Model } from "./model.ts";
-import { itemKey, Runner, type Checked, type Event } from "./runner.ts";
+import { itemKey, Runner, type Checked } from "./runner.ts";
 import { toListings } from "./shop.ts";
 import type { Store } from "./store.ts";
 
 const load = <T>(file: string): T => JSON.parse(readFileSync(join(process.cwd(), "data", file), "utf8")) as T;
 export const sampleProducts = (): any[] => load<{ products: any[] }>("sample-shop.json").products;
 
-/** What the sample shop answers right now for one visitor: everything except what the agent took down. */
-export async function shelf(store: Store, space: string): Promise<any[]> {
-  const down = new Set((await store.list(`${space}/shelf`)).map((n) => n.replace(/^down-/, "")));
+/** What the sample shop answers right now: everything except what the agent took down. */
+export async function shelf(store: Store, folder = "shelf"): Promise<any[]> {
+  const down = new Set((await store.list(folder)).map((n) => n.replace(/^down-/, "")));
   return sampleProducts().filter((p) => !down.has(itemKey(String(p.id))));
 }
 
-export interface SampleRun { checked: Checked[]; tookDown: string[]; stillThere: string[]; stopped: boolean }
+/** Takes one item down in our own sample shop, and writes down why. */
+export const takeDown = (store: Store, c: Checked, folder = "shelf") => store.create(`${folder}/down-${itemKey(c.listing.id)}`, { recall: c.verdict.recallId, rule: c.verdict.rule });
 
-/** Reads the shop, checks each listing, takes down what the gate says to pull, then reads the shop again to be sure it is gone. */
-export async function runSample(o: { store: Store; space: string; model: Model; mayAsk?: (role: string) => void; onEvent?: (e: Event) => void; onDone?: (c: Checked) => void; onDown?: (id: string) => void; stop?: () => Promise<boolean> | boolean; atOnce?: number }): Promise<SampleRun> {
-  const { store, space } = o, runner = new Runner({ store, space: `${space}/items`, finder: recallBook().finder, model: o.model, mayAsk: o.mayAsk, onEvent: o.onEvent, turnMs: 25_000, atOnce: o.atOnce ?? 4 });
-  const listings = toListings(sampleProducts()), tookDown: string[] = [], checked: Checked[] = [];
-  let next = 0, stopped = false;
-  await Promise.all(Array.from({ length: o.atOnce ?? 4 }, async () => {
-    while (next < listings.length && !stopped) {
-      const l = listings[next++];
-      if (await o.stop?.()) { stopped = true; break; }
-      const c = await runner.check(l); checked.push(c);
-      if (c.verdict.answer === "pull") { await store.create(`${space}/shelf/down-${itemKey(l.id)}`, { recall: c.verdict.recallId, rule: c.verdict.rule, at: new Date().toISOString() }); tookDown.push(l.id); o.onDown?.(l.id); }
-      o.onDone?.(c);
-    }
-  }));
-  const now = new Set((await shelf(store, space)).map((p) => String(p.id)));
-  return { checked, tookDown, stillThere: tookDown.filter((id) => now.has(id)), stopped };
+export interface SampleRun { checked: Checked[]; tookDown: string[]; stillThere: string[] }
+
+/** The whole shop in one go, for the command line: checks each listing, takes down what the gate says to pull, then reads the shop again to be sure it is gone. */
+export async function runSample(o: { store: Store; space: string; model: Model; onDone?: (c: Checked) => void }): Promise<SampleRun> {
+  const folder = `${o.space}/shelf`, tookDown: string[] = [];
+  const checked = await new Runner({ store: o.store, space: `${o.space}/items`, finder: recallBook().finder, model: o.model, turnMs: 25_000, atOnce: 4, onDone: async (c) => { o.onDone?.(c); if (c.verdict.answer === "pull") { await takeDown(o.store, c, folder); tookDown.push(c.listing.id); } } }).run(toListings(sampleProducts()));
+  const now = new Set((await shelf(o.store, folder)).map((p) => String(p.id)));
+  return { checked, tookDown, stillThere: tookDown.filter((id) => now.has(id)) };
 }

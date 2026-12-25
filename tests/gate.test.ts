@@ -89,10 +89,15 @@ test("the label words are always copied from the recall", () => {
 });
 test("when the examiner passes over a recall that code can see, a person is asked", () => {
   const v = decide(listing(), chair, seen([], { recall: "" }), said("yes"), rarity);
-  assert.equal(v.answer, "check"); assert.deepEqual(v.dispute, { examiner: "Same brand and chair.", doubter: "It may be another model." });
+  assert.equal(v.answer, "check"); assert.deepEqual(v.dispute, { between: "models", examiner: "Same brand and chair.", doubter: "It may be another model." });
+  assert.equal(decide(listing(), chair, seen([], { recall: "" }), said("no"), rarity).dispute!.between, "code");
   assert.equal(codeNames(listing(), chair, rarity), true); assert.equal(codeNames(listing({ title: "Oak chair", brand: "", text: "Gray." }), chair, rarity), false);
+  assert.equal(codeNames(listing({ title: "Pellwick Cloudrest chair", text: "Oak." }), chair, rarity), true, "same maker, same kind of thing"); assert.equal(codeNames(listing({ title: "Pellwick lamp", text: "Oak." }), chair, rarity), false);
+  assert.equal(codeNames(listing({ title: "Cover for a Skyperch", brand: "", text: "Cotton." }), chair, rarity), true, "its proper name is enough");
+  const pan = parseRecall({ RecallNumber: "6", RecallDate: "2020-01-01", Title: "Someone Recalls Skillets", Products: [{ Name: "Cast Iron Skillets" }], Description: "This recall involves cast iron skillets in black." });
+  assert.equal(codeNames(listing({ title: "Cast iron skillet, 10 inch", brand: "", text: "" }), pan, new Rarity([pan, ...others])), false, "everyday words are not");
 });
 test("a disagreement keeps both sentences, and an agreement keeps none", () => {
-  assert.ok(decide(listing(), chair, seen(all), said("no"), rarity).dispute); assert.equal(decide(listing(), chair, seen(all), said("yes"), rarity).dispute, undefined);
+  assert.equal(decide(listing(), chair, seen(all), said("no"), rarity).dispute!.between, "models"); assert.equal(decide(listing(), chair, seen(all), said("cannot_tell"), rarity).dispute, undefined); assert.equal(decide(listing(), chair, seen(all), said("yes"), rarity).dispute, undefined);
 });
 test("a limited recall hands over the limit itself", () => assert.match(decide(listing({ title: "Drumlin Emberline heater", brand: "Drumlin", text: "DE200" }), heater, { ...seen([]), recall: "99002" }, said("yes"), rarity).limit!, /2301 through 2318/));

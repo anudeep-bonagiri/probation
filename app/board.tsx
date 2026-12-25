@@ -1,69 +1,55 @@
 "use client";
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Other } from "./other.tsx";
+import { checkShop, keep, load, Off, start, stillForSale, type Kept } from "./run.ts";
 import { Sheet } from "./sheet.tsx";
 import type { Shown } from "./shown.ts";
 
 interface Tag { id: string; title: string; price: string }
 interface Hero { title: string; price: string; listed: string; recalled: string; photo: string; alt: string }
+interface End { took: number; still: number; left: number; saved?: string }
+export interface Book { total: number; from: string; to: string }
 type Phase = "hero" | "running" | "stopped" | "done";
-interface End { tookDown: number; stillThere: number; calls: number; seconds: number; saved?: string }
 
 export const date = (iso: string) => new Date(`${iso.slice(0, 10)}T12:00:00`).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
-const KEY = "still-for-sale";
-const load = (): { visit?: string; state?: "running" | "done" } => { try { return JSON.parse(localStorage.getItem(KEY) ?? "{}"); } catch { return {}; } };
-const keep = (x: object) => { try { localStorage.setItem(KEY, JSON.stringify(x)); } catch { /* private window: the run still works, it just cannot be picked up after a reload */ } };
-const newVisit = () => [...crypto.getRandomValues(new Uint8Array(10))].map((b) => b.toString(16).padStart(2, "0")).join("");
 const wait = (ms: number) => new Promise((r) => setTimeout(r, ms));
+const ORDER = { pull: 0, check: 1, person: 2, none: 3 };
 
-export function Board({ listings, recalls, live, hero }: { listings: Tag[]; recalls: number; live: boolean; hero: Hero }) {
+export function Board({ listings, book, live, hero }: { listings: Tag[]; book: Book; live: boolean; hero: Hero }) {
   const [phase, setPhase] = useState<Phase>("hero"), [items, setItems] = useState<Record<string, Shown>>({}), [busy, setBusy] = useState<Record<string, boolean>>({});
-  const [end, setEnd] = useState<End>(), [open, setOpen] = useState<string>(), [other, setOther] = useState(false), [had, setHad] = useState(0), [trouble, setTrouble] = useState("");
-  const visit = useRef(""), leg = useRef(1), stopping = useRef(false), running = useRef(false);
+  const [end, setEnd] = useState<End>(), [open, setOpen] = useState<string>(), [other, setOther] = useState(false), [had, setHad] = useState(0), [cut, setCut] = useState(false);
+  const kept = useRef<Kept | undefined>(undefined), stop = useRef(false), running = useRef(false);
 
-  // A run that was cut off, by a closed tab or a crash, is offered again instead of started over.
-  useEffect(() => { const s = load(); if (s.visit && s.state === "running") { visit.current = s.visit; setPhase("stopped"); } }, []);
+  // A run that was cut off, by a closed tab or a crash, is shown as far as it got and goes on from there.
+  useEffect(() => { const k = load(); if (k && !k.over) { kept.current = k; setItems(k.done); setCut(true); setPhase("stopped"); } }, []);
 
-  const run = useCallback(async (fresh: boolean, again = 0) => {
-    if (running.current) return; running.current = true; stopping.current = false; let retry = false;
-    if (fresh || !visit.current) visit.current = newVisit();
-    keep({ visit: visit.current, state: "running" });
-    setPhase("running"); setEnd(undefined); setTrouble(""); setHad(0); setBusy({}); if (fresh) setItems({});
-    let finished = false, already = 0;
+  const run = useCallback(async (fresh: boolean) => {
+    if (running.current) return; running.current = true; stop.current = false;
+    if (fresh || !kept.current) { kept.current = start(); setItems({}); }
+    const k = kept.current; if (live) keep(k); setHad(Object.keys(k.done).length); setBusy({}); setEnd(undefined); setCut(false); setPhase("running");
+    const playSaved = async () => {
+      const s = await (await fetch("/api/saved")).json() as { ran: string; items: Shown[] }; setItems({}); setHad(0);
+      for (const x of s.items) { setBusy((b) => ({ ...b, [x.id]: true })); await wait(140); setItems((i) => ({ ...i, [x.id]: x })); }
+      const took = s.items.filter((x) => x.answer === "pull").length;
+      setEnd({ took, still: 0, left: listings.length - took, saved: new Date(s.ran).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" }) }); setPhase("done");
+    };
     try {
-      const res = await fetch("/api/run", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ visit: visit.current }) });
-      if (!res.ok || !res.body) throw new Error();
-      if (!res.headers.get("content-type")?.includes("ndjson")) {
-        const s = await res.json(); if (s.t !== "saved") throw new Error();
-        setItems({});
-        for (const x of s.items as Shown[]) { setBusy((b) => ({ ...b, [x.id]: true })); await wait(140); setItems((i) => ({ ...i, [x.id]: x })); }
-        setEnd({ tookDown: s.items.filter((x: Shown) => x.answer === "pull").length, stillThere: 0, calls: 0, seconds: s.seconds, saved: new Date(s.ran).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" }) }); finished = true; keep({}); setPhase("done"); return;
-      }
-      const read = res.body.getReader(), dec = new TextDecoder(); let rest = "";
-      for (;;) {
-        const { done, value } = await read.read(); if (done) break;
-        rest += dec.decode(value, { stream: true }); const rows = rest.split("\n"); rest = rows.pop()!;
-        for (const row of rows.filter(Boolean)) {
-          const e = JSON.parse(row);
-          if (e.t === "start") leg.current = e.leg;
-          else if (e.t === "step") setBusy((b) => (b[e.id] ? b : { ...b, [e.id]: true }));
-          else if (e.t === "item") { const x = e.item as Shown; if (x.steps.some((s) => s.step === "examined" && s.reused)) setHad(++already); setItems((i) => ({ ...i, [x.id]: x })); }
-          else if (e.t === "stopped") { finished = true; setPhase("stopped"); }
-          else if (e.t === "end") { finished = true; keep({ visit: visit.current, state: "done" }); setEnd({ tookDown: e.tookDown.length, stillThere: e.stillThere, calls: e.calls, seconds: e.seconds }); setPhase("done"); }
-        }
-      }
-      if (!finished) throw new Error();
-    } catch {
-      // A dropped connection is picked up again by itself, twice at most. After that the button does it.
-      if (!finished) { retry = again < 2; if (!retry) { setTrouble("The check was cut off."); setPhase("stopped"); } }
+      if (!live) return await playSaved();
+      const all = await checkShop(listings.map((l) => l.id), k, { busy: (id) => setBusy((b) => ({ ...b, [id]: true })), item: (x) => setItems((i) => ({ ...i, [x.id]: x })), stopped: () => stop.current });
+      if (!all) return setPhase("stopped");
+      const pulled = Object.values(k.done).filter((x) => x.answer === "pull").map((x) => x.id), after = await stillForSale(k, pulled);
+      k.over = true; keep(k); setEnd({ took: pulled.length, ...after }); setPhase("done");
+    } catch (e) {
+      stop.current = true;
+      if (e instanceof Off) { k.over = true; keep(k); await playSaved(); } else { setCut(true); setPhase("stopped"); }
     } finally { running.current = false; }
-    if (retry) { await wait(1500); await run(false, again + 1); }
-  }, []);
-  const stop = () => { if (stopping.current) return; stopping.current = true; setTrouble(""); fetch("/api/stop", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ visit: visit.current, leg: leg.current }) }).catch(() => { stopping.current = false; }); };
+  }, [listings, live]);
 
-  const done = Object.keys(items).length, flagged = useMemo(() => listings.map((l) => items[l.id]).filter((x) => x && x.answer !== "none").sort((a, b) => (a.answer === "pull" ? 0 : 1) - (b.answer === "pull" ? 0 : 1)), [items, listings]);
-  const pull = flagged.filter((x) => x.answer === "pull").length, check = flagged.length - pull, at = flagged.findIndex((x) => x.id === open);
+  const done = Object.keys(items).length, all = useMemo(() => listings.map((l) => items[l.id]).filter(Boolean), [items, listings]);
+  const pull = all.filter((x) => x.answer === "pull").length, check = all.filter((x) => x.answer === "check" || x.answer === "person").length, argued = all.filter((x) => x.dispute).length;
+  // What there is to read: what was flagged, then what was cleared only after an argument.
+  const read = all.filter((x) => x.answer !== "none" || x.dispute).sort((a, b) => ORDER[a.answer] - ORDER[b.answer]), at = read.findIndex((x) => x.id === open);
 
   return (
     <main className={phase === "hero" ? "wall first" : "wall"}>
@@ -79,18 +65,16 @@ export function Board({ listings, recalls, live, hero }: { listings: Tag[]; reca
             <span className="slip">US recall<br />{date(hero.recalled)}</span>
           </figcaption>
         </figure>
-        <div className="bar"><p>An agent checks every listing against {recalls.toLocaleString("en-US")} US recalls.</p><button className="go" onClick={() => run(true)}>Check the sample shop</button></div>
+        <div className="bar"><p>An agent checks every listing against {book.total.toLocaleString("en-US")} US recalls.</p><button className="go" onClick={() => run(true)}>Check the sample shop</button></div>
       </> : <>
         <h1 className="small" aria-live="polite">{
           phase === "running" ? `Checked ${done} of ${listings.length}`
-          : phase === "stopped" ? (done ? `Stopped at ${done} of ${listings.length}` : "Your check was cut off")
+          : phase === "stopped" ? `${cut ? "Cut off" : "Stopped"} at ${done} of ${listings.length}`
           : `${pull} to pull, ${check} to check`}</h1>
         <p className="note">{
-          phase === "running" ? (had ? `${had} were already saved, so they are not asked again.` : "Every finished step is saved.")
-          : phase === "stopped" ? `${trouble ? trouble + " " : ""}What was finished is saved.`
-          : end?.saved ? `A saved run from ${end.saved}. Tap a tag for the reason.`
-          : end?.stillThere ? `${end.stillThere} could not be taken down. Tap a tag for the reason.`
-          : `The agent took ${end?.tookDown} down, read the shop again, and they were gone.`}</p>
+          phase === "running" ? (had ? `${had} were already saved, so they are not asked again.` : "Every finished item is saved in this browser.")
+          : phase === "stopped" ? "What was finished is saved in this browser."
+          : <>{end?.saved ? `A saved run from ${end.saved}.` : end?.still ? `${end.still} could not be taken down.` : `The agent took ${end?.took} down and read the shop again: ${end?.left} listings left.`}{argued > 0 && ` It argued with itself over ${argued}.`}</>}</p>
         <ol className="rail" data-sample>
           {listings.map((l) => { const x = items[l.id], state = x ? x.answer : busy[l.id] && phase === "running" ? "busy" : "wait"; return (
             <li key={l.id} className={state}>
@@ -103,14 +87,14 @@ export function Board({ listings, recalls, live, hero }: { listings: Tag[]; reca
             </li>); })}
         </ol>
         <div className="bar">
-          {phase === "running" && <button className="quiet" onClick={stop}>Stop it halfway</button>}
+          {phase === "running" && <button className="quiet" onClick={() => { stop.current = true; }}>Stop it halfway</button>}
           {phase === "stopped" && <button className="go" onClick={() => run(false)}>Pick it up again</button>}
-          {phase === "done" && <>{flagged[0] && <button className="go" onClick={() => setOpen(flagged[0].id)}>See why</button>}{live && <button className="quiet" onClick={() => setOther(true)}>Check your own item</button>}</>}
+          {phase === "done" && <>{read[0] && <button className="go" onClick={() => setOpen(read[0].id)}>See why</button>}{live && <button className="quiet" onClick={() => setOther(true)}>Check your own item</button>}</>}
         </div>
       </>}
 
-      {open && items[open] && <Sheet item={items[open]} onClose={() => setOpen(undefined)} next={at >= 0 && at < flagged.length - 1 ? () => setOpen(flagged[at + 1].id) : undefined} visit={end?.saved ? undefined : visit.current} sample />}
-      {other && <Other onClose={() => setOther(false)} />}
+      {open && items[open] && <Sheet item={items[open]} book={book} onClose={() => setOpen(undefined)} next={at >= 0 && at < read.length - 1 ? () => setOpen(read[at + 1].id) : undefined} sample />}
+      {other && <Other book={book} onClose={() => setOther(false)} />}
     </main>
   );
 }

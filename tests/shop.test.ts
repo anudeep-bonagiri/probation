@@ -21,3 +21,11 @@ test("odd products never crash the reader, and never bring markup along", () => 
   for (const odd of [null, 3, "x", [], { title: 5, variants: "no", options: 4, body_html: {} }]) toListing(odd);
   assert.equal(readList(JSON.stringify(Array.from({ length: 900 }, (_, i) => ({ id: i, title: `t${i}` })))).length, 250);
 });
+test("a hostile file is read in well under a second", () => {
+  const big = 200_000, files: [string, string][] = [
+    ["only <", `Title,Body (HTML)\nMug,"${"<".repeat(big)}"`], ["< in the title", `Title\n${"<".repeat(big)}`], ["open script tags", `Title,Description\nMug,"${"<script>".repeat(big / 8)}"`],
+    ["one endless code", `Title,Description\nMug,"${"a.1-".repeat(big / 4)}"`], ["quotes", '"'.repeat(big)], ["commas", ",".repeat(big)], ["no title", "x".repeat(big)],
+    ["250 long codes", `Title,Description\n${Array.from({ length: 250 }, (_, i) => `Mug ${i},"${"a1.".repeat(2600)}"`).join("\n")}`], ["nested json", `${"[".repeat(big)}`],
+  ];
+  for (const [what, file] of files) { const start = performance.now(); try { readList(file); } catch (e) { assert.ok(e instanceof BadList, what); } const ms = performance.now() - start; assert.ok(ms < 700, `${what} took ${Math.round(ms)} ms`); }
+});

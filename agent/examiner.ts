@@ -20,7 +20,7 @@ Decide whether a notice is about this same product: same maker or brand, and the
 You can look further, ${MOST_LOOKS} times at most, when it could change your answer:
 - search_recalls: when the item could be listed under other words, such as a misspelled name, the maker's other name or a plainer word for the product.
 - open_recall: when a notice is cut short ("cut": true) and the rest, such as a list of model numbers, could settle it.
-Answer at once when you already know. An ordinary item with no brand needs no second search.
+If the item has a brand or a product name and none of the five is that product, search at least once, with the name as its maker would spell it. Answer at once when you already know, or when the item is ordinary and has no name.
 
 For the notice you pick, list the facts that match. Each fact copies a few words exactly as written in the listing and a few words exactly as written in the notice or its headline. Never reword a quote.
 - brand: the maker or brand name.

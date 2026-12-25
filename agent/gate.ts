@@ -14,11 +14,13 @@ export function labelWords(r: Recall, ...said: string[]): string {
 const HARD = new Set(["brand", "product", "model", "version", "part"]);
 
 export function decide(l: Listing, r: Recall | undefined, seen: Examined | undefined, doubted: Doubted | undefined, rarity: Rarity): Verdict {
-  if (!r || !seen) return { answer: "none", facts: [], differences: [], rule: "No recall was named for this item." };
+  if (!r || !seen) return { answer: "none", facts: [], differences: [], rule: "No recall was named for this item.", ...(seen?.why ? { said: seen.why } : {}) };
   const named = seen.recall === r.id;
   const facts = provenFacts(l, r, seen.facts, rarity), strong = facts.filter((f) => f.kind !== "look");
   const differences = provenDifferences(l, r, doubted?.differences ?? [], rarity), hard = differences.filter((d) => HARD.has(d.kind));
-  const base: Omit<Verdict, "answer" | "rule"> = { recallId: r.id, facts, differences, ...(r.limits.length ? { limit: r.limits[0] } : {}), ...(doubted && (named ? doubted.same_product === "no" : true) ? { dispute: { examiner: seen.why, doubter: doubted.why } } : {}) };
+  // Argued over: the examiner named it and the doubter says no, or the examiner passed it over and code would not let it go.
+  const between = !doubted || doubted.same_product === (named ? "yes" : "no") || (named && doubted.same_product === "cannot_tell") ? (named || !doubted ? undefined : "code" as const) : "models" as const;
+  const base: Omit<Verdict, "answer" | "rule"> = { recallId: r.id, facts, differences, ...(r.limits.length ? { limit: r.limits[0] } : {}), ...(between ? { dispute: { between, examiner: seen.why, doubter: doubted!.why } } : {}) };
   // The only way out once a recall is named. No quote, no clearing.
   if (doubted?.same_product === "no" && hard.length) return { ...base, answer: "none", rule: `The doubter proved a different ${hard[0].kind}.` };
   const lookFor = labelWords(r, seen.look_for, doubted?.look_for ?? "");

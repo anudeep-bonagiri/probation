@@ -16,9 +16,9 @@ const LABEL = { pull: "PULL IT ", check: "CHECK   ", none: "no match", person: "
 
 if (what === "sample") {
   const start = Date.now(), space = `sample-${name ?? "local"}`;
-  const run = await runSample({ store, space, model, onDone: (c) => console.log(LABEL[c.verdict.answer], c.listing.title, "|", c.verdict.recallId ?? "", c.verdict.rule, c.verdict.lookFor ? `| "${c.verdict.lookFor}"` : "") });
+  const run = await runSample({ store, space, model, onDone: (c) => console.log(LABEL[c.verdict.answer], c.listing.title, "|", c.verdict.recallId ?? "", c.verdict.rule, c.verdict.limit ? `| limit: "${c.verdict.limit}"` : "", c.verdict.dispute ? `| EXAMINER: ${c.verdict.dispute.examiner} DOUBTER: ${c.verdict.dispute.doubter}` : "", ...c.steps.flatMap((s) => s.looked ?? []).map((k) => `| looked: ${k.asked}`)) });
   console.log(`${run.checked.length} checked, ${run.tookDown.length} taken down, still there after re-reading: ${run.stillThere.length}. ${calls} model calls, $${usd.toFixed(4)}, ${((Date.now() - start) / 1000).toFixed(1)} s`);
-  if (process.env.SAVE) { const { recalls } = recallBook(); writeFileSync("runs/sample.json", JSON.stringify({ ran: new Date().toISOString(), seconds: Math.round((Date.now() - start) / 100) / 10, calls, usd: Number(usd.toFixed(4)), checked: run.checked, recalls: recalls.filter((r) => run.checked.some((c) => c.verdict.recallId === r.id)) })); }
+  if (process.env.SAVE) writeFileSync("runs/sample.json", JSON.stringify({ ran: new Date().toISOString(), seconds: Math.round((Date.now() - start) / 100) / 10, calls, usd: Number(usd.toFixed(4)), checked: run.checked }));
 } else if (what === "list" && name) {
   const listings = readList(readFileSync(name, "utf8")), { finder, recalls } = recallBook();
   console.log(`${listings.length} listings read. Checking them against ${recalls.length} recalls.`);

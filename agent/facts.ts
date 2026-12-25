@@ -28,8 +28,16 @@ export function codeFacts(l: Listing, r: Recall, rarity: Rarity): Fact[] {
   return out;
 }
 
-/** Enough for code to object when the examiner passes a recall over: the product's own name or number, and one more fact. */
-export const codeNames = (l: Listing, r: Recall, rarity: Rarity): boolean => { const k = codeFacts(l, r, rarity).map((f) => f.kind); return k.length >= 2 && (k.includes("name") || k.includes("code")); };
+/** Words that say who it is for or how it runs, not what it is. */
+const VAGUE = new Set("baby infant toddler kid child children adult youth men women girl boy toy electric portable wireless cordless digital mini multi home indoor outdoor classic original brand combination system accessory replacement style series model".split(" "));
+/** Enough for code to object when the examiner passes a recall over: the same number, two facts, the product's proper name, or the same maker and the same kind of thing. */
+export function codeNames(l: Listing, r: Recall, rarity: Rarity): boolean {
+  const facts = codeFacts(l, r, rarity), kinds = facts.map((f) => f.kind); if (kinds.length >= 2 || kinds.includes("code")) return true;
+  const own = facts.find((f) => f.kind === "name"); if (own && rarity.isProperName(own.listing_words.split(" "))) return true;
+  const brand = facts.find((f) => f.kind === "brand"); if (!brand) return false;
+  const maker = new Set(inOrder(brand.listing_words)), theirs = new Set(inOrder(r.name));
+  return inOrder(l.title).some((w) => w.length > 2 && !/\d/.test(w) && !maker.has(w) && !STOP.has(w) && !VAGUE.has(w) && theirs.has(w));
+}
 
 const ownCode = (c: string, rarity: Rarity) => c.length >= 4 && c.length <= 30 && /\d/.test(c) && (/[a-z]/.test(c) || c.length >= 6) && !SIZE.test(c) && rarity.recallsWith(c) <= OWN_NAME;
 const SIZE = /^(?:(?:19|20)\d\d|\d+(?:inch|in|mm|cm|ml|oz|lb|mg|volt|watt|mah|w|v|piece|pc|ft|qt|quart|cup|pack))s?$/;

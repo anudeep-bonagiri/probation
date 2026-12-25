@@ -22,9 +22,7 @@ export interface Options {
   /** Turns are counted per round, so a listing that failed three times today gets three new turns tomorrow. */
   round?: string;
   atOnce?: number; turns?: number; turnMs?: number; backoffMs?: number;
-  /** Asked before every paid call. Throwing GiveUp here is how a spending cap stops a run. */
-  mayAsk?: (role: string) => Promise<void> | void;
-  onEvent?: (e: Event) => void; onDone?: (c: Checked) => void;
+  onEvent?: (e: Event) => void; onDone?: (c: Checked) => Promise<void> | void;
   hide?: ReadonlySet<string>;
 }
 
@@ -32,14 +30,14 @@ const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 export const itemKey = (id: string): string => (/^[A-Za-z0-9_-]{1,60}$/.test(id) ? id : hash(id));
 
 export class Runner {
-  private readonly o: Required<Omit<Options, "onEvent" | "onDone" | "mayAsk" | "hide">> & Options;
+  private readonly o: Required<Omit<Options, "onEvent" | "onDone" | "hide">> & Options;
   private readonly worker = randomUUID();
   constructor(o: Options) { this.o = { round: new Date().toISOString().slice(0, 10), atOnce: 6, turns: 3, turnMs: 60_000, backoffMs: 1500, ...o }; }
 
   async run(listings: Listing[]): Promise<Checked[]> {
     const out: Checked[] = new Array(listings.length); let next = 0;
     await Promise.all(Array.from({ length: Math.min(this.o.atOnce, listings.length) }, async () => {
-      while (next < listings.length) { const i = next++; out[i] = await this.check(listings[i]); this.o.onDone?.(out[i]); }
+      while (next < listings.length) { const i = next++; out[i] = await this.check(listings[i]); await this.o.onDone?.(out[i]); }
     }));
     return out;
   }
@@ -91,7 +89,6 @@ export class Runner {
         continue;
       }
       try {
-        await this.o.mayAsk?.(a.role);
         const said: Said<T> = await this.o.model<T>(a);
         await store.create(name, { value: said.data, at: new Date().toISOString(), model: said.model, ms: said.ms, usd: said.usd, tokensIn: said.tokensIn, tokensOut: said.tokensOut, turn, used: said.used } satisfies Saved<T>);
         log({ step, reused: false, turn, ms: said.ms, usd: said.usd, note: said.model, looked: said.used });

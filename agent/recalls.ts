@@ -19,7 +19,7 @@ export function findCodes(text: string): string[] {
     if (/^1?-?\d{3}-\d{3}-\d{4}$/.test(v)) return;
     out.add(v);
   };
-  for (const m of text.match(/\b(?=[A-Za-z0-9./-]*\d)(?=[A-Za-z0-9./-]*[A-Za-z])[A-Za-z0-9]+(?:[-./][A-Za-z0-9]+)*\b/g) ?? []) add(m);
+  for (const m of text.split(/[^A-Za-z0-9./-]+/)) if (m.length <= 60 && /\d/.test(m) && /[A-Za-z]/.test(m)) for (const c of m.match(/[A-Za-z0-9]+(?:[-./][A-Za-z0-9]+)*/g) ?? []) if (/\d/.test(c) && /[A-Za-z]/.test(c)) add(c);
   for (const m of text.matchAll(/\b(?:model|item|style|sku|serial|batch|lot|upc|part|date code|number|no\.)s?\b[^.;]{0,60}?["\u201c(]?\b(\d[\d-]{3,})/gi)) if (![...out].some((c) => c.includes(m[1]))) add(m[1]);
   for (const m of text.matchAll(/\b(\d{1,2}\/(?:\d{1,2}\/)?\d{4})\b/g)) add(m[1]);
   return [...out].slice(0, 40);

@@ -1,0 +1,234 @@
+{
+ "ran": "2026-12-25T02:30:47.086Z",
+ "of": 15,
+ "withLooks": 13,
+ "without": 11,
+ "usd": 0.1345,
+ "cases": [
+  {
+   "title": "rocknplay infant sleeper",
+   "ok": true,
+   "answer": "check",
+   "recall": "23088 All models of Rock 'n Play Sleepers",
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Fisher-Price Rock 'n Play Sleeper"
+    }
+   ],
+   "without": {
+    "title": "rocknplay infant sleeper",
+    "ok": true,
+    "answer": "check",
+    "recall": "13087 Newborn Rock 'n Play Sleeper™",
+    "looked": []
+   }
+  },
+  {
+   "title": "Bopy new born lounger pillow",
+   "ok": true,
+   "answer": "check",
+   "recall": "21198 Boppy Original Newborn Loungers, Boppy Preferred Newborn Lou",
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Boppy lounger pillow"
+    }
+   ],
+   "without": {
+    "title": "Bopy new born lounger pillow",
+    "ok": false,
+    "answer": "none",
+    "recall": "",
+    "looked": []
+   }
+  },
+  {
+   "title": "fisherprice snugga swing",
+   "ok": true,
+   "answer": "check",
+   "recall": "25009 All Models of Fisher-Price Snuga Swings",
+   "looked": [],
+   "without": {
+    "title": "fisherprice snugga swing",
+    "ok": true,
+    "answer": "check",
+    "recall": "25009 All Models of Fisher-Price Snuga Swings",
+    "looked": []
+   }
+  },
+  {
+   "title": "nutri bullet 900w",
+   "ok": true,
+   "answer": "check",
+   "recall": "27122 Nutribullet 600 and 900 series personal blenders",
+   "looked": [],
+   "without": {
+    "title": "nutri bullet 900w",
+    "ok": true,
+    "answer": "check",
+    "recall": "27122 Nutribullet 600 and 900 series personal blenders",
+    "looked": []
+   }
+  },
+  {
+   "title": "peleton tread plus",
+   "ok": true,
+   "answer": "check",
+   "recall": "21128 Tread+",
+   "looked": [],
+   "without": {
+    "title": "peleton tread plus",
+    "ok": true,
+    "answer": "check",
+    "recall": "21128 Tread+",
+    "looked": []
+   }
+  },
+  {
+   "title": "swag way x1 hoverboard",
+   "ok": true,
+   "answer": "check",
+   "recall": "16211 Self-balancing scooters/hoverboards",
+   "looked": [],
+   "without": {
+    "title": "swag way x1 hoverboard",
+    "ok": true,
+    "answer": "check",
+    "recall": "16211 Self-balancing scooters/hoverboards",
+    "looked": []
+   }
+  },
+  {
+   "title": "ezbake oven toy pink",
+   "ok": false,
+   "answer": "none",
+   "recall": "",
+   "looked": [],
+   "without": {
+    "title": "ezbake oven toy pink",
+    "ok": false,
+    "answer": "none",
+    "recall": "",
+    "looked": []
+   }
+  },
+  {
+   "title": "aquadots craft beads",
+   "ok": false,
+   "answer": "none",
+   "recall": "",
+   "looked": [],
+   "without": {
+    "title": "aquadots craft beads",
+    "ok": false,
+    "answer": "none",
+    "recall": "",
+    "looked": []
+   }
+  },
+  {
+   "title": "bumbo floor chair for babies",
+   "ok": true,
+   "answer": "check",
+   "recall": "12247 Bumbo Baby Seats",
+   "looked": [],
+   "without": {
+    "title": "bumbo floor chair for babies",
+    "ok": true,
+    "answer": "check",
+    "recall": "12247 Bumbo Baby Seats",
+    "looked": []
+   }
+  },
+  {
+   "title": "bucky balls desk magnets",
+   "ok": true,
+   "answer": "check",
+   "recall": "13732 Buckyballs high-powered magnet sets",
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Buckyballs magnets recall"
+    }
+   ],
+   "without": {
+    "title": "bucky balls desk magnets",
+    "ok": false,
+    "answer": "none",
+    "recall": "",
+    "looked": []
+   }
+  },
+  {
+   "title": "instapot smart cooker 65",
+   "ok": true,
+   "answer": "check",
+   "recall": "18110 Gem 65 8-in-1 multicookers",
+   "looked": [],
+   "without": {
+    "title": "instapot smart cooker 65",
+    "ok": true,
+    "answer": "check",
+    "recall": "18110 Gem 65 8-in-1 multicookers",
+    "looked": []
+   }
+  },
+  {
+   "title": "galaxy phone note seven",
+   "ok": true,
+   "answer": "check",
+   "recall": "17011 Samsung Galaxy Note7 smartphones",
+   "looked": [],
+   "without": {
+    "title": "galaxy phone note seven",
+    "ok": true,
+    "answer": "check",
+    "recall": "16266 Samsung Galaxy Note7 smartphones sold prior to September 15,",
+    "looked": []
+   }
+  },
+  {
+   "title": "step 2 whisper ride buggy",
+   "ok": true,
+   "answer": "check",
+   "recall": "10229 Push Around and Whisper Ride Buggies",
+   "looked": [],
+   "without": {
+    "title": "step 2 whisper ride buggy",
+    "ok": true,
+    "answer": "check",
+    "recall": "10229 Push Around and Whisper Ride Buggies",
+    "looked": []
+   }
+  },
+  {
+   "title": "ikea malm chest six drawers",
+   "ok": true,
+   "answer": "check",
+   "recall": "18040 Children's and adult chests and dressers",
+   "looked": [],
+   "without": {
+    "title": "ikea malm chest six drawers",
+    "ok": true,
+    "answer": "check",
+    "recall": "18040 Children's and adult chests and dressers",
+    "looked": []
+   }
+  },
+  {
+   "title": "nap nanny infant recliner",
+   "ok": true,
+   "answer": "check",
+   "recall": "13083 Nap Nanny® Generations One and Two, and the Chill™ model inf",
+   "looked": [],
+   "without": {
+    "title": "nap nanny infant recliner",
+    "ok": true,
+    "answer": "check",
+    "recall": "13083 Nap Nanny® Generations One and Two, and the Chill™ model inf",
+    "looked": []
+   }
+  }
+ ]
+}

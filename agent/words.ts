@@ -45,9 +45,10 @@ export class Rarity {
   private readonly posts = new Map<string, number[]>();
   private readonly starts = new Map<string, number>();
   private readonly texts: string[];
+  private readonly recalls: Recall[];
   readonly size: number;
   constructor(recalls: Recall[]) {
-    this.size = recalls.length;
+    this.size = recalls.length; this.recalls = recalls;
     this.texts = recalls.map((r, i) => {
       const all = `${r.name} . ${r.title} . ${r.text}`, order = inOrder(all);
       for (const w of new Set(words(all))) this.count.set(w, (this.count.get(w) ?? 0) + 1);
@@ -58,9 +59,19 @@ export class Rarity {
   }
   recallsWith(w: string): number { return this.count.get(w) ?? 0; }
   /** The same for a phrase such as "rock n play", whose words alone are common. Only the texts holding its rarest word are read. */
-  recallsSaying(phrase: string[]): number {
-    const lists = phrase.map((w) => this.posts.get(w)); if (!phrase.length || lists.some((l) => !l)) return 0;
-    const p = ` ${phrase.join(" ")} `; return lists.sort((a, b) => a!.length - b!.length)[0]!.reduce((n, i) => n + (this.texts[i].includes(p) ? 1 : 0), 0);
+  recallsSaying(phrase: string[]): number { return this.saying(phrase).length; }
+  private saying(phrase: string[]): number[] {
+    const lists = phrase.map((w) => this.posts.get(w)); if (!phrase.length || lists.some((l) => !l)) return [];
+    const p = ` ${phrase.join(" ")} `; return lists.sort((a, b) => a!.length - b!.length)[0]!.filter((i) => this.texts[i].includes(p));
+  }
+  /** A product's own name is written with capitals in the middle of a sentence ("the Rock 'n Play Sleeper") every time a notice uses it. "Rain boots" is not. */
+  isProperName(phrase: string[]): boolean {
+    let big = 0;
+    for (const i of this.saying(phrase)) for (const s of this.recalls[i].text.split(/(?<=[.!?])\s+/)) {
+      const raw = s.match(/[\p{L}\p{N}]+/gu) ?? [], low = raw.map((w) => inOrder(w)[0] ?? "");
+      for (let k = 1; k + phrase.length <= low.length; k++) if (phrase.every((w, j) => low[k + j] === w)) { if (phrase.every((w, j) => w.length < 2 || /^[\p{Lu}\p{N}]/u.test(raw[k + j]))) big++; else return false; }
+    }
+    return big > 0;
   }
   /** Makers' names open a notice ("Cipton Bike Helmets Recalled"). Everyday words mostly turn up in the middle of one. */
   opens(w: string): number { return (this.starts.get(w) ?? 0) / Math.max(1, this.posts.get(w)?.length ?? 0); }

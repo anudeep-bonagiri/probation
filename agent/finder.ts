@@ -13,6 +13,8 @@ export class Finder {
   private readonly docs: Doc[];
   private readonly mean: number;
   private readonly index = new Map<string, number[]>();
+  private readonly byCode = new Map<string, number[]>();
+  private readonly byBarcode = new Map<string, number[]>();
 
   private readonly ids: Map<string, Recall>;
   constructor(recalls: Recall[]) {
@@ -27,7 +29,8 @@ export class Finder {
       return { recall, tf, length: [...tf.values()].reduce((a, b) => a + b, 0), codes: new Set(recall.codes.map(code)), upcs: new Set(recall.upcs) };
     });
     this.mean = this.docs.reduce((a, d) => a + d.length, 0) / Math.max(1, this.docs.length);
-    this.docs.forEach((d, i) => { for (const w of d.tf.keys()) (this.index.get(w) ?? this.index.set(w, []).get(w)!).push(i); });
+    const put = (m: Map<string, number[]>, k: string, i: number) => { (m.get(k) ?? m.set(k, []).get(k)!).push(i); };
+    this.docs.forEach((d, i) => { for (const w of d.tf.keys()) put(this.index, w, i); for (const c of d.codes) put(this.byCode, c, i); for (const u of d.upcs) put(this.byBarcode, u, i); });
   }
 
   byId(id: string): Recall | undefined { return this.ids.get(id); }
@@ -43,10 +46,8 @@ export class Finder {
     }
     const mine = new Set([...l.codes, ...(`${l.title} ${l.text}`.match(/\b[A-Za-z0-9][A-Za-z0-9./-]{3,}\b/g) ?? [])].map(code).filter((c) => c.length >= 4 && /\d/.test(c)));
     const digits = new Set([...mine].filter((c) => /^\d{11,14}$/.test(c)));
-    this.docs.forEach((d, i) => {
-      for (const c of d.codes) if (mine.has(c)) score.set(i, (score.get(i) ?? 0) + 15);
-      for (const u of d.upcs) if (digits.has(u)) score.set(i, (score.get(i) ?? 0) + 100);
-    });
+    for (const c of mine) for (const i of this.byCode.get(c) ?? []) score.set(i, (score.get(i) ?? 0) + 15);
+    for (const u of digits) for (const i of this.byBarcode.get(u) ?? []) score.set(i, (score.get(i) ?? 0) + 100);
     return [...score].filter(([i]) => !hide.has(this.docs[i].recall.id)).sort((a, b) => b[1] - a[1] || a[0] - b[0]).slice(0, limit)
       .map(([i, s]) => {
         const d = this.docs[i];

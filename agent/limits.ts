@@ -1,42 +1,36 @@
-// Spending and abuse limits for the public page. Tickets are write-once records, so every server sees the same count.
+// The day's money. Everything here happens in one step with no waiting in between, so 200 calls at once cannot slip past together.
+// It counts what this one server spends. When the host runs several, each has its own purse: the ceiling over all of them is the
+// spend limit on the API key itself.
 import { createHmac, randomBytes } from "node:crypto";
-import { GiveUp } from "./model.ts";
-import type { Store } from "./store.ts";
+import { GiveUp, type Ask, type Model, type Said } from "./model.ts";
 
-export const LIMITS = {
-  /** Paid model calls in one day, all visitors together. At the measured price of $0.0016 a call that is about $1. */
-  callsPerDay: 600,
-  sampleRunsPerVisitor: 3, itemsPerVisitor: 8, listsPerVisitor: 3,
-};
+export interface PurseLimits { day: number; address: number; hold: number; tries?: number }
+/** Dollars. One check of the sample shop costs about ten cents. */
+export const MONEY: PurseLimits = { day: 1.5, address: 0.75, hold: 0.01, tries: 60 };
 
-const day = () => new Date().toISOString().slice(0, 10);
-const tag = () => randomBytes(5).toString("hex");
-const sum = (names: string[]) => names.reduce((a, n) => a + (Number(n.split("-")[0]) || 0), 0);
+export class Purse {
+  private readonly max: PurseLimits; private readonly salt = randomBytes(16);
+  private today = ""; private all = 0; private per = new Map<string, number>(); private tried = new Map<string, number>();
+  constructor(max: PurseLimits = MONEY) { this.max = max; }
 
-export class Limits {
-  private readonly store: Store; private readonly secret: string;
-  constructor(store: Store, secret: string) { this.store = store; this.secret = secret; }
-  /** Visitors are kept only as a keyed hash that changes every day. */
-  private hide(x: string) { return createHmac("sha256", this.secret).update(`${day()} ${x}`).digest("hex").slice(0, 20); }
+  private fresh() { const d = new Date().toISOString().slice(0, 10); if (d !== this.today) { this.today = d; this.all = 0; this.per.clear(); this.tried.clear(); } }
+  /** Addresses are kept only in memory, as a keyed hash. */
+  private who(address: string) { return createHmac("sha256", this.salt).update(address).digest("base64url").slice(0, 16); }
+  private add(who: string, usd: number) { this.all += usd; this.per.set(who, (this.per.get(who) ?? 0) + usd); }
 
-  /** Books paid calls ahead of the run that will make them. False when the day's calls are used up. */
-  async book(calls: number): Promise<boolean> {
-    const folder = `limits/${day()}/calls`, before = sum(await this.store.list(folder));
-    if (before + calls > LIMITS.callsPerDay) return false;
-    await this.store.create(`${folder}/${calls}-${tag()}`, { at: Date.now() });
-    return true;
+  spent(): number { this.fresh(); return this.all; }
+  room(address: string, usd: number): boolean { this.fresh(); return this.all + usd <= this.max.day + 1e-9 && (this.per.get(this.who(address)) ?? 0) + usd <= this.max.address + 1e-9; }
+  /** Counts a request before anything in it is read. */
+  tryOnce(address: string): boolean { this.fresh(); const w = this.who(address), n = (this.tried.get(w) ?? 0) + 1; this.tried.set(w, n); return n <= (this.max.tries ?? Infinity); }
+
+  /** A model whose every call first sets money aside, then pays what it really cost. */
+  pay(address: string, model: Model): Model {
+    return async <T>(ask: Ask): Promise<Said<T>> => {
+      if (!this.room(address, this.max.hold)) throw new GiveUp("today's money for live checks is used up");
+      const who = this.who(address), day = this.today; this.add(who, this.max.hold);
+      let cost = 0;
+      try { const said = await model<T>(ask); cost = said.usd; return said; }
+      finally { this.fresh(); if (day === this.today) this.add(who, cost - this.max.hold); }
+    };
   }
-  /** Counts one use of `what` by this visitor. False when they have had their share today. */
-  async visitor(ip: string, what: "sample" | "item" | "list", most: number): Promise<boolean> {
-    const folder = `limits/${day()}/${what}/${this.hide(ip)}`;
-    if ((await this.store.list(folder)).length >= most) return false;
-    await this.store.create(`${folder}/1-${tag()}`, {});
-    return true;
-  }
-}
-
-/** Stops a run at the number of calls it booked. */
-export function allowance(calls: number): (role: string) => void {
-  let left = calls;
-  return () => { if (left-- <= 0) throw new GiveUp("this run used all the model calls it was given"); };
 }

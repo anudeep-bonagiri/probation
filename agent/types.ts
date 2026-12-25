@@ -102,6 +102,8 @@ export interface Verdict {
   limit?: string;
   /** One plain sentence: which rule decided it. */
   rule: string;
-  /** Set when the two models, or a model and the code, did not agree. */
-  dispute?: { examiner: string; doubter: string };
+  /** The examiner's own sentence when it named no recall. */
+  said?: string;
+  /** Set when it was argued over. "models": one said the same product, the other a different one. "code": the examiner passed it over and code objected. */
+  dispute?: { between: "models" | "code"; examiner: string; doubter: string };
 }

@@ -6,9 +6,21 @@ export const MOST = 250;
 /** Said to the person as it is. */
 export class BadList extends Error {}
 
-const text = (html: unknown): string => String(html ?? "").replace(/<(script|style)[\s\S]*?<\/\1>/gi, " ").replace(/<[^>]*>/g, " ")
-  .replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/\s+/g, " ").trim();
-const str = (x: unknown, most: number): string => text(typeof x === "string" || typeof x === "number" ? x : "").slice(0, most);
+/** Takes the markup out in one pass from left to right, so the work grows with the length and nothing worse. */
+function noTags(s: string): string {
+  const low = s.toLowerCase(); let out = "", at = 0;
+  for (;;) {
+    const open = s.indexOf("<", at); if (open < 0) return out + s.slice(at);
+    out += s.slice(at, open) + " ";
+    const close = s.indexOf(">", open); if (close < 0) return out + s.slice(open).replaceAll("<", " ");
+    const block = /^<(script|style)\b/.exec(low.slice(open, open + 8))?.[1], end = block ? low.indexOf(`</${block}`, close) : -1;
+    if (block && end < 0) return out;
+    at = block ? Math.max(s.indexOf(">", end), end) + 1 : close + 1;
+  }
+}
+const text = (html: string): string => noTags(html).replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/\s+/g, " ").trim();
+/** The field is cut before anything is cleaned. Markup can take more room than words, so it gets four times the length. */
+const str = (x: unknown, most: number): string => text((typeof x === "string" || typeof x === "number" ? String(x) : "").slice(0, most * 4)).slice(0, most);
 
 /** One Shopify product as a listing. Missing or odd fields become empty strings, never a crash. */
 export function toListing(p: any): Listing | undefined {
@@ -65,7 +77,7 @@ export function readList(file: string): Listing[] {
     let j: any; try { j = JSON.parse(t); } catch { throw new BadList("That file could not be read."); }
     return toListings(Array.isArray(j) ? j : j.products);
   }
-  const [head, ...body] = rows(t), names = head.map((h) => h.trim().toLowerCase());
+  const [head = [], ...body] = rows(t), names = head.map((h) => h.trim().toLowerCase());
   const at = Object.fromEntries(Object.entries(COLUMN).map(([k, all]) => [k, names.findIndex((n) => all.includes(n))]));
   if (at.title < 0) throw new BadList("That file has no title column. Use the product export from your shop.");
   const products = new Map<string, any>(); let last = "";

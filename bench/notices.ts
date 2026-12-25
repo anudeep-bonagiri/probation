@@ -1,10 +1,10 @@
-// Turns saved pages from Canada's recall site into listing-like text. Usage: node bench/notices.ts <folder of saved pages>
+// Turns saved pages from Canada's recall site into listing-like text. Usage: node bench/notices.ts <folder of saved pages> <since> <until> <out.json>
 // The pages were read once each, two seconds apart. Contains information licensed under the Open Government Licence - Canada.
 import { createHash } from "node:crypto";
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { pullRecalls } from "../agent/recalls.ts";
 
-const folder = process.argv[2];
+const [folder, since = "2023-01-01", until = "2026-12-31", outFile = "bench/notices.json"] = process.argv.slice(2);
 const strip = (h: string) => h.replace(/<(script|style)[\s\S]*?<\/\1>/g, " ").replace(/<\/(p|li|td|th|tr|div|h\d)>/g, " \n").replace(/<[^>]*>/g, " ")
   .replace(/&nbsp;|&#160;/g, " ").replace(/&amp;/g, "&").replace(/&quot;|&ldquo;|&rdquo;/g, '"').replace(/&#0?39;|&rsquo;|&lsquo;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&[a-z]+;|&#\d+;/g, " ")
   .split("\n").map((s) => s.replace(/\s+/g, " ").trim()).filter(Boolean).join(". ").replace(/([.:;,])\.\s/g, "$1 ").trim();
@@ -18,7 +18,7 @@ const listingText = (s: string) => s.replace(/https?:\/\/\S+/g, " ")
   .split(/(?<=[.!?])\s+/).filter((x) => !/health canada|consumer product safety commission|cpsc|united states|sold in canada|hazard|injur/i.test(x)).join(" ")
   .replace(/\s+/g, " ").trim().slice(0, 1200);
 
-const { raw } = await pullRecalls("2023-01-01");
+const raw = (await pullRecalls(since)).raw.filter((r) => String(r.RecallDate).slice(0, 10) <= until);
 const byUrl = new Map<string, string[]>();
 for (const r of raw) for (const i of r.Inconjunctions ?? []) {
   // A few links in the feed have one address pasted inside another. The last one is the real one.
@@ -36,7 +36,7 @@ for (const [url, us] of byUrl) {
   if (!product || !text) { missing.push(url); continue; }
   out.push({ key, url, us: [...new Set(us)], product, brand, text });
 }
-writeFileSync("bench/notices.json", JSON.stringify({ source: "recalls-rappels.canada.ca, Open Government Licence - Canada", notices: out }, null, 1));
+writeFileSync(outFile, JSON.stringify({ source: "recalls-rappels.canada.ca, Open Government Licence - Canada", notices: out }, null, 1));
 const recalls = new Set([...byUrl.values()].flat());
 console.log(`${recalls.size} US recalls link to ${byUrl.size} Canadian notices. Usable text: ${out.length}. No page or no product text: ${missing.length}`);
 for (const u of missing) console.log("  left out:", u);

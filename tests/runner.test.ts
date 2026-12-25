@@ -60,7 +60,7 @@ test("a doubter that cannot be reached means check the label, never pull it", as
   assert.equal((await m.runner().check(items[0])).verdict.answer, "check");
 });
 test("a spending cap stops paid calls at once and is not retried", async () => {
-  let n = 0; const base = fakeModel(); const m = make((async (a: Ask) => { n++; return base(a); }) as Model, { atOnce: 1, mayAsk: () => { if (n >= 4) throw new GiveUp("the daily limit is reached"); } });
+  let n = 0; const base = fakeModel(); const m = make((async (a: Ask) => { if (n >= 4) throw new GiveUp("the daily limit is reached"); n++; return base(a); }) as Model, { atOnce: 1 });
   const out = await m.runner().run(items);
   assert.equal(n, 4); assert.ok(out.slice(3).every((c) => c.verdict.answer === "person" && /daily limit/.test(c.verdict.rule)));
 });

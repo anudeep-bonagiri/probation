@@ -419,17 +419,17 @@
   },
   {
    "id": 7017,
-   "title": "Wool picnic blanket",
-   "handle": "wool-picnic-blanket",
-   "vendor": "",
+   "title": "Little Giant Epic ladder",
+   "handle": "little-giant-epic-ladder",
+   "vendor": "Little Giant",
    "product_type": "",
-   "body_html": "<p>Plaid, waterproof back, carry strap.</p>",
+   "body_html": "<p>With Rapid Locks. Has the orange QC sticker on the rail above the lock.</p>",
    "published_at": "2026-12-04T10:00:00-06:00",
    "variants": [
     {
      "id": 9017,
      "title": "Default Title",
-     "price": "26.00",
+     "price": "95.00",
      "sku": ""
     }
    ],

@@ -1,16 +1,17 @@
 {
- "ran": "2026-12-25T01:41:36.187Z",
+ "note": "Run again on Dec 24, 2026 with every recall since 1973 and the new rule for no match. The allowed answers are the ones written before the first run.",
+ "ran": "2026-12-25T02:39:07.019Z",
  "ok": 24,
  "of": 24,
- "usd": 0.0516,
+ "usd": 0.0092,
  "cases": [
   {
    "why": "misspelled name",
    "title": "fisher price rock and play baby sleeper",
-   "answer": "check",
+   "answer": "pull",
    "recall": "23088",
    "good": true,
-   "rule": "Only one matching fact, and pulling an item takes two."
+   "rule": "Two separate facts match: brand and name."
   },
   {
    "why": "no apostrophe, no brand",
@@ -24,25 +25,25 @@
    "why": "only a spare part",
    "title": "Replacement pad for Fisher-Price Rock 'n Play",
    "answer": "none",
-   "recall": "",
+   "recall": "13087",
    "good": true,
-   "rule": "Nothing in the recalls is about this product."
+   "rule": "The doubter proved a different part."
   },
   {
    "why": "model outside the recall",
    "title": "Ninja Foodi pressure cooker OP401",
    "answer": "none",
-   "recall": "",
+   "recall": "25247",
    "good": true,
-   "rule": "Nothing in the recalls is about this product."
+   "rule": "The doubter proved a different model."
   },
   {
    "why": "date code outside the recall",
    "title": "Kidsview infant bouncer",
    "answer": "none",
-   "recall": "27092",
+   "recall": "",
    "good": true,
-   "rule": "The doubter found a different version."
+   "rule": "No recall was named for this item."
   },
   {
    "why": "date code inside the recall",
@@ -58,7 +59,7 @@
    "answer": "none",
    "recall": "27067",
    "good": true,
-   "rule": "The doubter found a different version."
+   "rule": "The doubter proved a different version."
   },
   {
    "why": "barcode only",
@@ -90,7 +91,7 @@
    "answer": "none",
    "recall": "",
    "good": true,
-   "rule": "Nothing in the recalls is about this product."
+   "rule": "No recall was named for this item."
   },
   {
    "why": "same brand, other product",
@@ -98,7 +99,7 @@
    "answer": "none",
    "recall": "",
    "good": true,
-   "rule": "Nothing in the recalls is about this product."
+   "rule": "No recall was named for this item."
   },
   {
    "why": "same kind, other brand",
@@ -106,7 +107,7 @@
    "answer": "none",
    "recall": "",
    "good": true,
-   "rule": "Nothing in the recalls is about this product."
+   "rule": "No recall was named for this item."
   },
   {
    "why": "works with a recalled product",
@@ -114,7 +115,7 @@
    "answer": "none",
    "recall": "",
    "good": true,
-   "rule": "Nothing in the recalls is about this product."
+   "rule": "No recall was named for this item."
   },
   {
    "why": "a different Stanley mug",
@@ -122,7 +123,7 @@
    "answer": "none",
    "recall": "",
    "good": true,
-   "rule": "Nothing in the recalls is about this product."
+   "rule": "No recall was named for this item."
   },
   {
    "why": "a box of many things",
@@ -144,9 +145,9 @@
    "why": "nothing but a brand",
    "title": "IKEA mirror",
    "answer": "none",
-   "recall": "",
+   "recall": "23159",
    "good": true,
-   "rule": "Nothing in the recalls is about this product."
+   "rule": "The doubter proved a different product."
   },
   {
    "why": "right mirror, few words",
@@ -154,7 +155,7 @@
    "answer": "check",
    "recall": "24024",
    "good": true,
-   "rule": "Only one matching fact, and pulling an item takes two."
+   "rule": "The doubter could not rule out another version."
   },
   {
    "why": "capital letters and noise",
@@ -170,7 +171,7 @@
    "answer": "none",
    "recall": "",
    "good": true,
-   "rule": "Nothing in the recalls is about this product."
+   "rule": "No recall was named for this item."
   },
   {
    "why": "a year that looks like a model",
@@ -178,7 +179,7 @@
    "answer": "none",
    "recall": "",
    "good": true,
-   "rule": "Nothing in the recalls is about this product."
+   "rule": "No recall was named for this item."
   },
   {
    "why": "a very long listing with the item at the end",
@@ -186,15 +187,15 @@
    "answer": "none",
    "recall": "",
    "good": true,
-   "rule": "Nothing in the recalls is about this product."
+   "rule": "No recall was named for this item."
   },
   {
    "why": "older model of a recalled brand",
    "title": "Coleman 413G two burner camp stove",
    "answer": "none",
-   "recall": "",
+   "recall": "27125",
    "good": true,
-   "rule": "Nothing in the recalls is about this product."
+   "rule": "The doubter proved a different model."
   }
  ]
 }

@@ -1,10 +1,11 @@
 "use client";
 import { useState, type FormEvent } from "react";
+import type { Book } from "./board.tsx";
 import { Dialog, Sheet } from "./sheet.tsx";
 import type { Shown } from "./shown.ts";
 
 /** Check one typed item, or the file a shop owner exports from their own shop. Only shown when live checks are on. */
-export function Other({ onClose }: { onClose: () => void }) {
+export function Other({ book, onClose }: { book: Book; onClose: () => void }) {
   const [what, setWhat] = useState<"item" | "list">("item"), [busy, setBusy] = useState(false), [why, setWhy] = useState(""), [open, setOpen] = useState<Shown>();
   const [shop, setShop] = useState<{ read: number; looked: number; notLooked: number; items: Shown[] }>();
   const send = async (e: FormEvent<HTMLFormElement>) => {
@@ -32,10 +33,10 @@ export function Other({ onClose }: { onClose: () => void }) {
       </form>
       <div aria-live="polite">
         {why && <p className="why">{why}</p>}
-        {shop && <><p className="why">{shop.items.length ? `${shop.items.length} of ${shop.read} look like a recalled product. Check the label.` : `Read ${shop.read} listings. None looks like a recalled product.`}{shop.notLooked > 0 && ` ${shop.notLooked} weaker matches were not looked at.`}</p>
+        {shop && <><p className="why">{shop.items.length ? `${shop.items.length} of ${shop.read} look like a recalled product. Check the label.` : `Read ${shop.read} listings. None looks like one of the ${book.total.toLocaleString("en-US")} US recalls on file, from ${book.from.slice(0, 4)} on.`}{shop.notLooked > 0 && ` ${shop.notLooked} weaker matches were not looked at.`}</p>
           <ul className="found">{shop.items.map((x) => <li key={x.id}><button onClick={() => setOpen(x)}>{x.title}</button></li>)}</ul></>}
       </div>
     </Dialog>
-    {open && <Sheet item={open} from={what === "item" ? "What you typed" : "The listing"} onClose={() => setOpen(undefined)} />}
+    {open && <Sheet item={open} book={book} from={what === "item" ? "What you typed" : "The listing"} onClose={() => setOpen(undefined)} />}
   </>;
 }
