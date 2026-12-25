@@ -4,7 +4,7 @@
   "from": "1973-06-08",
   "to": "2026-12-17",
   "usableBarcode": 428,
-  "someUnitsOnly": 3842
+  "someUnitsOnly": 3841
  },
  "first": {
   "agent": {
@@ -68,7 +68,7 @@
    "pull": 15
   },
   "ownSearchNoModel": {
-   "cutoff": 141.6,
+   "cutoff": 141.1,
    "found": 46,
    "falseAlarms": 2
   },

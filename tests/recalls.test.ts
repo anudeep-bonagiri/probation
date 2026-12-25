@@ -10,7 +10,7 @@ test("a recall of every unit is not mistaken for one", () => {
   for (const s of ["All Rock 'n Play Sleepers are included in this recall.", "The bunk beds are made from cherry wood.", "Made in Brazil is printed on a label.", "The model number and serial number are printed on the bottom.", "Model CPSK300CC is printed on a label on the inside of the helmet."]) assert.equal(some(s), false, s);
 });
 test("codes a person can look for are kept, sizes and years are not", () => {
-  assert.deepEqual(findCodes("model number BHC-001 or DR-HSH015, 15.7 inches, 30-inch, 125mg, sold in 2024, call 800-555-0100, serial LDW202103, made 03/2021"), ["BHC-001", "DR-HSH015", "LDW202103", "03/2021"]);
+  assert.deepEqual(findCodes("model number BHC-001 or DR-HSH015, 15.7 inches, 30-inch, 125mg, sold in 2024, call 800-555-0100 or number 638-2772, serial LDW202103, made 03/2021"), ["BHC-001", "DR-HSH015", "LDW202103", "03/2021"]);
 });
 test("a notice that says it covers all of them is taken at its word", () => {
   const all = (Description: string, Name = "x") => parseRecall({ RecallNumber: "1", RecallDate: "2026-01-01", Title: "", Products: [{ Name }], Description }).saysAll;
@@ -32,4 +32,9 @@ test("limits written as ids, serial tables or dates are never read as every unit
 test("the limit itself is kept, word for word", () => {
   const r = parseRecall({ RecallNumber: "1", RecallDate: "2026-01-01", Title: "", Products: [{ Name: "x" }], Description: "This recall involves all sizes of LETTAN flat mirrors. The mirrors are frameless. LETTAN mirrors affected by this recall for repair now include: all LETTAN mirrors with a date stamp before and including 2105 (YYWW). The date stamp is located on the back of the mirror." });
   assert.deepEqual(r.limits, ["LETTAN mirrors affected by this recall for repair now include: all LETTAN mirrors with a date stamp before and including 2105 (YYWW)."]);
+});
+test("the press letterhead on old notices is left out", () => {
+  const r = parseRecall({ RecallNumber: "98046", RecallDate: "1997-12-17", Title: "", Products: [{ Name: "x" }], Description: "Ceiling Fans Recalled by Acme NEWS from CPSC U.S. Consumer Product Safety Commission Office of Information and Public Affairs Washington, DC 20207 Note: Telephone number change FOR IMMEDIATE RELEASE Originally issued December 17, 1997, Revised February 4, 2005 Release # 98-046 Company Phone Number: (888) 336-6151 CPSC Consumer Hotline: (800) 638-2772 CPSC Media Contact: Mark Ross, (301) 504-7076 CPSC, Acme Announce Recall WASHINGTON, D.C. - Acme is recalling fans, model QT-80." });
+  assert.equal(r.text, "Acme is recalling fans, model QT-80."); assert.deepEqual(r.codes, ["QT-80"]);
+  assert.equal(parseRecall({ RecallNumber: "1", RecallDate: "2026-01-01", Title: "", Products: [{ Name: "x" }], Description: "This recall involves fans sold in Washington, D.C. - and online." }).text, "This recall involves fans sold in Washington, D.C. - and online.");
 });

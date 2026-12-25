@@ -16,7 +16,7 @@ export function findCodes(text: string): string[] {
     if (v.length < 4 || v.length > 30 || !/\d/.test(v)) return;
     if (/^(19|20)\d\d$/.test(v) || /^\d+[\d.,]*(-?(inch|inches|in|mm|cm|ml|oz|lb|lbs|mg|volt|v|w|watt|piece|pc|pcs|ft|foot|feet|gallon|quart|year|month|day|drawer|speed|person|mah|psi|btu))s?$/i.test(v)) return;
     if (/^\d{1,3}(,\d{3})+$/.test(v) || /^\d-?(in|pack|way|tier|piece)-?\d?$/i.test(v)) return;
-    if (/^1?-?\d{3}-\d{3}-\d{4}$/.test(v)) return;
+    if (/^(?:1-)?(?:\d{3}-)?\d{3}-\d{4}$/.test(v)) return;
     out.add(v);
   };
   for (const m of text.split(/[^A-Za-z0-9./-]+/)) if (m.length <= 60 && /\d/.test(m) && /[A-Za-z]/.test(m)) for (const c of m.match(/[A-Za-z0-9]+(?:[-./][A-Za-z0-9]+)*/g) ?? []) if (/\d/.test(c) && /[A-Za-z]/.test(c)) add(c);
@@ -52,8 +52,15 @@ function productName(raw: any): string {
   return (names || clean(raw.Title).replace(/^.*?\b(?:recalls?|recall of|recalled)\b:?\s*/i, "") || clean(raw.Title)).slice(0, 300);
 }
 
+/** Notices from before about 2006 are press releases. Their letterhead, dates and phone numbers end at the dateline "WASHINGTON, D.C. -". */
+function body(description: string): string {
+  if (!/NEWS from CPSC|FOR IMMEDIATE RELEASE/i.test(description.slice(0, 900))) return description;
+  const line = /\bWASHINGTON, ?D\.? ?C\.?\s*[-\u2013\u2014]+\s*/.exec(description), head = /Release #:?\s*\S+\s*/.exec(description), cut = line && line.index < 1800 ? line : head;
+  return cut ? description.slice(cut.index + cut[0].length) : description;
+}
+
 export function parseRecall(raw: any): Recall {
-  const text = clean(raw.Description), some = SOME.some((re) => re.test(text));
+  const text = body(clean(raw.Description)), some = SOME.some((re) => re.test(text));
   const sale = clean((raw.Retailers ?? []).map((r: any) => r.Name).join(" "));
   const img = (raw.Images ?? [])[0];
   return {

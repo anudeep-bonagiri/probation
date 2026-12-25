@@ -10,7 +10,7 @@ Live: https://anudeepb.tech/hackathon/zyrelyx. The sample shop there is made up.
 
 ## Why not just scan barcodes?
 
-Of 10,142 recalls, 428 have a usable barcode in the government feed. By my count of the wording, 3,842 cover only some batches, dates, serial numbers or versions. So the honest answer is often "look for this on the label".
+Of 10,142 recalls, 428 have a usable barcode in the government feed. By my count of the wording, 3,841 cover only some batches, dates, serial numbers or versions. So the honest answer is often "look for this on the label".
 
 The feed also files a children's foam roller's barcode (021196051706) under a leaf blower recall. A barcode match alone would accuse the wrong product.
 
@@ -100,7 +100,7 @@ Shopify apps already match a shop's catalog to recalls every day. [Recall Watch]
 
 ```
 npm install
-npm test                                  # 45 tests, no keys needed; one kills a run halfway and resumes it
+npm test                                  # 46 tests, no keys needed; one kills a run halfway and resumes it
 npm run dev                               # the page; without a key it plays a saved run
 ```
 

@@ -15,4 +15,4 @@ Run once, 2026-12-24, by the rules in `bench/NEW.md`. Every case is in `bench/re
 
 **"Pull it"** was the answer 15 times. Claude read all 15 beside both agencies' texts: none has a limit on units in either text, and one (Hanna Andersson) has an empty-looking "Date Code" column in the Canadian one.
 
-**After this run** one bug was fixed: when a listing had no brand field and its title was exactly the product's name, code saw one fact where there were two. The fix can turn "check" into "pull it" and can call the doubter more often. The table is from before it.
+**After this run** one bug was fixed: when a listing had no brand field and its title was exactly the product's name, code saw one fact where there were two. The fix can turn "check" into "pull it" and can call the doubter more often. The reader also stopped keeping the press letterhead and phone numbers of old notices. The table is from before both.
