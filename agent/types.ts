@@ -20,6 +20,8 @@ export interface Recall {
   colors: string[];
   /** True when the text limits the recall to some batches, dates, serials or versions. */
   someUnitsOnly: boolean;
+  /** True when the notice says in words that it covers all of them, and nothing in it limits that. */
+  saysAll: boolean;
   photo?: string;
   photoCaption?: string;
 }

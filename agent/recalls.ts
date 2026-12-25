@@ -30,12 +30,15 @@ const SOME = [
   /\b(?:manufactur|produc|assembl|made|built)\w* (?:dates?\b|(?:between|from|in|on|before|after|prior to|during)(?: the)?(?: \w+ of)? (?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec|spring|summer|fall|winter|\d))/i,
   /\bserial (?:numbers?|nos?\.?)[^.]{0,90}\b(?:rang\w*|between|from|begin\w*|start\w*|within|through|thru|ending)\b|\bserial number\(?s?\)?(?: or)? range|\bserial (?:break|prefix|code|suffix|range)|\bdates? rang(?:e|ing)\b|\bmodel and serial numbers? (?:within|in|are|listed)/i,
   /\b(?:first|last) (?:\w+ )?(?:digits|numbers|characters)\b[^.]{0,80}\b(?:serial|code|number)/i,
-  /\bonly\b[^.]{0,120}\b(?:included|affected|subject|recalled|involved|part of)\b|\b(?:sold|included|involved) only\b|\b(?:not|n't) (?:apply|included|affected|part of|subject|involved)\b/i,
+  /\bonly\b[^.]{0,120}\b(?:included|affected|subject|recalled|involved)\b|\b(?:sold|included|involved) only\b|\b(?:not|n't) (?:apply|included|affected|subject|involved|part of (?:this|the) recall)\b/i,
   /\bcodes? ["\u201c]?[\w/-]*\d[\w/-]*["\u201d]? (?:to|through|thru|and later|or later|or earlier)\b|\b(?:purchased|sold) (?:before|after|prior to|between)\b/i,
 ];
 
+/** The notice itself says it covers all of them: "All Rock 'n Play Sleepers are included", "This recall involves all Ninja Foodi OP300". */
+const ALL = /\binvolves all\b|\ball\b[^.]{0,80}\bare (?:included|recalled|affected)\b|^all models\b/i;
+
 export function parseRecall(raw: any): Recall {
-  const text = clean(raw.Description);
+  const text = clean(raw.Description), some = SOME.some((re) => re.test(text));
   const sale = clean((raw.Retailers ?? []).map((r: any) => r.Name).join(" "));
   const img = (raw.Images ?? [])[0];
   return {
@@ -52,7 +55,8 @@ export function parseRecall(raw: any): Recall {
     codes: findCodes(text),
     upcs: (raw.ProductUPCs ?? []).map((u: any) => clean(u.UPC).replace(/\D/g, "")).filter((u: string) => u.length >= 11),
     colors: COLORS.filter((c) => new RegExp(`\\b${c}\\b`, "i").test(text)),
-    someUnitsOnly: SOME.some((re) => re.test(text)),
+    someUnitsOnly: some,
+    saysAll: !some && (ALL.test(text) || ALL.test(clean(raw.Products?.[0]?.Name))),
     photo: img ? clean(img.URL) : undefined,
     photoCaption: img ? clean(img.Caption) : undefined,
   };

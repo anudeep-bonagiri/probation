@@ -82,8 +82,8 @@ export function decide(l: Listing, r: Recall | undefined, seen: Examined | undef
   if (!doubted) return check("The second look did not finish.");
   if (strong.length < 2) return check("Only one matching fact, and pulling an item takes two.");
   if (doubted.same_product !== "yes") return check(differences.length ? `The doubter found a different ${differences[0].kind}.` : "The doubter could not rule out another version.");
-  // "Only some models" is settled when the model number itself matches. "Only some batches" never is.
-  const model = facts.some((f) => f.kind === "code");
-  if (r.someUnitsOnly || (seen.covers === "some_units" && !model)) return check("The recall covers only some units.");
+  // The notice's own words outrank the examiner. "Only some models" is settled when the model number matches. "Only some batches" never is.
+  const settled = r.saysAll || facts.some((f) => f.kind === "code");
+  if (r.someUnitsOnly || (seen.covers === "some_units" && !settled)) return check("The recall covers only some units.");
   return { ...base, answer: "pull", lookFor, rule: `Two separate facts match: ${strong.map((f) => f.kind).join(" and ")}.` };
 }

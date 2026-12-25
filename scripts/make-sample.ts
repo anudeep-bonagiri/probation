@@ -22,7 +22,7 @@ const rows: Row[] = [
   ["Papablic bedside sleeper", "Papablic", "85.00", "2026-12-21", "Gray, stars and moon print inside. Tag under the mattress pad reads PAPA03001AI."],
   ["Wool picnic blanket", "", "26.00", "2026-12-04", "Plaid, waterproof back, carry strap."],
   ["Stanley classic vacuum bottle, 1.1 quart", "Stanley", "20.00", "2026-12-10", "Hammered green, cup lid, holds heat well."],
-  ["DREO ceramic space heater with remote", "DREO", "45.00", "2026-12-22", "Black tower, model DR-HSH015. Works on both settings."],
+  ["DREO ceramic space heater with remote", "DREO", "45.00", "2026-12-22", "Black, with the remote. Label reads DR-HSH015."],
   ["Bar stool, oak", "", "40.00", "2026-11-26", "30 inch seat height. Solid, one scuff."],
   ["Bissell Steam Shot handheld steamer", "Bissell", "16.00", "2026-12-16", "With two brushes and a measuring cup."],
   ["Fisher-Price stacking rings", "Fisher-Price", "5.00", "2026-12-06", "The classic five rings on a rocking base. All rings here."],

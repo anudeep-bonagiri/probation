@@ -12,3 +12,11 @@ test("a recall of every unit is not mistaken for one", () => {
 test("codes a person can look for are kept, sizes and years are not", () => {
   assert.deepEqual(findCodes("model number BHC-001 or DR-HSH015, 15.7 inches, 30-inch, 125mg, sold in 2024, call 800-555-0100, serial LDW202103, made 03/2021"), ["BHC-001", "DR-HSH015", "LDW202103", "03/2021"]);
 });
+test("a notice that says it covers all of them is taken at its word", () => {
+  const all = (Description: string, Name = "x") => parseRecall({ RecallNumber: "1", RecallDate: "2026-01-01", Title: "", Products: [{ Name }], Description }).saysAll;
+  assert.equal(all("All Rock 'n Play Sleepers are included in this recall."), true);
+  assert.equal(all("This recall involves all Ninja Foodi OP300 Series cookers. An additional code is not part of that model designation."), true);
+  assert.equal(all("The swing has two seat positions.", "All models of Snuga Swings"), true);
+  assert.equal(all("This recall involves all sizes of the mattress manufactured prior to October 2023."), false);
+  assert.equal(all("This recall involves a gray chair."), false);
+});
