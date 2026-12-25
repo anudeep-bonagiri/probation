@@ -38,7 +38,7 @@ export function Board({ listings, recalls, live, hero }: { listings: Tag[]; reca
         const s = await res.json(); if (s.t !== "saved") throw new Error();
         setItems({});
         for (const x of s.items as Shown[]) { setBusy((b) => ({ ...b, [x.id]: true })); await wait(140); setItems((i) => ({ ...i, [x.id]: x })); }
-        setEnd({ tookDown: s.items.filter((x: Shown) => x.answer === "pull").length, stillThere: 0, calls: 0, seconds: s.seconds, saved: date(s.ran) }); finished = true; keep({}); setPhase("done"); return;
+        setEnd({ tookDown: s.items.filter((x: Shown) => x.answer === "pull").length, stillThere: 0, calls: 0, seconds: s.seconds, saved: new Date(s.ran).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" }) }); finished = true; keep({}); setPhase("done"); return;
       }
       const read = res.body.getReader(), dec = new TextDecoder(); let rest = "";
       for (;;) {
