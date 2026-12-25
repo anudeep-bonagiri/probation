@@ -1,9 +1,10 @@
-// Reader, part two: turns a shop's public product list (Shopify's /products.json) into listings.
-import { Blocked, getPublic, shopHost } from "./net.ts";
+// Reader, part two: turns a shop's own product list into listings.
 import { findCodes } from "./recalls.ts";
 import type { Listing } from "./types.ts";
 
 export const MOST = 250;
+/** Said to the person as it is. */
+export class BadList extends Error {}
 
 const text = (html: unknown): string => String(html ?? "").replace(/<(script|style)[\s\S]*?<\/\1>/gi, " ").replace(/<[^>]*>/g, " ")
   .replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/\s+/g, " ").trim();
@@ -30,36 +31,51 @@ export function toListing(p: any): Listing | undefined {
 }
 
 export function toListings(products: unknown): Listing[] {
-  if (!Array.isArray(products)) throw new Blocked("That address does not share a product list.");
+  if (!Array.isArray(products)) throw new BadList("That file has no list of products in it.");
   const seen = new Set<string>();
   return products.slice(0, MOST).map(toListing).filter((l): l is Listing => !!l && !seen.has(l.id) && !!seen.add(l.id));
 }
 
-/** Does robots.txt ask us to stay out of the product list? Only the rules for everyone and for this bot are read. */
-export function mayRead(robots: string, path = "/products.json"): boolean {
-  let mine = false, named = false, last = ""; const rules = { all: [] as [boolean, string][], us: [] as [boolean, string][] }; let us = false;
-  for (const line of robots.split(/\r?\n/)) {
-    const m = line.replace(/#.*/, "").match(/^\s*(user-agent|allow|disallow)\s*:\s*(.*?)\s*$/i); if (!m) continue;
-    const key = m[1].toLowerCase(), value = m[2];
-    if (key === "user-agent") { if (last !== "user-agent") { mine = false; us = false; } if (value === "*") mine = true; if (/stillforsale/i.test(value)) { us = true; named = true; } }
-    else if (value) { if (us) rules.us.push([key === "allow", value]); if (mine) rules.all.push([key === "allow", value]); }
-    last = key;
+/** Spreadsheet rows, with quoted commas, quotes and line breaks. */
+export function rows(csv: string): string[][] {
+  const out: string[][] = []; let row: string[] = [], cell = "", inside = false;
+  const s = csv.replace(/^\uFEFF/, "");
+  for (let i = 0; i < s.length; i++) {
+    const c = s[i];
+    if (inside) { if (c === '"') { if (s[i + 1] === '"') { cell += '"'; i++; } else inside = false; } else cell += c; }
+    else if (c === '"' && cell === "") inside = true;
+    else if (c === ",") { row.push(cell); cell = ""; }
+    else if (c === "\n" || c === "\r") { if (c === "\r" && s[i + 1] === "\n") i++; row.push(cell); cell = ""; if (row.some((x) => x)) out.push(row); row = []; }
+    else cell += c;
   }
-  let best: [number, boolean] = [-1, true];
-  for (const [allow, rule] of named ? rules.us : rules.all) {
-    const re = new RegExp("^" + rule.replace(/[.+?^${}()|[\]\\]/g, "\\$&").replace(/\*+/g, ".*").replace(/\\\$$/, "$"));
-    if (re.test(path) && (rule.length > best[0] || (rule.length === best[0] && allow))) best = [rule.length, allow];
-  }
-  return best[1];
+  row.push(cell); if (row.some((x) => x)) out.push(row);
+  return out;
 }
 
-/** Reads a real shop: robots.txt first, then one product list, one request at a time. */
-export async function readShop(typed: string, get = getPublic): Promise<Listing[]> {
-  const host = shopHost(typed), robots = await get(host, "/robots.txt", { maxBytes: 500_000, timeoutMs: 5000 });
-  if (robots.status === 401 || robots.status === 403 || robots.status === 429) throw new Blocked("That shop does not want to be read, so we stopped.");
-  if (robots.status === 200 && !mayRead(robots.body)) throw new Blocked("That shop's robots.txt asks us not to read its list, so we stopped.");
-  const got = await get(host, `/products.json?limit=${MOST}`);
-  if (got.status === 401 || got.status === 403 || got.status === 429) throw new Blocked("That shop does not want to be read, so we stopped.");
-  let list: any; try { list = JSON.parse(got.body); } catch { throw new Blocked("That address does not share a product list. It works with Shopify shops."); }
-  return toListings(list?.products);
+/** The column names of Shopify's product export, the older and the newer one, and the plain names people use. */
+const COLUMN: Record<string, string[]> = {
+  handle: ["handle", "url handle", "id"], title: ["title", "name", "product name"], body: ["body (html)", "description", "body"], vendor: ["vendor", "brand"], type: ["type", "product type"],
+  sku: ["variant sku", "sku", "model", "model number"], barcode: ["variant barcode", "barcode", "upc"], price: ["variant price", "price"], option: ["option1 value"],
+};
+
+/** Reads the file a shop owner exports from their own shop: Shopify's product CSV, any CSV with a title column, or a products.json. */
+export function readList(file: string): Listing[] {
+  const t = file.trim(); if (!t) throw new BadList("That file is empty.");
+  if (t[0] === "{" || t[0] === "[") {
+    let j: any; try { j = JSON.parse(t); } catch { throw new BadList("That file could not be read."); }
+    return toListings(Array.isArray(j) ? j : j.products);
+  }
+  const [head, ...body] = rows(t), names = head.map((h) => h.trim().toLowerCase());
+  const at = Object.fromEntries(Object.entries(COLUMN).map(([k, all]) => [k, names.findIndex((n) => all.includes(n))]));
+  if (at.title < 0) throw new BadList("That file has no title column. Use the product export from your shop.");
+  const products = new Map<string, any>(); let last = "";
+  for (const [i, r] of body.entries()) {
+    const get = (k: string) => (at[k] >= 0 ? (r[at[k]] ?? "").trim() : "");
+    const key = get("handle") || (get("title") ? `row-${i}` : last); if (!key) continue; last = key;
+    // One product can fill several rows, one for each size or color. Only the first carries the title.
+    const p = products.get(key) ?? products.set(key, { id: key, title: "", vendor: "", body_html: "", product_type: "", variants: [], options: [{ values: [] }] }).get(key);
+    p.title ||= get("title"); p.vendor ||= get("vendor"); p.body_html ||= get("body"); p.product_type ||= get("type");
+    p.variants.push({ sku: get("sku"), barcode: get("barcode").replace(/^'/, ""), price: get("price") }); if (get("option")) p.options[0].values.push(get("option"));
+  }
+  return toListings([...products.values()]);
 }

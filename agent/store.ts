@@ -41,6 +41,14 @@ export class FileStore implements Store {
   }
 }
 
+/** For one answer that should leave nothing behind. */
+export class MemoryStore implements Store {
+  private readonly kept = new Map<string, string>();
+  async create(name: string, value: unknown) { if (this.kept.has(safe(name))) return false; this.kept.set(name, JSON.stringify(value)); return true; }
+  async read<T>(name: string) { const v = this.kept.get(name); return v === undefined ? undefined : (JSON.parse(v) as T); }
+  async list(folder: string) { return [...this.kept.keys()].filter((k) => k.startsWith(`${folder}/`) && !k.slice(folder.length + 1).includes("/")).map((k) => k.slice(folder.length + 1)); }
+}
+
 /** A private Supabase storage bucket, for the public page, where the server has no disk of its own. */
 export class BucketStore implements Store {
   private readonly base: string; private readonly headers: Record<string, string>; private readonly bucket: string;

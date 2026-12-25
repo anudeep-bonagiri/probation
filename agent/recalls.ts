@@ -2,7 +2,7 @@
 import type { Recall } from "./types.ts";
 
 const FEED = "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallDateStart=";
-export const BOT = "StillForSaleBot/0.1 (student project; reads public recall and product lists)";
+export const BOT = "StillForSaleBot/0.1 (student project; reads public recall data)";
 
 const clean = (s: unknown): string => String(s ?? "").replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim();
 
