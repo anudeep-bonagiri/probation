@@ -19,9 +19,10 @@ export function codeFacts(l: Listing, r: Recall, rarity: Rarity): Fact[] {
   const spent = new Set<string>(), title = inOrder(l.title), makers = [r.title, r.name].map((s) => ` ${inOrder(s).join(" ")} `);
   // The shop's brand field when it has one, else the first words of the title when the notice opens with them too.
   if (l.brand && quoted(l.brand, theirs) && isBrand(words(l.brand), rarity)) { out.push({ kind: "brand", listing_words: l.brand, recall_words: l.brand }); inOrder(l.brand).forEach((w) => spent.add(w)); }
-  else for (let n = Math.min(3, title.length); n >= 1; n--) {
-    const lead = title.slice(0, n); if (!makers.some((m) => m.startsWith(` ${lead.join(" ")} `)) || !isBrand(lead, rarity) || rarity.opens(lead[0]) < 0.2) continue;
-    out.push({ kind: "brand", listing_words: lead.join(" "), recall_words: lead.join(" ") }); lead.forEach((w) => spent.add(w)); break;
+  else {
+    // As many first words as open the notice and are makers' words: "fisher price", then stop before "rock".
+    let n = 0; while (n < 3 && n < title.length && makers.some((m) => m.startsWith(` ${title.slice(0, n + 1).join(" ")} `)) && (n === 0 ? isBrand([title[0]], rarity) && rarity.opens(title[0]) >= 0.2 : rarity.opens(title[n]) >= 0.2 && !STOP.has(title[n]))) n++;
+    if (n) { const lead = title.slice(0, n); out.push({ kind: "brand", listing_words: lead.join(" "), recall_words: lead.join(" ") }); lead.forEach((w) => spent.add(w)); }
   }
   const own = ownPhrase(title.filter((w) => !spent.has(w)), inOrder(r.name).filter((w) => !spent.has(w)), rarity);
   if (own) out.push({ kind: "name", listing_words: own, recall_words: own });

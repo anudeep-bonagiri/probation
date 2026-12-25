@@ -23,7 +23,7 @@ const now = { finds: answers.finds.map((a: any) => ({ a, v: gate(a) })), near: a
 // Each rival gets one cut-off, picked on the first kill test and not touched since.
 type Pick = (n: Notice, hide: ReadonlySet<string>) => { id: string; score: number };
 const search: Pick = (n, hide) => { const c = finder.find(asListing(n), 1, hide)[0]; return { id: c?.recall.id ?? "", score: c?.score ?? 0 }; }, titles: Pick = (n, hide) => names.best(asListing(n), hide);
-const cutoff = (pick: Pick) => {
+const cutoff = (pick: Pick, get = (k: string) => notices.find((n) => n.key === k)!) => {
   const seen = kill.cases.map((c: any) => ({ real: c.real, us: c.us, ...pick(get(c.key), new Set(c.real ? [] : c.us)) }));
   return seen.map((s: any) => s.score).map((t: number) => ({ t, gain: seen.filter((c: any) => c.real && c.score >= t && c.us.includes(c.id)).length - seen.filter((c: any) => !c.real && c.score >= t).length })).sort((a: any, b: any) => b.gain - a.gain || b.t - a.t)[0].t as number;
 };
@@ -37,6 +37,12 @@ const out = {
   ownSearchNoModel: rival(search), titleMatching: rival(titles),
   barcode: { found: answers.finds.filter((a: any) => right(a, barcode(asListing(get(a.key)), recalls, new Set()))).length, falseAlarms: answers.near.filter((a: any) => barcode(asListing(get(a.key)), recalls, new Set(get(a.key).us))).length },
 };
+// The second held-out set, with every recall since 1973. The rivals' cut-offs come from the same first kill test, scored against all of them.
+const fresh = read("bench/results/new.json"), extra = read("bench/notices-new.json").notices as Notice[], g2 = (k: string) => extra.find((n) => n.key === k)!, book = recallBook(), allNames = new Names(book.recalls);
+const search2: Pick = (n, hide) => { const c = book.finder.find(asListing(n), 1, hide)[0]; return { id: c?.recall.id ?? "", score: c?.score ?? 0 }; }, titles2: Pick = (n, hide) => allNames.best(asListing(n), hide);
+const rival2 = (pick: Pick) => { const t = cutoff(pick); return { cutoff: Math.round(t * 1000) / 1000, found: fresh.finds.filter((c: any) => { const p = pick(g2(c.key), new Set()); return p.score >= t && c.us.includes(p.id); }).length, falseAlarms: fresh.near.filter((c: any) => pick(g2(c.key), new Set(c.us)).score >= t).length }; };
+const second = { finds: fresh.finds.length, nearMisses: fresh.near.length, agent: { found: fresh.finds.filter((c: any) => said(c) && c.right).length, falseAlarms: fresh.near.filter(said).length, pull: fresh.finds.filter((c: any) => c.answer === "pull").length }, ownSearchNoModel: rival2(search2), titleMatching: rival2(titles2), barcode: { found: fresh.finds.filter((c: any) => c.us.includes(c.bar)).length, falseAlarms: fresh.near.filter((c: any) => c.bar).length } };
+Object.assign(out, { second });
 writeFileSync("bench/results/recount.json", JSON.stringify(out, null, 1) + "\n"); console.log(JSON.stringify(out, null, 1));
 if (process.argv.includes("-v")) {
   for (const { a, v } of now.finds) if (!(said(v) && right(a, v.recallId))) console.log("miss ", get(a.key).product.slice(0, 60), "|", v.answer, v.recallId ?? "", v.rule);

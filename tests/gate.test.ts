@@ -11,7 +11,7 @@ const chair = parseRecall({ RecallNumber: "99001", RecallDate: "2026-12-03T00:00
 const heater = parseRecall({ RecallNumber: "99002", RecallDate: "2025-01-10T00:00:00", Title: "Drumlin Recalls Emberline Heaters", Products: [{ Name: "Drumlin Emberline Heaters" }],
   Description: "This recall involves Drumlin Emberline heaters, model DE200, with certain date codes from 2301 through 2318. The date code is stamped on the plug." });
 // Enough other recalls that everyday words are common, as in the real feed.
-const others = Array.from({ length: 30 }, (_, i) => parseRecall({ RecallNumber: `88${100 + i}`, RecallDate: "2020-01-01", Title: "Someone Recalls Chairs", Products: [{ Name: "Gray high chairs, sleepers and heaters" }], Description: "This recall involves a gray high chair, a sleeper and a heater. The model number is on a label." }));
+const others = Array.from({ length: 30 }, (_, i) => parseRecall({ RecallNumber: `88${100 + i}`, RecallDate: "2020-01-01", Title: "Someone Recalls Chairs", Products: [{ Name: "Gray high chairs, sleepers and heaters" }], Description: "This recall involves a gray high chair, a sleeper and a heater. The model number is on a label. The frame is cast iron." }));
 const rarity = new Rarity([chair, heater, ...others]);
 const listing = (o: Partial<Listing> = {}): Listing => ({ id: "1", title: "Pellwick Skyperch high chair", brand: "Pellwick", text: "Gray. Model PW-4410. Lightly used.", codes: [], ...o });
 const f = (kind: Fact["kind"], a: string, b = a): Fact => ({ kind, listing_words: a, recall_words: b });
@@ -101,3 +101,6 @@ test("a disagreement keeps both sentences, and an agreement keeps none", () => {
   assert.equal(decide(listing(), chair, seen(all), said("no"), rarity).dispute!.between, "models"); assert.equal(decide(listing(), chair, seen(all), said("cannot_tell"), rarity).dispute, undefined); assert.equal(decide(listing(), chair, seen(all), said("yes"), rarity).dispute, undefined);
 });
 test("a limited recall hands over the limit itself", () => assert.match(decide(listing({ title: "Drumlin Emberline heater", brand: "Drumlin", text: "DE200" }), heater, { ...seen([]), recall: "99002" }, said("yes"), rarity).limit!, /2301 through 2318/));
+test("a title that is exactly the product's name, with no brand field, still gives two facts", () => {
+  assert.deepEqual(codeFacts(listing({ title: "Pellwick Skyperch high chair", brand: "", text: "" }), chair, rarity).map((x) => `${x.kind}:${x.listing_words}`), ["brand:pellwick", "name:skyperch high chair"]);
+});

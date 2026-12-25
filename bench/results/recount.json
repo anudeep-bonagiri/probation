@@ -28,5 +28,28 @@
  "barcode": {
   "found": 5,
   "falseAlarms": 0
+ },
+ "second": {
+  "finds": 60,
+  "nearMisses": 53,
+  "agent": {
+   "found": 56,
+   "falseAlarms": 0,
+   "pull": 15
+  },
+  "ownSearchNoModel": {
+   "cutoff": 141.6,
+   "found": 46,
+   "falseAlarms": 2
+  },
+  "titleMatching": {
+   "cutoff": 0.729,
+   "found": 28,
+   "falseAlarms": 2
+  },
+  "barcode": {
+   "found": 4,
+   "falseAlarms": 0
+  }
  }
 }

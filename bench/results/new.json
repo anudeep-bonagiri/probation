@@ -1,0 +1,3845 @@
+{
+ "summary": {
+  "ran": "2026-12-25T02:40:40.810Z",
+  "recalls": 10142,
+  "finds": 60,
+  "nearMisses": 53,
+  "rightRecallInFinderFive": 60,
+  "agent": {
+   "found": 56,
+   "otherRecallNamed": 2,
+   "falseAlarms": 0,
+   "notChecked": 0,
+   "pullOnFinds": 15,
+   "pullOnNearMisses": 0
+  },
+  "lookedFurther": 52,
+  "calls": 183,
+  "usd": 0.5231,
+  "medianSeconds": 4.794
+ },
+ "finds": [
+  {
+   "key": "c19142ab435fb0f6",
+   "product": "Spirit Halloween 48” Black Light Fixture with Bulb",
+   "us": [
+    "22154"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "22154",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "limit": "A date code 2021/06 is printed on the bottom of the unit.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "Model: LT-B48P",
+     "recall_words": "The Model number LT-B48P"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Spirit Halloween 48” Black Light Fixture",
+     "recall_words": "Spirit Halloween 48\" Black Lights"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "22154",
+    "score": 175.7
+   },
+   "bar": ""
+  },
+  {
+   "key": "89341ffaa2e8669f",
+   "product": "Bebe au Lait Wooden Teether Rings",
+   "us": [
+    "22087"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "22087",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "limit": "The teethers measure 3\" x 3\" x 1\" and are stamped with \"Bebe au Lait\" and one of the following date codes: 02-2019, 10-2020, or 03-2021.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Bébé au Lait",
+     "recall_words": "Bebe au Lait"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Butterfly and Flower Wooden Bebe Teether",
+     "recall_words": "Butterfly and Flower Wooden Bebe Teether"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "22087",
+    "score": 248.9
+   },
+   "bar": ""
+  },
+  {
+   "key": "96a2850769aab8e4",
+   "product": "Optimus Gemini 2-Burner Gas Stove",
+   "us": [
+    "23004"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "23004",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "limit": "The recalled stoves have the following serial number range RG000001 through RG006788 and RG023004 through RG023323.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "RG023004 - RG023323",
+     "recall_words": "RG023004 through RG023323"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Optimus Gemini 2-Burner Gas Stove",
+     "recall_words": "Optimus Gemini Portable 2-burner Stoves"
+    },
+    {
+     "kind": "look",
+     "listing_words": "black metal with silver top burner surfaces",
+     "recall_words": "black metal with silver top burner surfaces"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "23004",
+    "score": 290
+   },
+   "bar": ""
+  },
+  {
+   "key": "056a0c2d46324466",
+   "product": "Scotch™ Thermal Laminator TL1302",
+   "us": [
+    "23064"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "23064",
+   "right": true,
+   "rule": "Two separate facts match: code and brand.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "Model number TL1302",
+     "recall_words": "model numbers: TL1302"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Scotch™ Brand Thermal Laminator",
+     "recall_words": "Scotch thermal laminators"
+    },
+    {
+     "kind": "look",
+     "listing_words": "light gray/white with gray accents",
+     "recall_words": "light gray/white in color with gray accents"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "23064",
+    "score": 195.5
+   },
+   "bar": ""
+  },
+  {
+   "key": "36f1284eda6e1d7c",
+   "product": "DEWALT 12-inch Sliding Compound Miter Saws",
+   "us": [
+    "22196"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "22196",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "limit": "Only saws with date codes 2019 04 through 2022 04 are affected.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "DWS779",
+     "recall_words": "DeWALT Models DWS779, DWS780 and DHS790 Miter Saws"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "DEWALT 12-inch Sliding Compound Miter Saws",
+     "recall_words": "DeWALT 12-inch Sliding Compound Miter Saws"
+    },
+    {
+     "kind": "look",
+     "listing_words": "yellow with black accents",
+     "recall_words": "yellow body with black accents"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "22196",
+    "score": 244.1
+   },
+   "bar": ""
+  },
+  {
+   "key": "a9e0baf48d9216a0",
+   "product": "GE, Moffat, GE Profile, Insignia, and Haier brand free-standing and slide-in gas and electric ranges",
+   "us": [
+    "22028"
+   ],
+   "inFive": true,
+   "answer": "none",
+   "recall": "22028",
+   "right": true,
+   "rule": "The doubter proved a different model.",
+   "limit": "Ranges with a serial number that starts with either \"HS\" or \"LS\" and ends with \"P\" and have a model number prefix listed in the chart below are included in this recall.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "ge",
+     "recall_words": "ge"
+    },
+    {
+     "kind": "name",
+     "listing_words": "free standing n slide in",
+     "recall_words": "free standing n slide in"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "model",
+     "listing_words": "JCB630SK",
+     "recall_words": "JB256 P2S930 JB480 PGB935 JBS160",
+     "why": "The listing's JCB model numbers do not appear among the model prefixes in the notice."
+    }
+   ],
+   "dispute": {
+    "between": "code",
+    "examiner": "The listing's GE model numbers (JCB530SM, JCB630DK, and others) do not appear in the model list of notice 22028, which covers GE ranges with HS/LS serials; the other notices are for different products or brands.",
+    "doubter": "The listed JCB models are not in the notice's model chart, even though the brands partly overlap and the serial format is similar."
+   },
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "GE JCB630 range recall"
+    }
+   ],
+   "search": {
+    "id": "22028",
+    "score": 268.9
+   },
+   "bar": ""
+  },
+  {
+   "key": "4bf3664ba0e44a10",
+   "product": "Hanna Andersson Baby Long Sleeved Wiggle Set (Style 66938) and Baby Ruffle Romper (Style 66919)",
+   "us": [
+    "22709",
+    "22710"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "22709",
+   "right": true,
+   "rule": "Two separate facts match: brand and name.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Hanna Andersson",
+     "recall_words": "Hanna Andersson Recalls Baby Long Sleeve Wiggle Sets"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Baby Long Sleeve Wiggle Set",
+     "recall_words": "Baby Long Sleeve Wiggle Set"
+    },
+    {
+     "kind": "look",
+     "listing_words": "Petal Pink",
+     "recall_words": "sold in Petal Pink"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "22710",
+    "score": 239.1
+   },
+   "bar": ""
+  },
+  {
+   "key": "d8a14dc7d33c789e",
+   "product": "Body Glove Tandem Inflatable 2-Person Paddleboard",
+   "us": [
+    "23082"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "23082",
+   "right": true,
+   "rule": "Two separate facts match: brand and name.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Body Glove",
+     "recall_words": "Body Glove"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Tandem Inflatable 2-Person Paddleboard",
+     "recall_words": "Tandem Inflatable Stand Up Paddle Board"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "23082",
+    "score": 126.2
+   },
+   "bar": ""
+  },
+  {
+   "key": "7ed5c3d1896cee34",
+   "product": "Cabela’s Outfitter and Big Horn tents",
+   "us": [
+    "22758"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "22758",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "limit": "The name, model number, date code (HF MMDDYY) providing the place and date of manufacture, and SKU of the tent, are printed on the inside of the tent on the sewn-in warning label.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "HW-20361-M (SKU 2502968)",
+     "recall_words": "HW-20361-M (SKU 2502968)"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Cabela's Ultimate Alaknak Outfitter",
+     "recall_words": "Cabela's Ultimate Alaknak 12'x12' Outfitter Tent"
+    },
+    {
+     "kind": "name",
+     "listing_words": "outfitter n big horn tent",
+     "recall_words": "outfitter n big horn tent"
+    },
+    {
+     "kind": "look",
+     "listing_words": "sold in green",
+     "recall_words": "sold in green"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "22758",
+    "score": 463.1
+   },
+   "bar": ""
+  },
+  {
+   "key": "78433b63cfd66508",
+   "product": "Elektron BP-1 Power Handles",
+   "us": [
+    "22015"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "22015",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "limit": "Recalled power handles have a serial number beginning with 4250A located on the inside edge of the battery compartment.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Elektron",
+     "recall_words": "Elektron"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Elektron BP-1 Power Handles",
+     "recall_words": "Elektron Power Handle BP-1"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "22015",
+    "score": 184.8
+   },
+   "bar": ""
+  },
+  {
+   "key": "f24b61c0f7f962af",
+   "product": "Various Square D Plug on Neutral (PON) Loadcentres by Schneider Electric",
+   "us": [
+    "22159"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "22159",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "limit": "The recalled circuit breaker boxes were manufactured between February 2020 and January 2022, with date codes between 200561 and 220233.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "CQO116L100PGRB",
+     "recall_words": "CQO116L100PGRB"
+    },
+    {
+     "kind": "name",
+     "listing_words": "plug on neutral",
+     "recall_words": "plug on neutral"
+    }
+   ],
+   "differences": [],
+   "looked": [
+    {
+     "tool": "open_recall",
+     "asked": "22159"
+    }
+   ],
+   "search": {
+    "id": "22159",
+    "score": 211.6
+   },
+   "bar": ""
+  },
+  {
+   "key": "6dc151edd3263579",
+   "product": "WarmWave and Hunter Oscillating Ceramic Tower Heaters",
+   "us": [
+    "22168"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "22168",
+   "right": true,
+   "rule": "Two separate facts match: code and brand and name.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "HPQ15G-M",
+     "recall_words": "HPQ15G-M"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "WarmWave and Hunter",
+     "recall_words": "WarmWave and Hunter"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Oscillating Ceramic Tower Heaters",
+     "recall_words": "Oscillating Ceramic Tower Heaters"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "22168",
+    "score": 189
+   },
+   "bar": ""
+  },
+  {
+   "key": "a7fded14a37a0240",
+   "product": "Horizon T101-05 Folding Treadmills",
+   "us": [
+    "23026"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "23026",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "limit": "Only Horizon Fitness T101-05 folding treadmills are included in this recall.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "TM734",
+     "recall_words": "TM734"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Horizon Fitness T101-05 folding treadmills",
+     "recall_words": "Horizon Fitness T101-05 folding treadmills"
+    },
+    {
+     "kind": "name",
+     "listing_words": "T101-05",
+     "recall_words": "T101-05"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "23026",
+    "score": 320.2
+   },
+   "bar": ""
+  },
+  {
+   "key": "5196425f7a835f25",
+   "product": "The Children’s Place Baby Boy Rompers",
+   "us": [
+    "22170"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "22170",
+   "right": true,
+   "rule": "Two separate facts match: code and name.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "3031536",
+     "recall_words": "Baby Boy Dino style number 3031536"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Baby Boy Dino Rompers",
+     "recall_words": "Baby Boy Dino Rompers"
+    },
+    {
+     "kind": "look",
+     "listing_words": "100 percent cotton jersey",
+     "recall_words": "100 percent cotton jersey"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "22170",
+    "score": 289.5
+   },
+   "bar": ""
+  },
+  {
+   "key": "7d95eb897cade58e",
+   "product": "Scholastic Canada Ltd. The Shake Look Touch book",
+   "us": [
+    "22181"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "22181",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "limit": "Only books with the pom poms are included in this recall.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Scholastic Canada Ltd.",
+     "recall_words": "Scholastic Recalls"
+    },
+    {
+     "kind": "name",
+     "listing_words": "The Shake Look Touch book",
+     "recall_words": "Shake Look Touch books"
+    },
+    {
+     "kind": "look",
+     "listing_words": "two pom poms (one green and one pink) attached to the Book with strings",
+     "recall_words": "pink and green pom poms attached to them with a string"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "22181",
+    "score": 168.3
+   },
+   "bar": ""
+  },
+  {
+   "key": "ad9b71095e97e7bf",
+   "product": "NUK First Choice 240 mL Glass Baby Bottles",
+   "us": [
+    "22765"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "22765",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "limit": "Only the NUK-branded glass baby bottles described above that were manufactured for the UK market are included in this recall.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "B0027SVJ9O",
+     "recall_words": "B0027SVJ9O"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "NUK",
+     "recall_words": "NUK-branded"
+    },
+    {
+     "kind": "name",
+     "listing_words": "First Choice 240 mL Glass Baby Bottles",
+     "recall_words": "First Choice glass baby bottles"
+    },
+    {
+     "kind": "look",
+     "listing_words": "240 mL",
+     "recall_words": "240 mL size"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "22765",
+    "score": 262.6
+   },
+   "bar": ""
+  },
+  {
+   "key": "52a24a1b9b6c4a3f",
+   "product": "Lambeth Outdoor Metal Torches - Knurled Floor Torch, Knurled Tabletop Torch, Hexagonal Floor Torch and Hexagonal Tabletop",
+   "us": [
+    "22707"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "22707",
+   "right": true,
+   "rule": "Two separate facts match: code and brand and name.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "10039213ASRD",
+     "recall_words": "10039213ASRD"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "lambeth outdoor metal",
+     "recall_words": "lambeth outdoor metal"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Lambeth Knurled Floor Torch",
+     "recall_words": "Lambeth Knurled Floor Torch"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "22707",
+    "score": 1892.1
+   },
+   "bar": "22707"
+  },
+  {
+   "key": "d8a58be9966fb9c1",
+   "product": "4moms MamaRoo Baby Swing (models 4M-005, 1026, and 1037) and RockaRoo Baby Rocker (model 4M-012)",
+   "us": [
+    "22200"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "22200",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "limit": "The MamaRoo model that uses a 5-point harness is not included in this recall.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "4M-005",
+     "recall_words": "model number 4M-005"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "4moms",
+     "recall_words": "4moms Recalls"
+    },
+    {
+     "kind": "name",
+     "listing_words": "MamaRoo Baby Swing",
+     "recall_words": "MamaRoo and RockaRoo Infant Swings"
+    },
+    {
+     "kind": "look",
+     "listing_words": "3-point",
+     "recall_words": "3-point harness"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "22200",
+    "score": 474.2
+   },
+   "bar": ""
+  },
+  {
+   "key": "0be307dad95d0500",
+   "product": "Kidoozie Brand My First Activity Desk",
+   "us": [
+    "22205"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "22205",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "limit": "It was sold in white, has buttons of various shapes and sizes and was marketed for children 12 months and older.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "G02587",
+     "recall_words": "G02587 My First Activity Desk"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Kidoozie Brand",
+     "recall_words": "Kidoozie brand"
+    },
+    {
+     "kind": "name",
+     "listing_words": "My First Activity Desk",
+     "recall_words": "My First Activity Desk"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "22205",
+    "score": 175.2
+   },
+   "bar": ""
+  },
+  {
+   "key": "b793396e74ca1715",
+   "product": "Indigo Branded Papa Bear and Mama Bear Ceramic Mugs",
+   "us": [
+    "23053"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "23053",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "limit": "This recall involves Indigo branded Papa Bear and Mama Bear mugs with batch numbers 1220, 0621, 1021or 0920.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "882709402770",
+     "recall_words": "The UPC number 882709402770"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Indigo Branded Papa Bear and Mama Bear Ceramic Mugs",
+     "recall_words": "Indigo Books & Music Recalls Indigo Branded Bear Mugs"
+    },
+    {
+     "kind": "name",
+     "listing_words": "indigo branded papa bear n",
+     "recall_words": "indigo branded papa bear n"
+    },
+    {
+     "kind": "look",
+     "listing_words": "Papa Bear mug has a blue interior",
+     "recall_words": "the interior of the Papa Bear mug is blue"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "23053",
+    "score": 456.4
+   },
+   "bar": "23053"
+  },
+  {
+   "key": "1397e369c7a54311",
+   "product": "Sun Joe 24V-X2-17LM 48-Volt iON+ Cordless Lawn Mower Kit, 17-inch",
+   "us": [
+    "22213"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "22213",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "limit": "The recalled cordless lawn mowers have serial numbers in the following ranges.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "24V-X2-17LM",
+     "recall_words": "model numbers 24V-X2-17LM"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Sun Joe",
+     "recall_words": "Sun Joe®"
+    },
+    {
+     "kind": "look",
+     "listing_words": "light green and black in colour",
+     "recall_words": "light green and black in color"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "22213",
+    "score": 320.1
+   },
+   "bar": ""
+  },
+  {
+   "key": "a46f4678dc8c172a",
+   "product": "Powercom/Milcom Underwater Wireless Diver Units",
+   "us": [
+    "22191"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "22191",
+   "right": true,
+   "rule": "Two separate facts match: code and brand.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "3000D",
+     "recall_words": "PowerCom 3000D"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Powercom/Milcom Underwater wireless diver units",
+     "recall_words": "PowerCom 3000D, 5000D and MilCom 6000D underwater communication devices"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "22191",
+    "score": 174.9
+   },
+   "bar": ""
+  },
+  {
+   "key": "c815d77c5a01df5a",
+   "product": "Carter’s brand one-piece yellow fleece footed pyjama with an all over heart design and an animal graphic",
+   "us": [
+    "23048"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "23048",
+   "right": true,
+   "rule": "Two separate facts match: code and brand and name.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "1O102410",
+     "recall_words": "Style number 1O102410"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Carter’s brand one-piece",
+     "recall_words": "Carter's infant's one-piece fleece"
+    },
+    {
+     "kind": "name",
+     "listing_words": "animal graphic",
+     "recall_words": "animal graphic"
+    },
+    {
+     "kind": "look",
+     "listing_words": "yellow fleece footed pyjama with an all over heart design",
+     "recall_words": "yellow with an all over heart design"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "23048",
+    "score": 533
+   },
+   "bar": "23048"
+  },
+  {
+   "key": "d6355f81f1755d74",
+   "product": "Petzl PIRANA descenders",
+   "us": [
+    "22091"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "22091",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "limit": "The descender comes in orange (D005AA00) and black (D005AA01) with serial numbers ranging between 19 F 0000000 000 and 22 A 9999999 999.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "models are D005AA00 (orange) and D005AA01 (black)",
+     "recall_words": "orange (D005AA00) and black (D005AA01)"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Petzl PIRANA metal adjustable friction descenders",
+     "recall_words": "Petzl Recalls PIRANA Descender Canyoneering Devices"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "22091",
+    "score": 202.4
+   },
+   "bar": ""
+  },
+  {
+   "key": "c1874509dfedd618",
+   "product": "John Deere Lawn Tractors",
+   "us": [
+    "22756"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "22756",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "1M0X380DXNM130065 to 1M0X380DXNM130068",
+     "recall_words": "1M0X380DXNM130065 through 1M0X380DXNM130068"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "John Deere",
+     "recall_words": "John Deere Recalls Lawn Tractors"
+    },
+    {
+     "kind": "look",
+     "listing_words": "green and yellow lawn tractors",
+     "recall_words": "The tractors are green and yellow."
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "22756",
+    "score": 448.6
+   },
+   "bar": ""
+  },
+  {
+   "key": "a10a8ddcce90f6cd",
+   "product": "RH Illuminated Mirrors",
+   "us": [
+    "22102"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "22102",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "limit": "This recall involves all mirrors with a manufacturing date code before February 2021 and the following SKUs: Leaner Mirror Round Mirror Rectangle/Dresser Mirror 106715AGBR 106717AGBR 106716AGBR 106715APWT 106717APWT 106716APWT 106715DKST 106717DKST 106716DKST 601276AGBR 602569AGBR 601276APWT 602569APWT 601276DKST 602569DKST",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "106715AGBR",
+     "recall_words": "106715AGBR"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "RH Illuminated Mirrors",
+     "recall_words": "RH Recalls Illuminated Mirrors"
+    },
+    {
+     "kind": "look",
+     "listing_words": "aged brass, antique pewter or dark steel finish",
+     "recall_words": "aged brass, antique pewter or a dark steel finish"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "22102",
+    "score": 431.6
+   },
+   "bar": ""
+  },
+  {
+   "key": "9ff220cb50152118",
+   "product": "Several versions of Clarks women’s shoes sold under the \"Breeze\" style name, as reflected below",
+   "us": [
+    "23036"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "23036",
+   "right": true,
+   "rule": "Two separate facts match: code and brand and name.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "26165269",
+     "recall_words": "Breeze Ave Dark Navy 26165269"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Clarks women’s shoes",
+     "recall_words": "Clarks Americas Recalls Women's Navy Blue Canvas Shoes"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Breeze Ave",
+     "recall_words": "Breeze Ave"
+    },
+    {
+     "kind": "look",
+     "listing_words": "Dark Navy",
+     "recall_words": "Breeze Ave Dark Navy"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "23036",
+    "score": 267.2
+   },
+   "bar": ""
+  },
+  {
+   "key": "8428aaa7ececacd7",
+   "product": "Cuisinart Compact Blender & Juice Extractor Combo",
+   "us": [
+    "23056"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "23056",
+   "right": true,
+   "rule": "The doubter could not rule out another version.",
+   "limit": "This recall involves certain Cuisinart compact blender and juice extractor combos with model number CBJ-450.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Cuisinart Compact Blender & Juice Extractor Combo",
+     "recall_words": "Cuisinart compact blender and juice extractor combos"
+    },
+    {
+     "kind": "look",
+     "listing_words": "silver-colored stainless steel and have a black plastic center hub",
+     "recall_words": "silver-colored stainless steel and have a black plastic center hub"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "model",
+     "listing_words": "model number CBJ-450C",
+     "recall_words": "model number CBJ-450.",
+     "why": "The listing's model number has an extra C that the notice does not include."
+    }
+   ],
+   "looked": [],
+   "search": {
+    "id": "23056",
+    "score": 210.9
+   },
+   "bar": ""
+  },
+  {
+   "key": "6d65c31415f51be5",
+   "product": "Various Infant Winter Water Factory products",
+   "us": [
+    "22130"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "22130",
+   "right": true,
+   "rule": "Two separate facts match: brand and name.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Winter Water Factory products",
+     "recall_words": "Winter Water Factory Recalls"
+    },
+    {
+     "kind": "name",
+     "listing_words": "French terry jumpsuit",
+     "recall_words": "French terry jumpsuit"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "22130",
+    "score": 220.5
+   },
+   "bar": ""
+  },
+  {
+   "key": "a1c5d5bad43535c0",
+   "product": "Mittal International Brand Chenille Weave Baby Blankets in ochre, blush, blue, natural, taupe, grey, and spa/mint colours",
+   "us": [
+    "23018"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "23018",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Mittal International Brand",
+     "recall_words": "Mittal International"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Chenille Weave Baby Blankets",
+     "recall_words": "chenille weave baby blankets"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "23018",
+    "score": 297.8
+   },
+   "bar": ""
+  },
+  {
+   "key": "8bab51004f374d88",
+   "product": "SunVilla 10 foot Solar LED Market Umbrella",
+   "us": [
+    "22752"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "22752",
+   "right": true,
+   "rule": "Only one matching fact, and pulling an item takes two.",
+   "facts": [
+    {
+     "kind": "name",
+     "listing_words": "10 foot Solar LED Market Umbrella",
+     "recall_words": "10' Solar LED Market Umbrellas"
+    },
+    {
+     "kind": "look",
+     "listing_words": "solar panel with a black cover",
+     "recall_words": "black solar panel battery puck"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "22752",
+    "score": 137.3
+   },
+   "bar": ""
+  },
+  {
+   "key": "f78c468794439a27",
+   "product": "SNIGLAR Full-sized Crib",
+   "us": [
+    "11135"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "11135",
+   "right": true,
+   "rule": "Two separate facts match: code and brand and name.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "model number 60091931",
+     "recall_words": "model number 60091931"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "IKEA",
+     "recall_words": "IKEA"
+    },
+    {
+     "kind": "name",
+     "listing_words": "SNIGLAR full-sized crib",
+     "recall_words": "SNIGLAR cribs"
+    },
+    {
+     "kind": "look",
+     "listing_words": "light-coloured wood",
+     "recall_words": "natural/light-colored wood"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "11135",
+    "score": 119.6
+   },
+   "bar": ""
+  },
+  {
+   "key": "b4eefc94fdc27d4e",
+   "product": "Demdaco Microwavable Bowl Holders",
+   "us": [
+    "22144"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "22144",
+   "right": true,
+   "rule": "Only one matching fact, and pulling an item takes two.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Demdaco Microwavable Bowl Holders",
+     "recall_words": "DEMDACO brand microwavable bowl holders"
+    },
+    {
+     "kind": "look",
+     "listing_words": "cotton and linen fabric",
+     "recall_words": "cotton and linen fabric"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "22144",
+    "score": 147.6
+   },
+   "bar": ""
+  },
+  {
+   "key": "cc7437542ff375ca",
+   "product": "ANTILOP children's high chair belt",
+   "us": [
+    "12079"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "12079",
+   "right": true,
+   "rule": "Only one matching fact, and pulling an item takes two.",
+   "limit": "High chairs included in the recall have a manufacture date between 0607 and 0911 (YYMM format) from supplier number 17389.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "ANTILOP",
+     "recall_words": "ANTILOP High Chairs"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "12079",
+    "score": 107.1
+   },
+   "bar": ""
+  },
+  {
+   "key": "db4fa5a92fd728d4",
+   "product": "26.6 cubic-foot Hisense brand Bottom Freezer, French Door Refrigerators in Stainless Steel",
+   "us": [
+    "22151"
+   ],
+   "inFive": true,
+   "answer": "none",
+   "recall": "22151",
+   "right": true,
+   "rule": "The doubter proved a different model.",
+   "limit": "This recall involves Hisense USA's 26.6 cubic foot capacity stainless steel French door refrigerators with ice maker with model number HRF266N6CSE and with serial numbers C2020050100001 through C2020123109000.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Hisense",
+     "recall_words": "Hisense"
+    },
+    {
+     "kind": "name",
+     "listing_words": "french door refrigerator",
+     "recall_words": "french door refrigerator"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "model",
+     "listing_words": "Model Number “RF26N6AFE”",
+     "recall_words": "model number HRF266N6CSE",
+     "why": "The listing gives a different model number from the one recalled."
+    },
+    {
+     "kind": "version",
+     "listing_words": "Serial Number beginning with either 1B0740Z0041JBDEMD",
+     "recall_words": "serial numbers C2020050100001 through C2020123109000",
+     "why": "The listing's serial numbers do not fall in the recalled range."
+    }
+   ],
+   "dispute": {
+    "between": "code",
+    "examiner": "The Hisense recall (22151) covers model HRF266N6CSE with serials starting C2020, while this listing is model RF26N6AFE with serials starting 1B0740Z0041, so it is a different model and not a recalled unit.",
+    "doubter": "The listing is for model RF26N6AFE with different serial numbers, while the notice covers model HRF266N6CSE."
+   },
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Hisense RF26N6AFE refrigerator"
+    }
+   ],
+   "search": {
+    "id": "22151",
+    "score": 263.5
+   },
+   "bar": ""
+  },
+  {
+   "key": "9e4129e3d2aaffea",
+   "product": "B. toys Wooden Activity Toddler Walker - Walk 'n' Learn",
+   "us": [
+    "22103"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "22103",
+   "right": true,
+   "rule": "Only one matching fact, and pulling an item takes two.",
+   "facts": [
+    {
+     "kind": "name",
+     "listing_words": "Walk 'n' Learn",
+     "recall_words": "Walk 'n' Learn"
+    },
+    {
+     "kind": "look",
+     "listing_words": "yellow sides, blue wheels",
+     "recall_words": "yellow sides, blue wheels"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "22103",
+    "score": 155.7
+   },
+   "bar": ""
+  },
+  {
+   "key": "b0fffcd65b6f6c3e",
+   "product": "Turbo Racer and Cloud Racer Playsets with Wooden Roof",
+   "us": [
+    "22706"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "22706",
+   "right": true,
+   "rule": "Two separate facts match: brand and name.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Yardline Play Systems",
+     "recall_words": "Yardline Play Systems"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Turbo Racer",
+     "recall_words": "Turbo Racer"
+    },
+    {
+     "kind": "look",
+     "listing_words": "Wooden Roof",
+     "recall_words": "Playsets with Wooden Roof"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "22706",
+    "score": 236.5
+   },
+   "bar": ""
+  },
+  {
+   "key": "b23cf2a85a7a7ceb",
+   "product": "Certain lots of The Laundress brand laundry detergent, fabric conditioner and household cleaning products",
+   "us": [
+    "23058"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "23058",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "limit": "This recall involves The Laundress laundry detergent, fabric conditioner and other cleaning products, a complete list of which is available at www.TheLaundressRecall.com, with lot codes beginning with a prefix letter F and the last four digits numbered 9354 or less, H and the last four digits numbered 2262 or less, and T and the last four digits numbered 5264 or less.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "The Laundress brand",
+     "recall_words": "The Laundress"
+    },
+    {
+     "kind": "name",
+     "listing_words": "n household cleaning product",
+     "recall_words": "n household cleaning product"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "23058",
+    "score": 252.4
+   },
+   "bar": ""
+  },
+  {
+   "key": "87247a97a8aa8ee9",
+   "product": "Kid O Hudson Glow Rattle",
+   "us": [
+    "22110"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "22110",
+   "right": true,
+   "rule": "Only one matching fact, and pulling an item takes two.",
+   "facts": [
+    {
+     "kind": "name",
+     "listing_words": "Hudson Glow Rattle",
+     "recall_words": "Hudson® Glow Rattles"
+    },
+    {
+     "kind": "look",
+     "listing_words": "white plastic with spots that can glow in red or green",
+     "recall_words": "The plastic puppy is white with spots that can glow in red or green"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "22110",
+    "score": 131.9
+   },
+   "bar": ""
+  },
+  {
+   "key": "a247b7bb231d497b",
+   "product": "Professor Puzzle Rainbow Stacker Toy",
+   "us": [
+    "23049"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "23049",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "limit": "Model numbers 8739 or 8741 and date code 04/22 are printed on a sticker on the underside of the small center piece of the toy and on the back of the packaging.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Professor Puzzle Ltd.",
+     "recall_words": "Professor Puzzle's"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Rainbow Stacker toys",
+     "recall_words": "rainbow stacker 6-piece toys"
+    },
+    {
+     "kind": "look",
+     "listing_words": "Pastel green/blue",
+     "recall_words": "Green/blue"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "23049",
+    "score": 139.9
+   },
+   "bar": ""
+  },
+  {
+   "key": "a82a9529e175f20a",
+   "product": "American Angler Electric Fillet Knife",
+   "us": [
+    "22042"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "22042",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "limit": "This recall involves American Angler Electric Fillet Knives with model number 32300 and the following serial numbers: AEK-OB-DS-003-1, AEK-OB-DS-008-1, AMK-KM-DS-003-1, AEK-OB-RB-004-1.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "AEK-OB-DS-008-1",
+     "recall_words": "AEK-OB-DS-008-1"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "American Angler Electric Fillet Knife",
+     "recall_words": "American Angler Electric Fillet Knives"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "22042",
+    "score": 277.9
+   },
+   "bar": ""
+  },
+  {
+   "key": "d05befa8949185c3",
+   "product": "Dooya External Battery for Cordless Window Blinds",
+   "us": [
+    "23057"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "23057",
+   "right": true,
+   "rule": "The doubter could not rule out another version.",
+   "limit": "Retailer/Brands Model Name Marks on Label for Affected Batch 3 Day Blinds Alta PN 62203000 \"2550mAh\" with no PO# & \"2550mAh\" with PO# Range: 231866, 223081, 225204, 226910, 4200007528, 4200007887, 4200007888 Budget Blinds Blinds.com Blinds to Go The Shade Store Other Brands May Be Affected.",
+   "facts": [
+    {
+     "kind": "name",
+     "listing_words": "External Battery for Cordless Window Blinds",
+     "recall_words": "Cordless Window Shades Battery Packs"
+    },
+    {
+     "kind": "look",
+     "listing_words": "The battery packs are white",
+     "recall_words": "The recalled battery packs are white"
+    }
+   ],
+   "differences": [],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Dooya battery cordless blinds"
+    },
+    {
+     "tool": "open_recall",
+     "asked": "23057"
+    }
+   ],
+   "search": {
+    "id": "23057",
+    "score": 122.9
+   },
+   "bar": ""
+  },
+  {
+   "key": "ad464165359072b8",
+   "product": "Leveret Cotton Terrycloth Hooded Bathrobes",
+   "us": [
+    "22145"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "22145",
+   "right": true,
+   "rule": "The doubter could not rule out another version.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Leveret Cotton Terrycloth Hooded Bathrobes",
+     "recall_words": "Leveret branded children's robes"
+    },
+    {
+     "kind": "look",
+     "listing_words": "ranging in sizes from 12-18 months to 14 years",
+     "recall_words": "children's sizes 12-18 months through size 14"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "06260",
+    "score": 67.6
+   },
+   "bar": ""
+  },
+  {
+   "key": "ab40036c8923eaf4",
+   "product": "Insignia Air Fryers and Air Fryer Oven",
+   "us": [
+    "22125"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "22125",
+   "right": true,
+   "rule": "The doubter could not rule out another version.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Insignia Air Fryers",
+     "recall_words": "Insignia Air Fryers"
+    },
+    {
+     "kind": "name",
+     "listing_words": "n oven",
+     "recall_words": "n oven"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "model",
+     "listing_words": "NS-AF32MBK9-C",
+     "recall_words": "NS-AF32MBK9,",
+     "why": "The listing's model numbers end in -C, apparently Canadian versions, while the US notice lists them without that ending."
+    }
+   ],
+   "looked": [],
+   "search": {
+    "id": "22125",
+    "score": 191
+   },
+   "bar": ""
+  },
+  {
+   "key": "7e34719f4ee3b1c6",
+   "product": "Ionic smartwatch",
+   "us": [
+    "22089"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "22089",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "limit": "Only the following models and colors are included in this recall.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "FB503WTNV",
+     "recall_words": "Ionic FB503WTNV"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Ionic fitness-orientated smartwatch",
+     "recall_words": "Fitbit Ionic Smartwatch"
+    },
+    {
+     "kind": "look",
+     "listing_words": "Ink Blue and Ice Gray/Silver Gray",
+     "recall_words": "Ink Blue & Ice Gray/Silver Gray"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "22089",
+    "score": 175.5
+   },
+   "bar": ""
+  },
+  {
+   "key": "fd08dc0443cc1c55",
+   "product": "Norwex Ceramic Knives",
+   "us": [
+    "22122"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "22122",
+   "right": true,
+   "rule": "Only one matching fact, and pulling an item takes two.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Norwex Ceramic Knife",
+     "recall_words": "Norwex USA Recalls Ceramic Knives"
+    },
+    {
+     "kind": "look",
+     "listing_words": "ceramic blade and a bamboo wood handle",
+     "recall_words": "ceramic blade and bamboo handle"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "22122",
+    "score": 106.9
+   },
+   "bar": ""
+  },
+  {
+   "key": "cc8d9204631856ad",
+   "product": "METALLISK Espresso maker for cooktop, 0.4 l stainless steel",
+   "us": [
+    "22208"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "22208",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "limit": "The recalled espresso makers bear a date stamp between 2040 and 2204.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "IKEA",
+     "recall_words": "IKEA"
+    },
+    {
+     "kind": "name",
+     "listing_words": "METALLISK Espresso maker for cooktop",
+     "recall_words": "METALLISK Espresso Makers"
+    },
+    {
+     "kind": "look",
+     "listing_words": "stainless steel safety valve",
+     "recall_words": "stainless-steel safety valve"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "22208",
+    "score": 182
+   },
+   "bar": ""
+  },
+  {
+   "key": "81067e49b350020d",
+   "product": "Trek MY22 Speed Concept SLR bicycles, Trek MY21-MY22 Emonda SLR bicycles, and Bontrager Aeolus RSL VR-C handlebar/stems",
+   "us": [
+    "22209"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "22209",
+   "right": true,
+   "rule": "Two separate facts match: brand and name.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Trek",
+     "recall_words": "Trek"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Speed Concept SLR bicycles",
+     "recall_words": "Speed Concept SLR bicycles"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "22209",
+    "score": 454.7
+   },
+   "bar": ""
+  },
+  {
+   "key": "dc72f6a27eaa48e7",
+   "product": "KOYO Bounca the Squig Limited Edition Plush",
+   "us": [
+    "22067"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "22067",
+   "right": true,
+   "rule": "Two separate facts match: brand and name.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "KOYO",
+     "recall_words": "KOYO"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Bounca the Squig Limited Edition Plush",
+     "recall_words": "Bounca The Squig Limited Edition Plush"
+    },
+    {
+     "kind": "look",
+     "listing_words": "orange plush monster",
+     "recall_words": "orange plush toy monster"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "22067",
+    "score": 222.8
+   },
+   "bar": ""
+  },
+  {
+   "key": "2e38f9aa0a8f7255",
+   "product": "Aesop Post-Poo Drops and Various Aesop Oil Burner Blends",
+   "us": [
+    "22190"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "22190",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "limit": "Only the Aesop Post-Poo Drops in the kit are included in this recall.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "9319944009200",
+     "recall_words": "The UPC number 9319944009200"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Aesop Post-Poo Drops",
+     "recall_words": "Aesop USA Recalls Bathroom Deodorizing Drops"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Post-Poo Drops 100mL",
+     "recall_words": "Aesop Post-Poo Drops, a bathroom deodorizer in a 100 mL amber glass bottle"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "22190",
+    "score": 1228.2
+   },
+   "bar": "22190"
+  },
+  {
+   "key": "17e49e016c01ce90",
+   "product": "Evaporator Coil Drain Pans",
+   "us": [
+    "22193"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "24080",
+   "right": false,
+   "rule": "The doubter could not rule out another version.",
+   "limit": "This recall expansion includes certain units manufactured between January 2019 and February 2020 that were incorrectly marked.",
+   "facts": [
+    {
+     "kind": "name",
+     "listing_words": "Evaporator Coil Drain Pans",
+     "recall_words": "Evaporator coil drain pans"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "22193",
+    "score": 232.1
+   },
+   "bar": ""
+  },
+  {
+   "key": "4d9918deef83adac",
+   "product": "Backcountry Access Tracker4 Avalanche Transceiver",
+   "us": [
+    "22147"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "22147",
+   "right": true,
+   "rule": "The doubter could not rule out another version.",
+   "limit": "Only the transceivers with serial numbers beginning with 21H05 or 21H06 are affected by this recall.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Backcountry Access Tracker4 Avalanche Transceiver",
+     "recall_words": "Backcountry Access Avalanche Transceivers"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Tracker4",
+     "recall_words": "Tracker4"
+    },
+    {
+     "kind": "look",
+     "listing_words": "yellow/black",
+     "recall_words": "yellow and black"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "22147",
+    "score": 174.1
+   },
+   "bar": ""
+  },
+  {
+   "key": "65438b960935f5ef",
+   "product": "Certain Frigidaire and Electrolux Side-by-Side and Four-door refrigerators",
+   "us": [
+    "22143"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "22143",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "limit": "The following model numbers and their serial number ranges are included in this recall.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "ERMC2295AS",
+     "recall_words": "ERMC2295AS"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Frigidaire ice makers",
+     "recall_words": "Electrolux Recalls Frigidaire and Electrolux Refrigerators"
+    },
+    {
+     "kind": "name",
+     "listing_words": "frigidaire n electrolux side by",
+     "recall_words": "frigidaire n electrolux side by"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "22143",
+    "score": 237.9
+   },
+   "bar": ""
+  },
+  {
+   "key": "bc806749f8ee15c7",
+   "product": "PIEPS and Black Diamond Avalanche Transceivers and Beacons",
+   "us": [
+    "22194"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "22194",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "PIEPS",
+     "recall_words": "PIEPS"
+    },
+    {
+     "kind": "name",
+     "listing_words": "PIEPS PRO BT",
+     "recall_words": "PIEPS Pro BT"
+    },
+    {
+     "kind": "look",
+     "listing_words": "plastic with an LCD screen",
+     "recall_words": "plastic with an LCD screen"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "21108",
+    "score": 218.1
+   },
+   "bar": ""
+  },
+  {
+   "key": "8f799dccad8592f6",
+   "product": "Crate and Kids Thornhill Crib",
+   "us": [
+    "23717"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "23717",
+   "right": true,
+   "rule": "Two separate facts match: code and brand and name.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "304903",
+     "recall_words": "304-903"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "crate n",
+     "recall_words": "crate n"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Thornhill Crib",
+     "recall_words": "Thornhill Dark Brown and Natural Baby Cribs"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "23717",
+    "score": 119.9
+   },
+   "bar": ""
+  },
+  {
+   "key": "25782cd6a87da6b8",
+   "product": "Activity Loops",
+   "us": [
+    "22156"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "22156",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "limit": "This recall involves the Manhattan Toy Company's Activity Loops with model number 215210 and lot codes EAN or FCN.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "Model number 215210",
+     "recall_words": "model number 215210"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Activity Loops",
+     "recall_words": "Activity Loops"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "22156",
+    "score": 89
+   },
+   "bar": ""
+  },
+  {
+   "key": "15f67dc7a11edc6c",
+   "product": "Evaporator Coil Drain Pans",
+   "us": [
+    "22021"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "24080",
+   "right": false,
+   "rule": "The recall covers only some units.",
+   "limit": "This recall expansion includes certain units manufactured between January 2019 and February 2020 that were incorrectly marked.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Goodman",
+     "recall_words": "Goodman Manufacturing Company L.P."
+    },
+    {
+     "kind": "name",
+     "listing_words": "Evaporator Coil Drain Pans",
+     "recall_words": "Evaporator Coil Drain Pans"
+    }
+   ],
+   "differences": [],
+   "looked": [
+    {
+     "tool": "open_recall",
+     "asked": "24080"
+    }
+   ],
+   "search": {
+    "id": "22021",
+    "score": 273.2
+   },
+   "bar": ""
+  },
+  {
+   "key": "fda06baca1c54c15",
+   "product": "SIMU DMI6 HZ01 motors for window coverings",
+   "us": [
+    "23073"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "23073",
+   "right": true,
+   "rule": "Only one matching fact, and pulling an item takes two.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "SIMU DMI6 HZ01 motors",
+     "recall_words": "SIMU DMI6 Hz Motors"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "23073",
+    "score": 136
+   },
+   "bar": ""
+  },
+  {
+   "key": "ab7a4be56752933f",
+   "product": "DR Power Brand & Generac Brand electric start pressure washers",
+   "us": [
+    "22127"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "22127",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "limit": "The model and serial numbers are printed on a label located on the product's frame.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "DPW3100DEN",
+     "recall_words": "DPW3100DEN"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "DR Power",
+     "recall_words": "DR Power"
+    },
+    {
+     "kind": "name",
+     "listing_words": "DR Power Brand Pro 3100",
+     "recall_words": "DR Pressure Washer PRO 3100"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "22127",
+    "score": 459.9
+   },
+   "bar": ""
+  },
+  {
+   "key": "52d2ec59efb39567",
+   "product": "Matrix T1xe (TM522), Matrix T3x (TM509), and T3x (TM523) Treadmills",
+   "us": [
+    "22718"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "22718",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "limit": "The recalled treadmills were manufactured from January 2009 through January 2018.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "T1xe",
+     "recall_words": "T1xe"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Matrix",
+     "recall_words": "Matrix is printed on the treadmill console masts"
+    },
+    {
+     "kind": "look",
+     "listing_words": "straight power cord",
+     "recall_words": "a straight power cord with no power cord bracket"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "24743",
+    "score": 246.3
+   },
+   "bar": ""
+  }
+ ],
+ "near": [
+  {
+   "key": "c19142ab435fb0f6",
+   "product": "Spirit Halloween 48” Black Light Fixture with Bulb",
+   "us": [
+    "22154"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "No recall was named for this item.",
+   "facts": [],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "21043",
+    "score": 55.5
+   },
+   "bar": ""
+  },
+  {
+   "key": "89341ffaa2e8669f",
+   "product": "Bebe au Lait Wooden Teether Rings",
+   "us": [
+    "22087"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "No recall was named for this item.",
+   "facts": [],
+   "differences": [],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Bebe au Lait wooden teether"
+    }
+   ],
+   "search": {
+    "id": "89055",
+    "score": 53.9
+   },
+   "bar": ""
+  },
+  {
+   "key": "96a2850769aab8e4",
+   "product": "Optimus Gemini 2-Burner Gas Stove",
+   "us": [
+    "23004"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "20178",
+   "right": false,
+   "rule": "The doubter proved a different brand.",
+   "limit": "The model numbers of the recalled units are GG2004, GG2005, and GG2006 with date codes EBA20170525D-1, EBA20170525D-2, and EBA20170525D-3.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "2-Burner",
+     "recall_words": "2-Burner"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "brand",
+     "listing_words": "Optimus Gemini",
+     "recall_words": "Royal Gourmet",
+     "why": "The listing is for an Optimus stove, while the notice covers Royal Gourmet."
+    },
+    {
+     "kind": "product",
+     "listing_words": "2-Burner Gas Stove, used for outdoor living",
+     "recall_words": "Patio 2-Burner Propane Gas Grills with Side Shelves",
+     "why": "A cartridge-fed outdoor stove is not a patio gas grill with side shelves."
+    }
+   ],
+   "dispute": {
+    "between": "code",
+    "examiner": "No notice covers the Optimus Gemini 2-Burner stove. The closest, Optimus Nova/Nova+ (notice 11047), is a different model with a different serial range (QA prefix), and the Gemini is a two-burner stove.",
+    "doubter": "This is an Optimus Gemini gas stove, not a Royal Gourmet patio grill."
+   },
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Optimus Gemini 2-burner gas stove"
+    }
+   ],
+   "search": {
+    "id": "20178",
+    "score": 94.1
+   },
+   "bar": ""
+  },
+  {
+   "key": "36f1284eda6e1d7c",
+   "product": "DEWALT 12-inch Sliding Compound Miter Saws",
+   "us": [
+    "22196"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "01073",
+   "right": false,
+   "rule": "The doubter proved a different model.",
+   "limit": "The recalled miter saws have date codes from 9201 through 9340.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "dewalt 12 inch",
+     "recall_words": "dewalt 12 inch"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "model",
+     "listing_words": "DWS779",
+     "recall_words": "model numbers DW704 TY1 and DW705 TY1",
+     "why": "The listing's models are not the two models in the notice, which excludes all other DeWALT miter saws."
+    },
+    {
+     "kind": "version",
+     "listing_words": "2019 04 through 2022 04",
+     "recall_words": "date codes from 9201 through 9340",
+     "why": "The listing's saws have much later date codes than the recalled ones."
+    }
+   ],
+   "dispute": {
+    "between": "code",
+    "examiner": "The listing is DEWALT DWS779/DWS780/DHS790 saws, and none of the notices cover those models; the DEWALT notice 01073 covers different DW704/DW705 models from 1992-1993.",
+    "doubter": "The listing covers DWS and DHS models from 2019 to 2022, while this notice covers only the DW704 TY1 and DW705 TY1 with date codes 9201 through 9340."
+   },
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "DEWALT DWS779 DWS780 sliding compound miter saw"
+    }
+   ],
+   "search": {
+    "id": "01073",
+    "score": 128.2
+   },
+   "bar": ""
+  },
+  {
+   "key": "a9e0baf48d9216a0",
+   "product": "GE, Moffat, GE Profile, Insignia, and Haier brand free-standing and slide-in gas and electric ranges",
+   "us": [
+    "22028"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "22117",
+   "right": false,
+   "rule": "The doubter proved a different product.",
+   "limit": "This recall involves six models of GE-brand French Door Refrigerators with bottom freezers in fingerprint resistant stainless steel, which were manufactured from February 2020 through August 2021.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "ge",
+     "recall_words": "ge"
+    },
+    {
+     "kind": "name",
+     "listing_words": "brand free standing",
+     "recall_words": "brand free standing"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "product",
+     "listing_words": "free-standing and slide-in gas and electric ranges",
+     "recall_words": "French Door Refrigerators with bottom freezers",
+     "why": "The listing is for cooking ranges, but the notice covers refrigerators."
+    },
+    {
+     "kind": "model",
+     "listing_words": "JCB530SM",
+     "recall_words": "GFE26JYMKFFS",
+     "why": "The listed model numbers are not among the recalled models."
+    },
+    {
+     "kind": "size",
+     "listing_words": "24-inch (60.96 cm) and 30 inch (76.2 cm)",
+     "recall_words": "36 inches wide",
+     "why": "The ranges are narrower than the recalled refrigerators."
+    }
+   ],
+   "dispute": {
+    "between": "code",
+    "examiner": "No notice I found covers GE, Moffat, GE Profile, Insignia or Haier JCB-series ranges; the five notices and the follow-up search cover other makers or other GE products.",
+    "doubter": "The listing is for ranges, not the French door refrigerators in this recall."
+   },
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "GE free-standing slide-in range JCB"
+    }
+   ],
+   "search": {
+    "id": "22093",
+    "score": 163.7
+   },
+   "bar": ""
+  },
+  {
+   "key": "4bf3664ba0e44a10",
+   "product": "Hanna Andersson Baby Long Sleeved Wiggle Set (Style 66938) and Baby Ruffle Romper (Style 66919)",
+   "us": [
+    "22709",
+    "22710"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "No recall was named for this item.",
+   "facts": [],
+   "differences": [],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Hanna Andersson baby romper wiggle set recall"
+    }
+   ],
+   "search": {
+    "id": "12070",
+    "score": 112.7
+   },
+   "bar": ""
+  },
+  {
+   "key": "d8a14dc7d33c789e",
+   "product": "Body Glove Tandem Inflatable 2-Person Paddleboard",
+   "us": [
+    "23082"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "No recall was named for this item.",
+   "facts": [],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "11271",
+    "score": 48.5
+   },
+   "bar": ""
+  },
+  {
+   "key": "7ed5c3d1896cee34",
+   "product": "Cabela’s Outfitter and Big Horn tents",
+   "us": [
+    "22758"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "No recall was named for this item.",
+   "facts": [],
+   "differences": [],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Cabela's Ultimate Alaknak Outfitter tent wood stove"
+    },
+    {
+     "tool": "search_recalls",
+     "asked": "Westfield Outdoor tents stove jack recall"
+    }
+   ],
+   "search": {
+    "id": "10126",
+    "score": 47.3
+   },
+   "bar": ""
+  },
+  {
+   "key": "78433b63cfd66508",
+   "product": "Elektron BP-1 Power Handles",
+   "us": [
+    "22015"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "No recall was named for this item.",
+   "facts": [],
+   "differences": [],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Elektron BP-1 power handle"
+    }
+   ],
+   "search": {
+    "id": "",
+    "score": 0
+   },
+   "bar": ""
+  },
+  {
+   "key": "f24b61c0f7f962af",
+   "product": "Various Square D Plug on Neutral (PON) Loadcentres by Schneider Electric",
+   "us": [
+    "22159"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "No recall was named for this item.",
+   "facts": [],
+   "differences": [],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Square D Plug on Neutral loadcenter CQO"
+    },
+    {
+     "tool": "search_recalls",
+     "asked": "Square D QO load center Schneider Electric"
+    }
+   ],
+   "search": {
+    "id": "15050",
+    "score": 65.4
+   },
+   "bar": ""
+  },
+  {
+   "key": "6dc151edd3263579",
+   "product": "WarmWave and Hunter Oscillating Ceramic Tower Heaters",
+   "us": [
+    "22168"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "No recall was named for this item.",
+   "facts": [],
+   "differences": [],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "WarmWave Hunter HPQ15G-M ceramic tower heater"
+    }
+   ],
+   "search": {
+    "id": "06075",
+    "score": 83.6
+   },
+   "bar": ""
+  },
+  {
+   "key": "a7fded14a37a0240",
+   "product": "Horizon T101-05 Folding Treadmills",
+   "us": [
+    "23026"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "24743",
+   "right": false,
+   "rule": "The doubter proved a different brand.",
+   "limit": "The recalled treadmills were manufactured from March 2018 through January 2024.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "33-inch-wide",
+     "recall_words": "33-inch-wide"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "brand",
+     "listing_words": "Horizon Fitness",
+     "recall_words": "Matrix Fitness",
+     "why": "The listing names a different brand from the notice."
+    },
+    {
+     "kind": "size",
+     "listing_words": "55 inches long by 20 inches wide",
+     "recall_words": "60 inches long by 20 inches wide",
+     "why": "The running area is shorter than on the recalled treadmills."
+    },
+    {
+     "kind": "version",
+     "listing_words": "either TM734 or TM486",
+     "recall_words": "T1xe TM522 TM5221803xxxxx T3x TM523 TM5231906xxxxx T3xm TM725",
+     "why": "The serial number prefixes do not match any recalled model number."
+    }
+   ],
+   "dispute": {
+    "between": "code",
+    "examiner": "No notice covers a Horizon T101-05 folding treadmill; the Horizon notice (02145) covers 2000/2001 Paragon, Quantum and Omega models, and the other Horizon notice (10116) covers ellipticals.",
+    "doubter": "This is a Horizon T101-05 folding treadmill, while the notice covers only Matrix T1xe, T3x and T3xm commercial treadmills."
+   },
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Horizon T101 folding treadmill"
+    }
+   ],
+   "search": {
+    "id": "24743",
+    "score": 79.3
+   },
+   "bar": ""
+  },
+  {
+   "key": "5196425f7a835f25",
+   "product": "The Children’s Place Baby Boy Rompers",
+   "us": [
+    "22170"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "No recall was named for this item.",
+   "facts": [],
+   "differences": [],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Children's Place romper 3031536 3026902"
+    }
+   ],
+   "search": {
+    "id": "23257",
+    "score": 81.3
+   },
+   "bar": ""
+  },
+  {
+   "key": "7d95eb897cade58e",
+   "product": "Scholastic Canada Ltd. The Shake Look Touch book",
+   "us": [
+    "22181"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "No recall was named for this item.",
+   "facts": [],
+   "differences": [],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Scholastic Shake Look Touch book pom poms"
+    }
+   ],
+   "search": {
+    "id": "",
+    "score": 0
+   },
+   "bar": ""
+  },
+  {
+   "key": "ad9b71095e97e7bf",
+   "product": "NUK First Choice 240 mL Glass Baby Bottles",
+   "us": [
+    "22765"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "No recall was named for this item.",
+   "facts": [],
+   "differences": [],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "NUK First Choice glass baby bottle"
+    }
+   ],
+   "search": {
+    "id": "20740",
+    "score": 69.3
+   },
+   "bar": ""
+  },
+  {
+   "key": "52a24a1b9b6c4a3f",
+   "product": "Lambeth Outdoor Metal Torches - Knurled Floor Torch, Knurled Tabletop Torch, Hexagonal Floor Torch and Hexagonal Tabletop",
+   "us": [
+    "22707"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "No recall was named for this item.",
+   "facts": [],
+   "differences": [],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Lambeth outdoor metal torch"
+    }
+   ],
+   "search": {
+    "id": "13260",
+    "score": 89.2
+   },
+   "bar": ""
+  },
+  {
+   "key": "d8a58be9966fb9c1",
+   "product": "4moms MamaRoo Baby Swing (models 4M-005, 1026, and 1037) and RockaRoo Baby Rocker (model 4M-012)",
+   "us": [
+    "22200"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "13115",
+   "right": false,
+   "rule": "The doubter proved a different product.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "4moms",
+     "recall_words": "4moms"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "product",
+     "listing_words": "MamaRoo Baby Swing",
+     "recall_words": "Cotton Jersey Playard Sheets",
+     "why": "The listing is a baby swing and rocker, while the notice covers play yard sheets."
+    }
+   ],
+   "dispute": {
+    "between": "code",
+    "examiner": "None of the notices covers a 4moms MamaRoo swing or RockaRoo rocker; the only 4moms notice is for breeze play yard sheets, a different product.",
+    "doubter": "The listing is for 4moms swings and rockers, not the cream-colored play yard sheets in this notice."
+   },
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "4moms MamaRoo RockaRoo swing"
+    }
+   ],
+   "search": {
+    "id": "13115",
+    "score": 103.4
+   },
+   "bar": ""
+  },
+  {
+   "key": "0be307dad95d0500",
+   "product": "Kidoozie Brand My First Activity Desk",
+   "us": [
+    "22205"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "No recall was named for this item.",
+   "facts": [],
+   "differences": [],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Kidoozie My First Activity Desk"
+    }
+   ],
+   "search": {
+    "id": "05153",
+    "score": 66.5
+   },
+   "bar": ""
+  },
+  {
+   "key": "b793396e74ca1715",
+   "product": "Indigo Branded Papa Bear and Mama Bear Ceramic Mugs",
+   "us": [
+    "23053"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "No recall was named for this item.",
+   "facts": [],
+   "differences": [],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Indigo Papa Bear Mama Bear ceramic mug"
+    }
+   ],
+   "search": {
+    "id": "17010",
+    "score": 76.3
+   },
+   "bar": ""
+  },
+  {
+   "key": "1397e369c7a54311",
+   "product": "Sun Joe 24V-X2-17LM 48-Volt iON+ Cordless Lawn Mower Kit, 17-inch",
+   "us": [
+    "22213"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "No recall was named for this item.",
+   "facts": [],
+   "differences": [],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Sun Joe 24V-X2-17LM cordless lawn mower"
+    }
+   ],
+   "search": {
+    "id": "15153",
+    "score": 118.3
+   },
+   "bar": ""
+  },
+  {
+   "key": "a46f4678dc8c172a",
+   "product": "Powercom/Milcom Underwater Wireless Diver Units",
+   "us": [
+    "22191"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "No recall was named for this item.",
+   "facts": [],
+   "differences": [],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Powercom Milcom underwater wireless diver unit"
+    }
+   ],
+   "search": {
+    "id": "13207",
+    "score": 40
+   },
+   "bar": ""
+  },
+  {
+   "key": "c815d77c5a01df5a",
+   "product": "Carter’s brand one-piece yellow fleece footed pyjama with an all over heart design and an animal graphic",
+   "us": [
+    "23048"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "13167",
+   "right": false,
+   "rule": "The doubter proved a different model.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "carter s",
+     "recall_words": "carter s"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "size",
+     "listing_words": "12M. 195861313861. 18M. 195861313878. 24M. 195861313885",
+     "recall_words": "sold in sizes newborn, 3, 6 and 9 months",
+     "why": "The listing's sizes are 12, 18 and 24 months, none of which the notice covers."
+    },
+    {
+     "kind": "model",
+     "listing_words": "The style number is 1O102410",
+     "recall_words": "Baby B'gosh 414-208",
+     "why": "The listing's style number matches none of the recalled style numbers."
+    },
+    {
+     "kind": "product",
+     "listing_words": "yellow fleece footed pyjama",
+     "recall_words": "one-piece, footed cotton clothing",
+     "why": "The listed pyjama is fleece, while the recalled clothing is cotton."
+    }
+   ],
+   "dispute": {
+    "between": "code",
+    "examiner": "No notice names Carter's style 1O102410 or this yellow heart-and-animal fleece footed pyjama; the closest Carter's notice (13167) covers different styles and a zipper design.",
+    "doubter": "The listing is a fleece pyjama in 12 to 24 month sizes with a different style number, so it is not one of the recalled cotton infant items."
+   },
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Carter's fleece footed pajama heart animal 1O102410"
+    }
+   ],
+   "search": {
+    "id": "13167",
+    "score": 79.6
+   },
+   "bar": ""
+  },
+  {
+   "key": "d6355f81f1755d74",
+   "product": "Petzl PIRANA descenders",
+   "us": [
+    "22091"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "26347",
+   "right": false,
+   "rule": "The doubter proved a different product.",
+   "limit": "This recall involves the Petzl Nomic ice climbing axes (model U021AA00, serial numbers 17L 0000000 000 to 20F 9999999 999) and Ergonomic ice climbing axes (model U022AA00, serial numbers 18F 0000000 000 to 21L 9999999 999).",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "0000000",
+     "recall_words": "0000000"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "petzl",
+     "recall_words": "petzl"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "product",
+     "listing_words": "Petzl PIRANA descenders",
+     "recall_words": "Nomic and Ergonomic Ice Climbing Axes",
+     "why": "The listing is for canyoneering descenders, while the notice covers ice climbing axes."
+    }
+   ],
+   "dispute": {
+    "between": "code",
+    "examiner": "No notice found for Petzl PIRANA descenders; the search returned only harnesses, lanyards, axes, ropes and other descenders from different makers or models.",
+    "doubter": "These are Petzl PIRANA descenders, not the Nomic or Ergonomic ice axes in this notice."
+   },
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Petzl Pirana descender"
+    }
+   ],
+   "search": {
+    "id": "26347",
+    "score": 63.9
+   },
+   "bar": ""
+  },
+  {
+   "key": "c1874509dfedd618",
+   "product": "John Deere Lawn Tractors",
+   "us": [
+    "22756"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "No recall was named for this item.",
+   "facts": [],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "",
+    "score": 0
+   },
+   "bar": ""
+  },
+  {
+   "key": "a10a8ddcce90f6cd",
+   "product": "RH Illuminated Mirrors",
+   "us": [
+    "22102"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "20183",
+   "right": false,
+   "rule": "The doubter proved a different product.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "rh",
+     "recall_words": "rh"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "product",
+     "listing_words": "RH Illuminated Mirrors",
+     "recall_words": "Industrial Three-Panel Mirrors",
+     "why": "The listing is for lighted mirrors, while the recall covers a three-panel mirror collection."
+    },
+    {
+     "kind": "model",
+     "listing_words": "106715AGBR",
+     "recall_words": "41100011SILV",
+     "why": "None of the listing's SKUs match either recalled SKU."
+    },
+    {
+     "kind": "color",
+     "listing_words": "aged brass, antique pewter or dark steel finish",
+     "recall_words": "antique-black painted metal frame",
+     "why": "The listed finishes do not include the recalled antique-black frame."
+    }
+   ],
+   "dispute": {
+    "between": "code",
+    "examiner": "No RH illuminated mirror notice was found; the RH notices returned are for industrial three-panel mirrors, Venetian glass mirrors, furniture, chandeliers, baby mobiles and canopy beds, which are different products.",
+    "doubter": "These are RH Illuminated Mirrors with different SKUs, not the recalled Industrial Three-Panel Mirrors."
+   },
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "RH illuminated mirror"
+    }
+   ],
+   "search": {
+    "id": "20183",
+    "score": 62.7
+   },
+   "bar": ""
+  },
+  {
+   "key": "9ff220cb50152118",
+   "product": "Several versions of Clarks women’s shoes sold under the \"Breeze\" style name, as reflected below",
+   "us": [
+    "23036"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "No recall was named for this item.",
+   "facts": [],
+   "differences": [],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Clarks Breeze women's shoes"
+    }
+   ],
+   "search": {
+    "id": "09344",
+    "score": 83.3
+   },
+   "bar": ""
+  },
+  {
+   "key": "8428aaa7ececacd7",
+   "product": "Cuisinart Compact Blender & Juice Extractor Combo",
+   "us": [
+    "23056"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "No recall was named for this item.",
+   "facts": [],
+   "differences": [],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Cuisinart blender juice extractor CBJ-450C"
+    }
+   ],
+   "search": {
+    "id": "02041",
+    "score": 67.3
+   },
+   "bar": ""
+  },
+  {
+   "key": "6d65c31415f51be5",
+   "product": "Various Infant Winter Water Factory products",
+   "us": [
+    "22130"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "No recall was named for this item.",
+   "facts": [],
+   "differences": [],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Winter Water Factory infant garments"
+    },
+    {
+     "tool": "search_recalls",
+     "asked": "Winter Water Factory"
+    }
+   ],
+   "search": {
+    "id": "11089",
+    "score": 38.4
+   },
+   "bar": ""
+  },
+  {
+   "key": "a1c5d5bad43535c0",
+   "product": "Mittal International Brand Chenille Weave Baby Blankets in ochre, blush, blue, natural, taupe, grey, and spa/mint colours",
+   "us": [
+    "23018"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "No recall was named for this item.",
+   "facts": [],
+   "differences": [],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Mittal International chenille baby blanket"
+    }
+   ],
+   "search": {
+    "id": "23237",
+    "score": 60.1
+   },
+   "bar": ""
+  },
+  {
+   "key": "8bab51004f374d88",
+   "product": "SunVilla 10 foot Solar LED Market Umbrella",
+   "us": [
+    "22752"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "No recall was named for this item.",
+   "facts": [],
+   "differences": [],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "SunVilla solar LED umbrella"
+    }
+   ],
+   "search": {
+    "id": "10311",
+    "score": 68.1
+   },
+   "bar": ""
+  },
+  {
+   "key": "f78c468794439a27",
+   "product": "SNIGLAR Full-sized Crib",
+   "us": [
+    "11135"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "No recall was named for this item.",
+   "facts": [],
+   "differences": [],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "IKEA SNIGLAR crib"
+    },
+    {
+     "tool": "search_recalls",
+     "asked": "IKEA SNIGLAR full-size crib mattress support bolts"
+    },
+    {
+     "tool": "search_recalls",
+     "asked": "IKEA cribs recall 60091931"
+    }
+   ],
+   "search": {
+    "id": "79038",
+    "score": 77.6
+   },
+   "bar": ""
+  },
+  {
+   "key": "b4eefc94fdc27d4e",
+   "product": "Demdaco Microwavable Bowl Holders",
+   "us": [
+    "22144"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "No recall was named for this item.",
+   "facts": [],
+   "differences": [],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Demdaco microwavable bowl pot holder"
+    }
+   ],
+   "search": {
+    "id": "12084",
+    "score": 44.4
+   },
+   "bar": ""
+  },
+  {
+   "key": "cc7437542ff375ca",
+   "product": "ANTILOP children's high chair belt",
+   "us": [
+    "12079"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "No recall was named for this item.",
+   "facts": [],
+   "differences": [],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "IKEA ANTILOP high chair"
+    },
+    {
+     "tool": "search_recalls",
+     "asked": "ANTILOP highchair"
+    }
+   ],
+   "search": {
+    "id": "",
+    "score": 0
+   },
+   "bar": ""
+  },
+  {
+   "key": "db4fa5a92fd728d4",
+   "product": "26.6 cubic-foot Hisense brand Bottom Freezer, French Door Refrigerators in Stainless Steel",
+   "us": [
+    "22151"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "No recall was named for this item.",
+   "facts": [],
+   "differences": [],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Hisense RF26N6AFE refrigerator"
+    }
+   ],
+   "search": {
+    "id": "22117",
+    "score": 138.5
+   },
+   "bar": ""
+  },
+  {
+   "key": "9e4129e3d2aaffea",
+   "product": "B. toys Wooden Activity Toddler Walker - Walk 'n' Learn",
+   "us": [
+    "22103"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "No recall was named for this item.",
+   "facts": [],
+   "differences": [],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "B. toys wooden activity walker BX2008"
+    }
+   ],
+   "search": {
+    "id": "19184",
+    "score": 85.3
+   },
+   "bar": ""
+  },
+  {
+   "key": "b0fffcd65b6f6c3e",
+   "product": "Turbo Racer and Cloud Racer Playsets with Wooden Roof",
+   "us": [
+    "22706"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "09705",
+   "right": false,
+   "rule": "The doubter proved a different product.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Yardline Play Systems",
+     "recall_words": "Yardline Play Systems"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "product",
+     "listing_words": "outdoor playsets with a wooden roof",
+     "recall_words": "outdoor play set gliders designed to hang from home play equipment",
+     "why": "The listing is for whole playsets, while the notice recalls only hanging gliders sold as an accessory."
+    }
+   ],
+   "dispute": {
+    "between": "code",
+    "examiner": "No notice covers the Yardline Turbo Racer or Cloud Racer playsets. The Yardline notices are for green plastic gliders, a different accessory, and the other notices are for other makers.",
+    "doubter": "The recall covers only the green plastic gliders, not the playsets or their wooden roofs, though any green glider hanging on one of these sets should be checked."
+   },
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Yardline Play Systems playset"
+    }
+   ],
+   "search": {
+    "id": "09705",
+    "score": 103.6
+   },
+   "bar": ""
+  },
+  {
+   "key": "87247a97a8aa8ee9",
+   "product": "Kid O Hudson Glow Rattle",
+   "us": [
+    "22110"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "No recall was named for this item.",
+   "facts": [],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "",
+    "score": 0
+   },
+   "bar": ""
+  },
+  {
+   "key": "a247b7bb231d497b",
+   "product": "Professor Puzzle Rainbow Stacker Toy",
+   "us": [
+    "23049"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "No recall was named for this item.",
+   "facts": [],
+   "differences": [],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Professor Puzzle Rainbow Stacker"
+    }
+   ],
+   "search": {
+    "id": "25413",
+    "score": 61.7
+   },
+   "bar": ""
+  },
+  {
+   "key": "a82a9529e175f20a",
+   "product": "American Angler Electric Fillet Knife",
+   "us": [
+    "22042"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "21070",
+   "right": false,
+   "rule": "The doubter proved a different brand.",
+   "facts": [
+    {
+     "kind": "name",
+     "listing_words": "fillet",
+     "recall_words": "fillet"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "brand",
+     "listing_words": "American Angler",
+     "recall_words": "Rapala",
+     "why": "The listing is from a different maker than the recalled knife."
+    },
+    {
+     "kind": "product",
+     "listing_words": "American Angler Electric Fillet Knife",
+     "recall_words": "Rapala Rechargeable Fillet Knife",
+     "why": "The listing names a different fillet knife product."
+    },
+    {
+     "kind": "model",
+     "listing_words": "model number 32300",
+     "recall_words": "item number RRFN",
+     "why": "The listing's model number does not match the recalled item number."
+    }
+   ],
+   "dispute": {
+    "between": "code",
+    "examiner": "No recall notice names American Angler or its electric fillet knife model 32300; the closest results are a Rapala rechargeable knife and unrelated knives from other makers.",
+    "doubter": "This is an American Angler knife, model 32300, while the notice covers only the Rapala knife with item number RRFN."
+   },
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "American Angler Electric Fillet Knife"
+    }
+   ],
+   "search": {
+    "id": "21070",
+    "score": 71.3
+   },
+   "bar": ""
+  },
+  {
+   "key": "d05befa8949185c3",
+   "product": "Dooya External Battery for Cordless Window Blinds",
+   "us": [
+    "23057"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "No recall was named for this item.",
+   "facts": [],
+   "differences": [],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Dooya external battery cordless blinds"
+    }
+   ],
+   "search": {
+    "id": "07262",
+    "score": 50.9
+   },
+   "bar": ""
+  },
+  {
+   "key": "ad464165359072b8",
+   "product": "Leveret Cotton Terrycloth Hooded Bathrobes",
+   "us": [
+    "22145"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "No recall was named for this item.",
+   "facts": [],
+   "differences": [],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Leveret bathrobes"
+    }
+   ],
+   "search": {
+    "id": "06260",
+    "score": 67.6
+   },
+   "bar": ""
+  },
+  {
+   "key": "7e34719f4ee3b1c6",
+   "product": "Ionic smartwatch",
+   "us": [
+    "22089"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "No recall was named for this item.",
+   "facts": [],
+   "differences": [],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Fitbit Ionic smartwatch"
+    }
+   ],
+   "search": {
+    "id": "26046",
+    "score": 34.4
+   },
+   "bar": ""
+  },
+  {
+   "key": "fd08dc0443cc1c55",
+   "product": "Norwex Ceramic Knives",
+   "us": [
+    "22122"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "No recall was named for this item.",
+   "facts": [],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "10088",
+    "score": 40
+   },
+   "bar": ""
+  },
+  {
+   "key": "cc8d9204631856ad",
+   "product": "METALLISK Espresso maker for cooktop, 0.4 l stainless steel",
+   "us": [
+    "22208"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "No recall was named for this item.",
+   "facts": [],
+   "differences": [],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "IKEA METALLISK espresso maker"
+    }
+   ],
+   "search": {
+    "id": "19109",
+    "score": 70.9
+   },
+   "bar": ""
+  },
+  {
+   "key": "81067e49b350020d",
+   "product": "Trek MY22 Speed Concept SLR bicycles, Trek MY21-MY22 Emonda SLR bicycles, and Bontrager Aeolus RSL VR-C handlebar/stems",
+   "us": [
+    "22209"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "00192",
+   "right": false,
+   "rule": "The doubter proved a different version.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Trek",
+     "recall_words": "Trek"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "version",
+     "listing_words": "MY22 Speed Concept SLR",
+     "recall_words": "1999 model Trek and Klein road bikes",
+     "why": "The listing covers much later model years than the 1999 bikes in the notice."
+    },
+    {
+     "kind": "model",
+     "listing_words": "Bontrager Aeolus RSL VR-C Handlebar/Stem",
+     "recall_words": "Icon™ brand Havana™ and Bordeaux™ stems",
+     "why": "The listing's handlebar/stem is a different brand and model from the recalled Icon stems."
+    }
+   ],
+   "dispute": {
+    "between": "code",
+    "examiner": "None of the five notices, nor the two searches, shows a recall for the Trek Speed Concept SLR or Emonda SLR bicycles or the Bontrager Aeolus RSL VR-C handlebar/stems.",
+    "doubter": "The listing is for MY21 and MY22 Trek bikes and Bontrager carbon handlebar/stems, not 1999 bikes or Icon stems."
+   },
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Bontrager Aeolus RSL VR-C handlebar stem"
+    },
+    {
+     "tool": "search_recalls",
+     "asked": "Trek Emonda SLR Speed Concept SLR"
+    }
+   ],
+   "search": {
+    "id": "00192",
+    "score": 94.8
+   },
+   "bar": ""
+  },
+  {
+   "key": "dc72f6a27eaa48e7",
+   "product": "KOYO Bounca the Squig Limited Edition Plush",
+   "us": [
+    "22067"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "No recall was named for this item.",
+   "facts": [],
+   "differences": [],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "KOYO Bounca Squig plush"
+    }
+   ],
+   "search": {
+    "id": "26075",
+    "score": 58.7
+   },
+   "bar": ""
+  },
+  {
+   "key": "2e38f9aa0a8f7255",
+   "product": "Aesop Post-Poo Drops and Various Aesop Oil Burner Blends",
+   "us": [
+    "22190"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "No recall was named for this item.",
+   "facts": [],
+   "differences": [],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Aesop"
+    }
+   ],
+   "search": {
+    "id": "21736",
+    "score": 54.1
+   },
+   "bar": ""
+  },
+  {
+   "key": "4d9918deef83adac",
+   "product": "Backcountry Access Tracker4 Avalanche Transceiver",
+   "us": [
+    "22147"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "No recall was named for this item.",
+   "facts": [],
+   "differences": [],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Backcountry Access Tracker4 transceiver"
+    }
+   ],
+   "search": {
+    "id": "05527",
+    "score": 111.2
+   },
+   "bar": ""
+  },
+  {
+   "key": "65438b960935f5ef",
+   "product": "Certain Frigidaire and Electrolux Side-by-Side and Four-door refrigerators",
+   "us": [
+    "22143"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "11016",
+   "right": false,
+   "rule": "The doubter proved a different product.",
+   "limit": "Model and serial numbers for the slide-in ranges can be found inside the oven door on the left side of the unit or on the underside surface on cooktop models.",
+   "facts": [
+    {
+     "kind": "name",
+     "listing_words": "frigidaire n electrolux",
+     "recall_words": "frigidaire n electrolux"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "product",
+     "listing_words": "Side-by-Side and Four-door refrigerators",
+     "recall_words": "smoothtop electric cooktops",
+     "why": "The listing is for refrigerators, while the notice covers cooktops and slide-in ranges."
+    },
+    {
+     "kind": "model",
+     "listing_words": "FRSS2323AD",
+     "recall_words": "GLEC30S9EB GLEC36S9EB",
+     "why": "The listing's model numbers do not appear among the recalled models."
+    }
+   ],
+   "dispute": {
+    "between": "code",
+    "examiner": "None of the notices lists the listed Frigidaire or Electrolux models (ERMC2295AS, FRSS2323AD/AS/AW, FRSS2633AS, PRMC2285AF); the closest notice, 24110, covers different Frigidaire side-by-side models.",
+    "doubter": "These are refrigerators, but the notice recalls only electric cooktops and slide-in ranges."
+   },
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Frigidaire Electrolux refrigerator FRSS2323AS ERMC2295AS"
+    }
+   ],
+   "search": {
+    "id": "24110",
+    "score": 93.8
+   },
+   "bar": ""
+  },
+  {
+   "key": "8f799dccad8592f6",
+   "product": "Crate and Kids Thornhill Crib",
+   "us": [
+    "23717"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "24209",
+   "right": false,
+   "rule": "The doubter proved a different product.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "crate n",
+     "recall_words": "crate n"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "product",
+     "listing_words": "Thornhill Crib",
+     "recall_words": "Hampshire Cribs",
+     "why": "The listing is for the Thornhill crib, while the notice covers the Hampshire crib."
+    },
+    {
+     "kind": "model",
+     "listing_words": "The product SKU is 304903",
+     "recall_words": "SKU numbers 246898, 534758, 534987, 535020 and 405394",
+     "why": "The listed SKU is not one of the recalled SKUs."
+    }
+   ],
+   "dispute": {
+    "between": "code",
+    "examiner": "No recall notice names the Crate and Kids Thornhill Crib; the only crib notice found is for Crate & Barrel Hampshire Cribs, a different product from a different line.",
+    "doubter": "This is a Thornhill crib with SKU 304903, not a Hampshire crib with one of the recalled SKUs."
+   },
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Crate and Kids Thornhill Crib"
+    }
+   ],
+   "search": {
+    "id": "24209",
+    "score": 68
+   },
+   "bar": ""
+  },
+  {
+   "key": "25782cd6a87da6b8",
+   "product": "Activity Loops",
+   "us": [
+    "22156"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "No recall was named for this item.",
+   "facts": [],
+   "differences": [],
+   "looked": [],
+   "search": {
+    "id": "",
+    "score": 0
+   },
+   "bar": ""
+  },
+  {
+   "key": "fda06baca1c54c15",
+   "product": "SIMU DMI6 HZ01 motors for window coverings",
+   "us": [
+    "23073"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "No recall was named for this item.",
+   "facts": [],
+   "differences": [],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "SIMU DMI6 motor"
+    }
+   ],
+   "search": {
+    "id": "17743",
+    "score": 42
+   },
+   "bar": ""
+  },
+  {
+   "key": "ab7a4be56752933f",
+   "product": "DR Power Brand & Generac Brand electric start pressure washers",
+   "us": [
+    "22127"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "No recall was named for this item.",
+   "facts": [],
+   "differences": [],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "DR Power Generac pressure washer electric start"
+    },
+    {
+     "tool": "search_recalls",
+     "asked": "Generac 3125 CON GAS PW pressure washer"
+    },
+    {
+     "tool": "open_recall",
+     "asked": "26494"
+    }
+   ],
+   "search": {
+    "id": "26494",
+    "score": 201.3
+   },
+   "bar": ""
+  }
+ ]
+}
