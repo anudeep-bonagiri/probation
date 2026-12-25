@@ -74,8 +74,8 @@ dialog::backdrop { background: rgb(35 38 31 / .55); }
 .paper h2 { font-size: clamp(28px, 4vw, 42px); font-weight: 520; line-height: 1.08; letter-spacing: -.02em; padding-right: 44px; text-wrap: balance; }
 .paper h2.pull { color: var(--red); }
 .why { padding-top: 8px; max-width: 62ch; font-size: 18px; }
-.limit { padding-top: 8px; max-width: 66ch; } .limit b { font-weight: 600; } .limit q { font-weight: 560; }
-.argue { margin-top: 16px; padding: 14px 18px 16px; background: #efeee6; max-width: 68ch; } .argue h3 { font-size: 18px; font-weight: 600; } .argue p { padding-top: 6px; }
+.limit { padding-top: 8px; max-width: 66ch; } .limit b { font-weight: 600; } .limit q { font-weight: 400; }
+.argue { margin-top: 16px; padding: 14px 18px 16px; background: #efeee6; max-width: 68ch; } .argue h3 { font-size: 18px; font-weight: 600; } .argue p { padding-top: 6px; } .argue + .fine { padding-top: 14px; }
 .pair { display: grid; gap: 22px clamp(20px, 4vw, 44px); padding: 22px 0 14px; }
 .pair h3 { font-size: 15px; font-weight: 560; color: var(--soft); padding-bottom: 6px; }
 .pair section > p + p { padding-top: 6px; }
