@@ -19,4 +19,6 @@ Of the 40 real cases the agent said "pull it" to 10 and "check the label" to 28,
 
 **A finding about barcodes.** The one wrong barcode accusation comes from the government feed: a children's foam roller's barcode (021196051706) is filed under a leaf blower recall (24222) as well as its own (24221).
 
+**Who checked, and when.** The near misses were read against the other recalls by Claude, not by a person. 12 of them reuse notices from the first test. The rules were committed at 14:46:13, 2.5 minutes after the failed result was at 14:43:45, so they were written knowing it.
+
 Cost of this run: $0.23. Total so far: $0.61.

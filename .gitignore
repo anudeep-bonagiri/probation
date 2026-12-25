@@ -32,3 +32,4 @@ docs/ENTRY.json
 docs/script.json
 state/
 *.tsbuildinfo
+AGENTS.md
