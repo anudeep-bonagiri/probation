@@ -26,7 +26,7 @@ export function Other({ onClose }: { onClose: () => void }) {
           <label>What does the listing or label say?<textarea name="text" maxLength={1500} rows={3} placeholder="Color, size, model number" /></label>
         </> : <>
           <label>Your product export<input name="file" type="file" accept=".csv,.json,text/csv,application/json" required /></label>
-          <p className="fine">The CSV that Shopify's Export button makes, or any CSV with a title column. Up to 250 items. The file is not kept. <a href="/api/list">Get a made-up one to try</a></p>
+          <p className="fine">The CSV that Shopify's Export button makes, or any CSV with a title column. Up to 250 items. The file is not kept. <a href={`/api/list`} download="made-up-shop.csv">Get a made-up one to try</a></p>
         </>}
         <button className="go" disabled={busy}>{busy ? "Checking" : "Check it"}</button>
       </form>

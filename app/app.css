@@ -94,7 +94,7 @@ input, textarea { width: 100%; min-height: 50px; padding: 12px; border: 1.5px so
 .how h1 { font-size: clamp(30px, 4.4vw, 48px); padding: 14px 0 10px; } .how h2 { font-size: 27px; font-weight: 520; line-height: 1.15; letter-spacing: -.012em; padding: 46px 0 8px; } .how h2 + p, .how p + p { padding-top: 8px; } .how p, .how li { max-width: 66ch; }
 .how ul, .how ol { padding-left: 20px; display: grid; gap: 6px; padding-top: 8px; }
 .how svg { display: block; width: 100%; height: auto; margin-top: 18px; } .how body { background: var(--paper); }
-.scroll { overflow-x: auto; } table { border-collapse: collapse; margin-top: 14px; width: 100%; min-width: 440px; } th, td { text-align: left; padding: 9px 14px 9px 0; border-bottom: 1px solid #b9c0bb; vertical-align: top; } th { font-weight: 560; } td + td, th + th { font-variant-numeric: tabular-nums; }
+.scroll { overflow-x: auto; } table { border-collapse: collapse; margin-top: 14px; width: 100%; } th, td { text-align: left; padding: 9px 14px 9px 0; border-bottom: 1px solid #b9c0bb; vertical-align: top; } th { font-weight: 560; } td:nth-child(n + 2) { white-space: nowrap; } .scroll + p { padding-top: 14px; } td + td, th + th { font-variant-numeric: tabular-nums; }
 
 @media (hover: hover) { .rail .tag:not(:disabled):hover { filter: brightness(1.04); } .go:hover:not(:disabled) { background: #9d1d1a; } .quiet:hover { background: #fff; } }
 @media (min-width: 700px) {
@@ -105,13 +105,14 @@ input, textarea { width: 100%; min-height: 50px; padding: 12px; border: 1.5px so
 }
 @media (min-width: 900px) {
   .wall.first { grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); grid-template-rows: auto 1fr auto auto 1fr; column-gap: 40px; }
-  .first { --clear: 0px; } .first::before { -webkit-mask-image: linear-gradient(90deg, #0000 47%, #000 53%); mask-image: linear-gradient(90deg, #0000 47%, #000 53%); }
+  .first { --clear: 0px; } .first::before { -webkit-mask-image: linear-gradient(90deg, #0000 47%, #000 53%), linear-gradient(#0000 54px, #000 84px); mask-image: linear-gradient(90deg, #0000 47%, #000 53%), linear-gradient(#0000 54px, #000 84px); -webkit-mask-composite: source-in; mask-composite: intersect; }
   .first header { grid-column: 1 / -1; } .first h1 { grid-row: 3; align-self: end; } .first .bar { grid-row: 4; position: static; justify-content: start; margin: 0; padding: 18px 0 0; background: none; box-shadow: none; } .first .bar p { text-align: left; font-size: 20px; }
   .first .hero { grid-column: 2; grid-row: 2 / 6; width: min(34vw, 420px, 58svh); } .hero .tag.big { left: -84px; width: 190px; padding: 36px 18px 14px; } .tag.big b { font-size: 19px; } .tag.big em { font-size: 54px; } .hero .slip { right: -46px; font-size: 17px; padding: 12px 18px; }
 }
 @media (min-width: 700px) and (max-width: 899px) { .first .hero { width: min(48vw, 380px, 46svh); } .hero .tag.big { left: -70px; width: 180px; } }
 @media (min-width: 1100px) { .rail { grid-template-columns: repeat(8, minmax(0, 1fr)); } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition: none !important; } }
+.how details { border-bottom: 1px solid #b9c0bb; } .how details div { padding: 0 0 16px 20px; } .how .bar { margin-top: 30px; } .how a.go { min-height: 54px; text-decoration: none; }
 .how .parts { list-style: none; padding: 22px 0 14px; display: grid; gap: 12px; }
 .how .parts li { max-width: none; background: linear-gradient(178deg, #efd9a4, var(--manila) 40%); padding: 14px 18px 16px; clip-path: polygon(0 0, calc(100% - 16px) 0, 100% 16px, 100% 100%, 0 100%); }
 .how .parts b { font-size: 21px; font-weight: 560; } .how .parts span { margin-left: 10px; font-size: 15px; color: var(--soft); } .how .parts p { padding-top: 2px; }

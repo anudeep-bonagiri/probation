@@ -1,5 +1,6 @@
 "use client";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import Link from "next/link";
 import { Other } from "./other.tsx";
 import { Sheet } from "./sheet.tsx";
 import type { Shown } from "./shown.ts";
@@ -63,7 +64,7 @@ export function Board({ listings, recalls, live, hero }: { listings: Tag[]; reca
 
   return (
     <main className={phase === "hero" ? "wall first" : "wall"}>
-      <header><strong>Still For Sale</strong><nav><a href="/how">How it works</a></nav></header>
+      <header><strong>Still For Sale</strong><nav><Link href="/how">How it works</Link></nav></header>
 
       {phase === "hero" ? <>
         <h1>Find the recalled products your shop is still selling</h1>
@@ -105,7 +106,7 @@ export function Board({ listings, recalls, live, hero }: { listings: Tag[]; reca
         </div>
       </>}
 
-      {open && items[open] && <Sheet item={items[open]} onClose={() => setOpen(undefined)} next={at >= 0 && at < flagged.length - 1 ? () => setOpen(flagged[at + 1].id) : undefined} shop={end?.saved ? undefined : `/api/shop?visit=${visit.current}`} sample />}
+      {open && items[open] && <Sheet item={items[open]} onClose={() => setOpen(undefined)} next={at >= 0 && at < flagged.length - 1 ? () => setOpen(flagged[at + 1].id) : undefined} visit={end?.saved ? undefined : visit.current} sample />}
       {other && <Other onClose={() => setOther(false)} />}
     </main>
   );

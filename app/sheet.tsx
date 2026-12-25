@@ -10,8 +10,19 @@ const STEP: Record<string, string> = { found: "Finder", examined: "Examiner", do
 export function Dialog({ label, onClose, children }: { label: string; onClose: () => void; children: ReactNode }) {
   const d = useRef<HTMLDialogElement>(null);
   useEffect(() => { const x = d.current; if (x && !x.open) x.showModal(); return () => x?.close(); }, []);
+  useEffect(() => { d.current?.scrollTo(0, 0); }, [label]);
   return <dialog ref={d} aria-label={label} onCancel={(e) => { e.preventDefault(); onClose(); }} onClick={(e) => { if (e.target === d.current) onClose(); }}><div className="paper"><button className="x" onClick={onClose} aria-label="Close">×</button>{children}</div></dialog>;
 }
+
+/** The gate's rule in the words of someone standing in the shop. */
+const plainly = (rule: string) => rule.startsWith("The doubter could not") ? "It looks the same, but the listing does not say which version it is."
+  : /^The doubter found a different (size|color)/.test(rule) ? `It looks the same, but the ${/size|color/.exec(rule)![0]} is not one the recall names.`
+  : rule.startsWith("The recall covers only some") ? "It looks the same, but only some of these were recalled."
+  : rule.startsWith("Only one matching") ? "One thing matches, and pulling an item takes two."
+  : rule.startsWith("The second look") ? "It looks the same, but the second look did not finish." : rule;
+/** Drops a quote mark that has lost its partner. */
+const bare = (s: string) => { const t = s.trim(); return (t.match(/["\u201c\u201d]/g)?.length ?? 0) === 2 && /^["\u201c].*["\u201d]$/.test(t) ? t.slice(1, -1) : t; };
+const first = (s: string) => /^.{20,220}?[.!?](?=\s|$)/.exec(s)?.[0] ?? s;
 
 /** Marks the quoted words inside a text. The quotes were found by code, so they are really there. */
 function Marked({ text, quotes }: { text: string; quotes: string[] }) {
@@ -35,7 +46,7 @@ function excerpt(text: string, quotes: string[]): string {
   return out.length > 420 ? `${out.slice(0, 420).replace(/\s\S*$/, "")} ...` : out;
 }
 
-export function Sheet({ item: x, onClose, next, sample, shop, from = "The listing" }: { item: Shown; onClose: () => void; next?: () => void; sample?: boolean; shop?: string; from?: string }) {
+export function Sheet({ item: x, onClose, next, sample, visit, from = "The listing" }: { item: Shown; onClose: () => void; next?: () => void; sample?: boolean; visit?: string; from?: string }) {
   const r = x.recall, strong = x.facts.filter((f) => f.kind !== "look"), quotes = x.facts.map((f) => f.recall_words), mine = x.facts.map((f) => f.listing_words);
   const clash = x.differences[0], listing = `${x.title}. ${x.text}`;
   return (
@@ -43,7 +54,7 @@ export function Sheet({ item: x, onClose, next, sample, shop, from = "The listin
       <h2 className={x.answer}>{sample || x.answer === "none" ? SAY[x.answer] : "Looks like a recalled product. Check the label."}</h2>
       {x.answer !== "none" && x.answer !== "person" && <p className="why">{
         x.answer === "pull" ? `${strong.length === 3 ? "Three" : "Two"} separate things match: ${list(strong.map((f) => NAME[f.kind]))}. The recall names no batch or date limits.`
-        : <>{x.rule}{x.lookFor && <> Look for: <q>{x.lookFor.replace(/^["\u201c]|["\u201d]$/g, "")}</q></>}</>}</p>}
+        : <>{plainly(x.rule)}{x.lookFor && <> Look for: <q>{bare(x.lookFor)}</q></>}</>}</p>}
       {(x.answer === "none" || x.answer === "person") && <p className="why">{x.rule}{clash && <> The listing says <q>{clash.listing_words}</q>, the recall says <q>{clash.recall_words}</q>.</>}</p>}
       <div className="pair">
         <section data-sample><h3>{from}</h3>
@@ -53,10 +64,11 @@ export function Sheet({ item: x, onClose, next, sample, shop, from = "The listin
           {r.photo && x.answer !== "none" && <img key={r.photo} src={r.photo} alt={r.photoCaption || r.name} loading="lazy" onError={(e) => { e.currentTarget.remove(); }} />}
           <p><b><Marked text={r.name} quotes={quotes} /></b></p>
           <p><Marked text={excerpt(r.text, quotes)} quotes={quotes} /></p>
+          {r.hazard && x.answer !== "none" && <p>{first(r.hazard)}</p>}
           <p className="fine"><a href={r.url} target="_blank" rel="noopener noreferrer">Read it at cpsc.gov</a>{r.photo && x.answer !== "none" && " Photo: CPSC"}</p></section>}
       </div>
-      <details><summary>What the agent did</summary><ul>{x.steps.map((s) => <li key={s.step}><b>{STEP[s.step]}</b> {s.note}{s.reused ? "" : s.ms > 50 ? `, ${(s.ms / 1000).toFixed(1)} s` : ""}{s.turn > 1 ? `, on try ${s.turn}` : ""}</li>)}
-        {x.answer === "pull" && sample && <li><b>Runner</b> took it down, then read the shop again{shop && <>: <a href={shop} target="_blank" rel="noopener noreferrer">the shop's list now</a></>}</li>}</ul></details>
+      <details key={x.id}><summary>What the agent did</summary><ul>{x.steps.map((s) => <li key={s.step}><b>{STEP[s.step]}</b> {s.note}{s.reused ? "" : s.ms > 50 ? `, ${(s.ms / 1000).toFixed(1)} s` : ""}{s.turn > 1 ? `, on try ${s.turn}` : ""}</li>)}
+        {x.answer === "pull" && sample && <li><b>Runner</b> took it down, then read the shop again{visit && <>: <a href={`/api/shop?visit=${visit}`} target="_blank" rel="noopener noreferrer">the shop's list now</a></>}</li>}</ul></details>
       {next && <button className="go" onClick={next}>Next one</button>}
     </Dialog>
   );

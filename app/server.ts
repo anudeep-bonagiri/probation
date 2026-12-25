@@ -19,13 +19,15 @@ export function liveStore(): Promise<Store> | undefined {
 }
 const secret = () => createHash("sha256").update(`limits ${process.env.SUPABASE_SERVICE_ROLE_KEY ?? process.env.ANTHROPIC_API_KEY ?? ""}`).digest("hex");
 export const limits = (s: Store) => new Limits(s, secret());
-export const who = (r: Request) => (r.headers.get("x-vercel-forwarded-for") ?? r.headers.get("x-forwarded-for") ?? "local").split(",")[0].trim();
+/** One visitor, for counting. The page is served through a proxy, so many people can arrive from one address: the browser's name is added to tell them apart. The daily total is what really guards the cost. */
+export const who = (r: Request) => `${(r.headers.get("x-forwarded-for") ?? r.headers.get("x-real-ip") ?? "local").split(",")[0].trim()} ${(r.headers.get("user-agent") ?? "").slice(0, 300)}`;
 export const visitId = (x: unknown): string | undefined => (typeof x === "string" && /^[a-f0-9]{20}$/.test(x) ? x : undefined);
 
-/** Only this site's own pages may start paid work. */
+/** Only this site's own pages may start paid work. The browser says so itself, which also holds when a proxy changes the host name. */
 export function sameSite(r: Request): boolean {
+  const said = r.headers.get("sec-fetch-site"); if (said) return said === "same-origin";
   const origin = r.headers.get("origin"), host = r.headers.get("x-forwarded-host") ?? r.headers.get("host");
-  try { return !!origin && new URL(origin).host === host; } catch { return false; }
+  try { return !!origin && (new URL(origin).host === host || origin === "https://anudeepb.tech"); } catch { return false; }
 }
 export async function smallJson(r: Request, most = 5000): Promise<any> {
   const text = await r.text(); if (text.length > most) return undefined;

@@ -4,8 +4,8 @@ import { GiveUp } from "./model.ts";
 import type { Store } from "./store.ts";
 
 export const LIMITS = {
-  /** Paid model calls in one day, all visitors together. At the measured price that is about $1. */
-  callsPerDay: 360,
+  /** Paid model calls in one day, all visitors together. At the measured price of $0.0016 a call that is about $1. */
+  callsPerDay: 600,
   sampleRunsPerVisitor: 3, itemsPerVisitor: 8, listsPerVisitor: 3,
 };
 
