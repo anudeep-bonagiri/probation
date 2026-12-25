@@ -29,6 +29,7 @@ const SOME = [
   /\bcertain\b|\bVINs?\b|\bbatch|\blot (?:numbers?|codes?)|\bdate (?:codes?|stamps?)|\bproduction dates?|\bdates? of (?:manufacture|production)/i,
   /\b(?:manufactur|produc|assembl|made|built)\w* (?:dates?\b|(?:between|from|in|on|before|after|prior to|during)(?: the)?(?: \w+ of)? (?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec|spring|summer|fall|winter|\d))/i,
   /\bserial (?:numbers?|nos?\.?)[^.]{0,90}\b(?:rang\w*|between|from|begin\w*|start\w*|within|through|thru|ending)\b|\bserial number\(?s?\)?(?: or)? range|\bserial (?:break|prefix|code|suffix|range)|\bdates? rang(?:e|ing)\b|\bmodel and serial numbers? (?:within|in|are|listed)/i,
+  /\bserial numbers?\b[^.]{0,130}\bare included\b|\bserial numbers? [^.]{0,60}\d[^.]{0,30} (?:to|through|thru) \w*\d/i,
   /\b(?:first|last) (?:\w+ )?(?:digits|numbers|characters)\b[^.]{0,80}\b(?:serial|code|number)/i,
   /\bonly\b[^.]{0,120}\b(?:included|affected|subject|recalled|involved)\b|\b(?:sold|included|involved) only\b|\b(?:not|n't) (?:apply|included|affected|subject|involved|part of (?:this|the) recall)\b/i,
   /\bcodes? ["\u201c]?[\w/-]*\d[\w/-]*["\u201d]? (?:to|through|thru|and later|or later|or earlier)\b|\b(?:purchased|sold) (?:before|after|prior to|between)\b/i,

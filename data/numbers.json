@@ -1,0 +1,70 @@
+{
+ "recalls": {
+  "total": 1625,
+  "pulled": "2026-12-25T01:49:25.693Z",
+  "barcodeField": 55,
+  "usableBarcode": 53,
+  "someUnitsOnly": 540,
+  "withCode": 1119
+ },
+ "first": {
+  "agent": {
+   "found": 40,
+   "wrong": 7,
+   "pull": 6,
+   "check": 34
+  },
+  "names": {
+   "found": 38,
+   "wrong": 10
+  },
+  "barcode": {
+   "found": 3,
+   "wrong": 0
+  }
+ },
+ "second": {
+  "agent": {
+   "found": 37,
+   "wrong": 0,
+   "pull": 10,
+   "check": 28
+  },
+  "names": {
+   "found": 36,
+   "wrong": 2
+  },
+  "barcode": {
+   "found": 2,
+   "wrong": 1
+  }
+ },
+ "final": {
+  "finds": 155,
+  "nearMisses": 146,
+  "seconds": 2.381,
+  "calls": 456,
+  "usd": 0.8985,
+  "agent": {
+   "found": 147,
+   "falseAlarms": 1,
+   "wrongRecallNamed": 2,
+   "pullOnFinds": 61,
+   "checkOnFinds": 88,
+   "pullOnNearMisses": 0,
+   "pullTooStrong": 6
+  },
+  "nameMatching": {
+   "found": 133,
+   "falseAlarms": 15
+  },
+  "barcode": {
+   "found": 5,
+   "falseAlarms": 0
+  }
+ },
+ "stress": {
+  "ok": 24,
+  "of": 24
+ }
+}

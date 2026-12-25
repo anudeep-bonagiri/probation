@@ -1,0 +1,7958 @@
+{
+ "summary": {
+  "ran": "2026-12-25T01:47:41.988Z",
+  "finds": 155,
+  "nearMisses": 146,
+  "rightRecallInFinderFive": 155,
+  "agent": {
+   "found": 147,
+   "wrongRecallNamed": 2,
+   "notChecked": 0,
+   "falseAlarms": 1,
+   "pullOnFinds": 61,
+   "checkOnFinds": 88,
+   "pullOnNearMisses": 0,
+   "checkOnNearMisses": 1
+  },
+  "nameMatching": {
+   "cutoff": 0.508326539687492,
+   "found": 133,
+   "falseAlarms": 15
+  },
+  "barcode": {
+   "found": 5,
+   "falseAlarms": 0
+  },
+  "calls": 456,
+  "usd": 0.8985,
+  "medianSecondsPerItem": 2.381
+ },
+ "finds": [
+  {
+   "key": "a04b5f7d9061853e",
+   "product": "Fisher-Price Brunch and Go Stroller Toy",
+   "us": [
+    "25215"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "25215",
+   "right": true,
+   "rule": "Two separate facts match: code and name and brand.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "model number HGB85",
+     "recall_words": "model number (HGB85)"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Brunch and Go Stroller Toy",
+     "recall_words": "Brunch & Go Stroller Toys"
+    },
+    {
+     "kind": "look",
+     "listing_words": "plush avocado toast toy",
+     "recall_words": "pretend avocado toast"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Fisher-Price",
+     "recall_words": "Fisher-Price"
+    }
+   ],
+   "differences": [],
+   "name": "25215",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "bf2083cf8b1790f3",
+   "product": "RIDGID 18 brushless 21-degree and 30-degree framing nailers",
+   "us": [
+    "25416"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "25416",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "R09894",
+     "recall_words": "R09894 - 18Volt Brushless 21-Degree Framing Nailer"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "RIDGID 18 brushless",
+     "recall_words": "RIDGID 18Volt Brushless"
+    },
+    {
+     "kind": "name",
+     "listing_words": "21-degree framing nailer",
+     "recall_words": "21-Degree Framing Nailer"
+    }
+   ],
+   "differences": [],
+   "name": "25416",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "6e50f4ba21110d66",
+   "product": "BMC Kaius 01 Bicycles and Framesets",
+   "us": [
+    "25177"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "25177",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "BMC USA Kaius 01",
+     "recall_words": "BMC-branded Kaius 01"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Kaius 01",
+     "recall_words": "Kaius 01 bicycles and framesets"
+    }
+   ],
+   "differences": [],
+   "name": "25177",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "815cfb3d4f2359e8",
+   "product": "PIEPS Pro IPS avalanche transceivers",
+   "us": [
+    "25077"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "25077",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "first four digits between the range of 2326 – 2445",
+     "recall_words": "first four numbers in the transceivers' serial number range from 2326 through 2445"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "PIEPS Pro IPS avalanche transceivers",
+     "recall_words": "PIEPS Pro IPS Avalanche Transceivers"
+    },
+    {
+     "kind": "name",
+     "listing_words": "the product/model name “PRO IPS”",
+     "recall_words": "PRO IPS in white lettering"
+    },
+    {
+     "kind": "look",
+     "listing_words": "black plastic with a digital display",
+     "recall_words": "black plastic with an LCD screen"
+    }
+   ],
+   "differences": [],
+   "name": "25077",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "e948a64b8af1609e",
+   "product": "Audiovisual Carts by Luxor Workspaces LLC",
+   "us": [
+    "23177"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "23177",
+   "right": true,
+   "rule": "Two separate facts match: code and brand.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "AVJ42",
+     "recall_words": "AVJ42"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Luxor Workspaces LLC",
+     "recall_words": "Luxor A/V carts"
+    }
+   ],
+   "differences": [],
+   "name": "23177",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "588379886c4a310b",
+   "product": "Isla Rae Magnetic Wireless Charger",
+   "us": [
+    "26179"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "26179",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Isla Rae Magnetic Wireless Charger",
+     "recall_words": "magnetic wireless chargers sold under the Isla Rae brand"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Magnetic Wireless Charger 15W, MagSafe Compatible",
+     "recall_words": "magnetic wireless chargers"
+    },
+    {
+     "kind": "look",
+     "listing_words": "White. RM5PBMCG. Gold. RM5PBMDP. Pink",
+     "recall_words": "white, pink, and purple"
+    }
+   ],
+   "differences": [],
+   "name": "26179",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "657bdf1847525acd",
+   "product": "Oceanic Excursion, Hera, and OceanPro QLR4 Weight Pockets",
+   "us": [
+    "23222"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "23222",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "608262 through 695909",
+     "recall_words": "608262 through 695909"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Oceanic Excursion, Hera, and OceanPro",
+     "recall_words": "Oceanic OceanPro, Oceanic Excursion, and Oceanic Hera"
+    },
+    {
+     "kind": "name",
+     "listing_words": "QLR4 weight pockets",
+     "recall_words": "QLR4 Pocket Handles"
+    }
+   ],
+   "differences": [],
+   "name": "23222",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "c036247dcac2c8f0",
+   "product": "Windsor Queen Xtrabed™ Mobile Murphy Beds",
+   "us": [
+    "24047"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "24047",
+   "right": true,
+   "rule": "The doubter could not rule out another version.",
+   "facts": [
+    {
+     "kind": "name",
+     "listing_words": "Windsor Queen Xtrabed™ Mobile Murphy Beds",
+     "recall_words": "Windsor Queen Xtrabed Mobile Murphy Bed"
+    },
+    {
+     "kind": "look",
+     "listing_words": "sold in three colours, including white, brown, and gray",
+     "recall_words": "sold in white, brown and gray colors"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Xtrabed™",
+     "recall_words": "Xtrabed™"
+    }
+   ],
+   "differences": [],
+   "name": "24047",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "5257259fcd1096c8",
+   "product": "Retrospec Scout Bicycle Helmet",
+   "us": [
+    "24081"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "24081",
+   "right": true,
+   "rule": "Only one matching fact, and pulling an item takes two.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Retrospec Scout model",
+     "recall_words": "Scout model Retrospec"
+    },
+    {
+     "kind": "look",
+     "listing_words": "in size XS and S",
+     "recall_words": "in sizes XS and S"
+    }
+   ],
+   "differences": [],
+   "name": "24081",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "141dcffa672323c5",
+   "product": "Aiper Elite Pro GS100 robotic swimming pool vacuum cleaner",
+   "us": [
+    "23784"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "23784",
+   "right": true,
+   "rule": "Two separate facts match: code and brand and name.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "GS100",
+     "recall_words": "model number GS100"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Aiper",
+     "recall_words": "\"Aiper\" brand name"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Elite Pro GS100 robotic swimming pool vacuum cleaner",
+     "recall_words": "Aiper Elite Pro cordless robotic pool vacuum cleaners"
+    },
+    {
+     "kind": "look",
+     "listing_words": "dark grey",
+     "recall_words": "dark gray pool vacuum cleaners"
+    }
+   ],
+   "differences": [],
+   "name": "23784",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "778465083ae84bee",
+   "product": "Lancaster Table & Seating Brand High Chairs",
+   "us": [
+    "23134"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "23134",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "164HIGHCBK",
+     "recall_words": "164HIGHCBK"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Lancaster Table & Seating",
+     "recall_words": "Lancaster Table & Seating brand high chairs"
+    }
+   ],
+   "differences": [],
+   "name": "23134",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "4cb2d114cfd1a1c8",
+   "product": "Joolz Aer2 Car Seat Adapter Set",
+   "us": [
+    "26568"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "26568",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "NL311",
+     "recall_words": "NL311"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Joolz",
+     "recall_words": "Joolz"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Aer2 Car Seat Adapter",
+     "recall_words": "Aer2 Car Seat Adapters"
+    },
+    {
+     "kind": "look",
+     "listing_words": "black plastic",
+     "recall_words": "black adapters are sold in a set of two and are made of plastic"
+    }
+   ],
+   "differences": [],
+   "name": "26568",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "2e696a6c58c979ed",
+   "product": "Atomi Smart Heaters",
+   "us": [
+    "24298"
+   ],
+   "inFive": true,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "24298",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "29d207c9abc01e24",
+   "product": "BISSELL® brand Steam Shot™ Handheld Steam Cleaner",
+   "us": [
+    "24309"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "24309",
+   "right": true,
+   "rule": "Two separate facts match: code and brand and name.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "Model Series 39N7 and 2994",
+     "recall_words": "model series 39N7 and 2994"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "BISSELL",
+     "recall_words": "BISSELL"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Steam Shot™ Handheld Steam Cleaner",
+     "recall_words": "Steam Shot Handheld Steam Cleaners"
+    },
+    {
+     "kind": "look",
+     "listing_words": "green, grey, white, and blue",
+     "recall_words": "green, pink, blue"
+    }
+   ],
+   "differences": [],
+   "name": "24309",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "b947bf96d9ddf6b6",
+   "product": "Angry Orange Stain Removers in Orange Twist and Fresh Clean scents",
+   "us": [
+    "26201"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "26201",
+   "right": true,
+   "rule": "Two separate facts match: brand and name.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Angry Orange",
+     "recall_words": "Angry Orange"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Enzyme Fresh Stain Remover",
+     "recall_words": "Enzyme Stain Removers"
+    },
+    {
+     "kind": "look",
+     "listing_words": "Fresh Clean",
+     "recall_words": "Fresh Clean Scent"
+    }
+   ],
+   "differences": [],
+   "name": "26201",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "5ad455039265b7f4",
+   "product": "Hydromassage Rotary jets found inside some Highlife Collection spas",
+   "us": [
+    "26268"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "26268",
+   "right": true,
+   "rule": "Only one matching fact, and pulling an item takes two.",
+   "facts": [
+    {
+     "kind": "name",
+     "listing_words": "Highlife Collection spas",
+     "recall_words": "Highlife Collection spas"
+    }
+   ],
+   "differences": [],
+   "name": "26268",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "59775ab1dc5eb7ad",
+   "product": "Anji Guotai Office Chair",
+   "us": [
+    "23137"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "23137",
+   "right": true,
+   "rule": "Two separate facts match: code and brand and name.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "GT646AB",
+     "recall_words": "GT646AB"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Anji Guotai",
+     "recall_words": "ANJI GUOTAI"
+    },
+    {
+     "kind": "name",
+     "listing_words": "office chairs with a circle cushioned seat",
+     "recall_words": "office chairs with a circle cushioned seat"
+    },
+    {
+     "kind": "look",
+     "listing_words": "The cushion is covered in faux leather",
+     "recall_words": "covered in either velvet, linen, boucle or faux leather"
+    }
+   ],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "c5cc82bf43a04bd2",
+   "product": "DR Power PRO MAX30 30\" Deck Wide Cut Walk-Behind Power Lawn Mower",
+   "us": [
+    "26648"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "26648",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "WM25030DEN",
+     "recall_words": "WM25030DEN"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "DR Power PRO MAX30",
+     "recall_words": "DR Power PRO MAX30"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Deck Wide Cut Walk-Behind Power Lawn Mowers",
+     "recall_words": "Deck Wide Cut Walk-Behind Power Lawn Mowers"
+    },
+    {
+     "kind": "look",
+     "listing_words": "orange and black",
+     "recall_words": "orange and black"
+    }
+   ],
+   "differences": [],
+   "name": "26648",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "b997cc3edc25b85c",
+   "product": "Quad Lock MAG Battery Pack",
+   "us": [
+    "25035"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "25035",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Quad Lock MAG Battery Pack",
+     "recall_words": "Quad Lock MAG Battery Pack"
+    },
+    {
+     "kind": "name",
+     "listing_words": "MAG Battery Pack",
+     "recall_words": "MAG Battery Pack"
+    },
+    {
+     "kind": "look",
+     "listing_words": "The battery packs are black",
+     "recall_words": "were sold in black"
+    }
+   ],
+   "differences": [],
+   "name": "25035",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "8f7926d336798a04",
+   "product": "Pre-July 2019 Shimano 11-Speed Bonded Hollowtech II Road Cranksets",
+   "us": [
+    "23294"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "23294",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "Ultegra FC-6800",
+     "recall_words": "Ultegra FC-6800"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Shimano 11-Speed",
+     "recall_words": "Shimano Ultegra"
+    },
+    {
+     "kind": "name",
+     "listing_words": "11-Speed Bonded Hollowtech II Road Cranksets",
+     "recall_words": "11-Speed Bonded Hollowtech II Road Cranksets"
+    }
+   ],
+   "differences": [],
+   "name": "23294",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "f019ca25f3b355a0",
+   "product": "Ascent® Series and Venturist® Series 8-ounce and 20-ounce Blending Containers and Blade Bases",
+   "us": [
+    "24276"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "24276",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "Ascent® A2300",
+     "recall_words": "Ascent A2300"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Vitamix",
+     "recall_words": "Vitamix"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Ascent® Series and Venturist® Series 8-ounce",
+     "recall_words": "Ascent and Venturist Series 8-ounce"
+    },
+    {
+     "kind": "look",
+     "listing_words": "clear containers and black blade bases",
+     "recall_words": "clear containers and black blade bases"
+    }
+   ],
+   "differences": [],
+   "name": "24276",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "eadd979e7345524e",
+   "product": "Baby Tummy Time Gallery",
+   "us": [
+    "24368"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "24368",
+   "right": true,
+   "rule": "Only one matching fact, and pulling an item takes two.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Tummy Time Gallery",
+     "recall_words": "Tummy Time Gallery"
+    }
+   ],
+   "differences": [],
+   "name": "24368",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "79e0e79b3ef28f5c",
+   "product": "Caframo Cabinet Heater",
+   "us": [
+    "24371"
+   ],
+   "inFive": true,
+   "answer": "none",
+   "recall": "24371",
+   "right": true,
+   "rule": "No matching fact could be found word for word on both sides.",
+   "facts": [],
+   "differences": [],
+   "name": "24371",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "a17026e37ab567e3",
+   "product": "Bobcat & Steiner AirFX Finish Mower Deck",
+   "us": [
+    "25121"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "25121",
+   "right": true,
+   "rule": "Two separate facts match: code and brand and name.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "7526575",
+     "recall_words": "7526575"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Bobcat & Steiner",
+     "recall_words": "Bobcat & Steiner"
+    },
+    {
+     "kind": "name",
+     "listing_words": "AirFX Finish Mower Deck",
+     "recall_words": "AirFX"
+    }
+   ],
+   "differences": [],
+   "name": "25121",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "ff500b442dfbe476",
+   "product": "Power Steel, Steel Pro, Coleman-licensed Power Steel, Bestway, and APX 365 Above-Ground Pools (48-Inches or 52-Inches) with compression straps running inside the vertical support legs of the pool",
+   "us": [
+    "27123"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "27123",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Bestway",
+     "recall_words": "Bestway"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Power Steel",
+     "recall_words": "Power Steel"
+    },
+    {
+     "kind": "look",
+     "listing_words": "compression straps running inside the vertical support legs",
+     "recall_words": "compression strap that runs on the inside of the pool legs"
+    }
+   ],
+   "differences": [],
+   "name": "27123",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "44d71c18e3130905",
+   "product": "Battery Packs within Higdon Outdoors XS Series Motion Waterfowl Decoys and XS Replacement Battery",
+   "us": [
+    "23166"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "23166",
+   "right": true,
+   "rule": "Two separate facts match: code and brand and name.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "99117. XS Battery 12V 2.5Ah Li-ion",
+     "recall_words": "99117 - XS Battery 12v 2.5Ah Li-ion"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Higdon Outdoors XS Series",
+     "recall_words": "The Higdon brand"
+    },
+    {
+     "kind": "name",
+     "listing_words": "XS Series Pulsator",
+     "recall_words": "XS series Pulsator"
+    }
+   ],
+   "differences": [],
+   "name": "23166",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "cb5a387cd2d27149",
+   "product": "Vuly Seat Swing V1",
+   "us": [
+    "27137"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "27137",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Vuly",
+     "recall_words": "Vuly Play"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Max 2.1 swing sets",
+     "recall_words": "Max 2.1 swing sets"
+    }
+   ],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "9c2d765d7af10b7a",
+   "product": "Frigidaire-Branded Rear-Control Range",
+   "us": [
+    "24117"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "24117",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "FCRE306CAS",
+     "recall_words": "FCRE306CAS"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Frigidaire-Branded",
+     "recall_words": "Frigidaire brand"
+    }
+   ],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "6b64c70753a3a380",
+   "product": "Delta Cycle Ceiling Hoist with Straps",
+   "us": [
+    "24354"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "24354",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "Item #RS2300",
+     "recall_words": "model number RS2300"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Ceiling Hoist with Straps",
+     "recall_words": "Ceiling Hoists with Straps"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Delta Cycle",
+     "recall_words": "Delta Cycle"
+    }
+   ],
+   "differences": [],
+   "name": "24354",
+   "nameRight": true,
+   "bar": "24354",
+   "barRight": true
+  },
+  {
+   "key": "9865fdde58cf6837",
+   "product": "Sondiko Butane Torch Lighter",
+   "us": [
+    "25236"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "25236",
+   "right": true,
+   "rule": "Two separate facts match: code and brand.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "model number S400",
+     "recall_words": "model number S400"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Sondiko Butane Lighter",
+     "recall_words": "Sondiko Butane Torches"
+    },
+    {
+     "kind": "look",
+     "listing_words": "black and silver in colour",
+     "recall_words": "black and silver in color"
+    }
+   ],
+   "differences": [],
+   "name": "26626",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "ad276e41f9363b9a",
+   "product": "Ovation Protégé Equestrian Helmet",
+   "us": [
+    "23116"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "23116",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "F1163-15",
+     "recall_words": "ASTM F1163-15"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Ovation",
+     "recall_words": "Ovation Protégé"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Ovation Protégé Equestrian Helmet",
+     "recall_words": "Ovation Protégé model equestrian helmets"
+    },
+    {
+     "kind": "look",
+     "listing_words": "“OV” is printed on the front of the helmets",
+     "recall_words": "\"OV\" is printed on the front of the helmets"
+    }
+   ],
+   "differences": [],
+   "name": "23116",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "4bac3f2a7014c662",
+   "product": "DT Swiss carbon fiber wheelsets",
+   "us": [
+    "25445"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "25445",
+   "right": true,
+   "rule": "Two separate facts match: brand and name.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "DT Swiss carbon fiber",
+     "recall_words": "DT Swiss Carbon Fiber Road Wheels"
+    },
+    {
+     "kind": "name",
+     "listing_words": "carbon fiber wheelsets",
+     "recall_words": "Carbon Fiber Road Wheels"
+    }
+   ],
+   "differences": [],
+   "name": "25445",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "354c172bf1723223",
+   "product": "Various Armada, Atomic, and Salomon brand ski bindings",
+   "us": [
+    "24021"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "24021",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Armada, Atomic, and Salomon brand ski bindings",
+     "recall_words": "Armada, Atomic, and Salomon brand ski touring bindings"
+    },
+    {
+     "kind": "name",
+     "listing_words": "N TRACER SUMMIT 9 BR Black",
+     "recall_words": "N TRACER SUMMIT 9 BR Black"
+    }
+   ],
+   "differences": [],
+   "name": "24021",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "55bf10971a11a7d1",
+   "product": "Various Rainbow Road Board Books",
+   "us": [
+    "23292"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "23292",
+   "right": true,
+   "rule": "Two separate facts match: code and brand and name.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "9781803374932 and. 9781803372211",
+     "recall_words": "9781803374932 and 9781803372211"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Rainbow Road Board Books",
+     "recall_words": "Rainbow Road Series Board Books"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Animal Counting",
+     "recall_words": "Animal Counting"
+    }
+   ],
+   "differences": [],
+   "name": "23292",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "57a8f4aef439eec6",
+   "product": "Crate & Barrel Hampshire Cribs",
+   "us": [
+    "24209"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "24209",
+   "right": true,
+   "rule": "Two separate facts match: code and brand and name.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "Hampshire Natural Crib. 246898",
+     "recall_words": "SKU numbers 246898"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Crate & Barrel Hampshire Cribs",
+     "recall_words": "Crate & Barrel Hampshire Cribs"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Hampshire Natural Crib",
+     "recall_words": "Hampshire Cribs"
+    },
+    {
+     "kind": "look",
+     "listing_words": "blush",
+     "recall_words": "blush"
+    }
+   ],
+   "differences": [],
+   "name": "24209",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "f7f22e4f02382516",
+   "product": "First Act America’s Got Talent Microphone",
+   "us": [
+    "25125"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "25125",
+   "right": true,
+   "rule": "Two separate facts match: code and brand and name.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "AGT0002",
+     "recall_words": "AGT0002"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "First Act",
+     "recall_words": "First Act"
+    },
+    {
+     "kind": "name",
+     "listing_words": "America’s Got Talent Microphone",
+     "recall_words": "America's Got Talent (AGT) microphone"
+    },
+    {
+     "kind": "look",
+     "listing_words": "treble, bass and echo switches",
+     "recall_words": "treble, bass and echo switches"
+    }
+   ],
+   "differences": [],
+   "name": "25125",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "f6b2433fd326cc0a",
+   "product": "Baby Kithmas and Kids Kithmas Plaid Lounge Sets",
+   "us": [
+    "26507"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "26507",
+   "right": true,
+   "rule": "Two separate facts match: code and brand and name.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "RN140659",
+     "recall_words": "RN140659"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Kith-branded children’s loungewear sets",
+     "recall_words": "Kith-branded children's loungewear sets"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Kids Kithmas Plaid Lounge Set",
+     "recall_words": "Kids Kithmas Plaid Lounge Sets"
+    },
+    {
+     "kind": "look",
+     "listing_words": "black and red plaid print",
+     "recall_words": "black and red plaid print"
+    }
+   ],
+   "differences": [],
+   "name": "26507",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "a8337939c6d6756a",
+   "product": "Rinnai i-Series Plus Boilers",
+   "us": [
+    "25313"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "25313",
+   "right": true,
+   "rule": "Two separate facts match: code and brand and name.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "IP175S",
+     "recall_words": "IP175S"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Rinnai i-Series Plus Boilers",
+     "recall_words": "Rinnai-brand i-Series Plus residential"
+    },
+    {
+     "kind": "name",
+     "listing_words": "i-Series Plus Boilers",
+     "recall_words": "i-Series Plus residential wall-mounted gas boilers"
+    }
+   ],
+   "differences": [],
+   "name": "25313",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "8b59e8a69a568ba9",
+   "product": "Ninja Foodi Tendercrisp multi-cookers' pressure cooking lid",
+   "us": [
+    "25247"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "25247",
+   "right": true,
+   "rule": "Two separate facts match: code and brand and name.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "OP301",
+     "recall_words": "Model numbers OP300, OP301"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Ninja Foodi Tendercrisp",
+     "recall_words": "Ninja Foodi OP300 Series"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Foodi Tendercrisp multi-cookers",
+     "recall_words": "Foodi OP300 Series Multi-Function Pressure Cookers"
+    },
+    {
+     "kind": "look",
+     "listing_words": "6.5Qts",
+     "recall_words": "6.5-quart capacity"
+    }
+   ],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "2d1dc07dc1b68b6d",
+   "product": "DR Power Pilot and Premier Trimmers",
+   "us": [
+    "27016"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "27016",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "T4X1076DMN",
+     "recall_words": "T4X1076DMN"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "DR Power Trimmers",
+     "recall_words": "DR Power Equipment Pilot and Premier walk-behind trimmer mowers"
+    },
+    {
+     "kind": "name",
+     "listing_words": "DR Trimmer Pilot 7.6 FPT DR MS",
+     "recall_words": "DR TRIMMER PILOT 7.6 FPT DR MS"
+    }
+   ],
+   "differences": [],
+   "name": "27016",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "1b1e3e722caef1df",
+   "product": "Wild Country Ropeman 1 Ascenders",
+   "us": [
+    "24259"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "24259",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "05A0722",
+     "recall_words": "batch 05A0722"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Wild Country",
+     "recall_words": "Wild Country"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Ropeman 1 Ascenders",
+     "recall_words": "\"Ropeman 1\" ascenders"
+    },
+    {
+     "kind": "look",
+     "listing_words": "orange coloured",
+     "recall_words": "orange colored"
+    }
+   ],
+   "differences": [],
+   "name": "24259",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "cd7f35f608d1ee62",
+   "product": "Wolf Dual Fuel range with infrared griddle",
+   "us": [
+    "25034"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "25034",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "DF36450G/S/P",
+     "recall_words": "DF36450G/S/P"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Wolf",
+     "recall_words": "Wolf"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Burners and Infrared Griddle",
+     "recall_words": "Burners and Infrared Griddle"
+    },
+    {
+     "kind": "look",
+     "listing_words": "stainless steel",
+     "recall_words": "stainless steel"
+    }
+   ],
+   "differences": [],
+   "name": "25034",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "16031f2e684bee18",
+   "product": "INMO AIR3 Smart Glasses",
+   "us": [
+    "26797"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "26797",
+   "right": true,
+   "rule": "Two separate facts match: code and brand.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "AIR3",
+     "recall_words": "model number AIR3"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "INMO",
+     "recall_words": "“INMO”"
+    },
+    {
+     "kind": "look",
+     "listing_words": "black",
+     "recall_words": "black"
+    }
+   ],
+   "differences": [],
+   "name": "26797",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "7473be275cbdab73",
+   "product": "Bell Soquel Youth Helmets",
+   "us": [
+    "24118"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "24118",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "B0726Y",
+     "recall_words": "\"B0726Y\""
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Bell",
+     "recall_words": "Bell Soquel Youth"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Bell Soquel Youth Helmets",
+     "recall_words": "Bell Soquel Youth helmets"
+    }
+   ],
+   "differences": [],
+   "name": "24118",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "fca615ed0ff853e0",
+   "product": "SCARPA F1 LT and F1 GT ski boots",
+   "us": [
+    "23131"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "23131",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "SCARPA F1 LT and F1 GT ski boots",
+     "recall_words": "SCARPA is printed in white letters"
+    },
+    {
+     "kind": "name",
+     "listing_words": "F1 LT and F1 GT ski boots",
+     "recall_words": "F1 LT and F1 GT Ski Boots"
+    }
+   ],
+   "differences": [],
+   "name": "23131",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "bb0dc73a2efb742e",
+   "product": "Brompton T-Line Bike",
+   "us": [
+    "24332"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "24332",
+   "right": true,
+   "rule": "Two separate facts match: brand and name.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Brompton",
+     "recall_words": "Brompton"
+    },
+    {
+     "kind": "name",
+     "listing_words": "T-Line Bike",
+     "recall_words": "T-Line Bike"
+    }
+   ],
+   "differences": [],
+   "name": "24332",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "7e21170dc5db9286",
+   "product": "iStore Branded Magnetic Wireless Power Banks 5000 mAH Charger",
+   "us": [
+    "25390"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "25390",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "IST 09991/W05",
+     "recall_words": "IST-09991/W05"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "iStore Branded Magnetic",
+     "recall_words": "iStore Magnetic Wireless Power Bank"
+    },
+    {
+     "kind": "name",
+     "listing_words": "magnetic wireless banks",
+     "recall_words": "Magnetic Wireless Power Bank"
+    },
+    {
+     "kind": "look",
+     "listing_words": "5000 mAH portable chargers",
+     "recall_words": "5000 mAh portable charger"
+    }
+   ],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "fea55a73d62d35d8",
+   "product": "Canyon Speedmax CF bike models R073 and R41 equipped with V21 Aerostem",
+   "us": [
+    "25156"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "25156",
+   "right": true,
+   "rule": "Two separate facts match: code and brand and name.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "R073 and R41",
+     "recall_words": "models R073 and R41"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Canyon",
+     "recall_words": "Canyon Speedmax CF Triathlon Bicycles"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Speedmax CF bike",
+     "recall_words": "Speedmax CF triathlon bicycle"
+    }
+   ],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "4c6f6cfc2819d495",
+   "product": "Tubby Tots Fizzy Flash Bath Magic",
+   "us": [
+    "26286"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "26286",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "batch number 082025",
+     "recall_words": "recalled batch number 082025"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Tubby Tots Fizzy Flash Bath Magic",
+     "recall_words": "Tubby Tots Fizzy Flask Bath Magic"
+    }
+   ],
+   "differences": [],
+   "name": "26286",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "f835e6b1b83f00e4",
+   "product": "VARMFRONT Power Banks (M5200mAh and 10400 mAh)",
+   "us": [
+    "24344"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "24344",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "model number E2038",
+     "recall_words": "Model E2038 has two USB-A ports"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "VARMFRONT Power Banks",
+     "recall_words": "IKEA VARMFRONT Power Banks"
+    },
+    {
+     "kind": "look",
+     "listing_words": "blue in colour",
+     "recall_words": "blue in color"
+    }
+   ],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "642260b6399165f7",
+   "product": "Fisher-Price 3-in-1 SnugaPuppy Activity Center",
+   "us": [
+    "25216"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "25216",
+   "right": true,
+   "rule": "Two separate facts match: code and brand and name.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "model number HLV78",
+     "recall_words": "model number (HLV78)"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Fisher-Price",
+     "recall_words": "Fisher-Price"
+    },
+    {
+     "kind": "name",
+     "listing_words": "3-in-1 SnugaPuppy Activity Center",
+     "recall_words": "3-in-1 SnugaPuppy Activity Centers"
+    },
+    {
+     "kind": "look",
+     "listing_words": "tissue box toy is white with red decorations",
+     "recall_words": "tissue box toy is white with red decorations"
+    }
+   ],
+   "differences": [],
+   "name": "25216",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "144e4c9d79810b4a",
+   "product": "Anker 535 Power Bank (PowerCore 20k) A1366",
+   "us": [
+    "23147"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "23147",
+   "right": true,
+   "rule": "Two separate facts match: code and brand and name.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "model A1366",
+     "recall_words": "model number A1366"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Anker 535 Power Bank",
+     "recall_words": "Anker 535 Power Banks"
+    },
+    {
+     "kind": "name",
+     "listing_words": "PowerCore 20k",
+     "recall_words": "PowerCore 20k"
+    }
+   ],
+   "differences": [],
+   "name": "23147",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "00e4e9e842ffdcae",
+   "product": "Signature Design by Ashley Furniture Industries, LLC Party Time Loveseats, Sofas and Recliners",
+   "us": [
+    "23215"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "23215",
+   "right": true,
+   "rule": "Two separate facts match: code and brand and name.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "3700318C",
+     "recall_words": "3700318C"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Signature Design by Ashley Furniture Industries, LLC",
+     "recall_words": "Signature Design by Ashley Furniture Industries, LLC"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Party Time Loveseats, Sofas and Recliners",
+     "recall_words": "Party Time Loveseats, Sofas and Recliners"
+    },
+    {
+     "kind": "look",
+     "listing_words": "faux leather home seating units",
+     "recall_words": "faux leather home seating units"
+    }
+   ],
+   "differences": [],
+   "name": "23215",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "c9b45f2f67ab522c",
+   "product": "Vevor Ice Crusher",
+   "us": [
+    "26147"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "26147",
+   "right": true,
+   "rule": "Two separate facts match: code and brand.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "model number BY-300",
+     "recall_words": "model number BY-300"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Vevor Ice Crusher",
+     "recall_words": "Vevor's ice crushing machines"
+    },
+    {
+     "kind": "look",
+     "listing_words": "came in yellow, red, silver, and blue",
+     "recall_words": "came in yellow, red, silver and blue"
+    }
+   ],
+   "differences": [],
+   "name": "26147",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "0ab71837559820df",
+   "product": "EGO Power+ Cordless Brushless Hedge Trimmers",
+   "us": [
+    "23212"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "23212",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "model number HT2410",
+     "recall_words": "Model HT2410"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "EGO Power+",
+     "recall_words": "EGO Power+"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Cordless Brushless Hedge Trimmer",
+     "recall_words": "Cordless Brushless Hedge Trimmers"
+    },
+    {
+     "kind": "look",
+     "listing_words": "gray, black and green housing",
+     "recall_words": "gray, black and green housing"
+    }
+   ],
+   "differences": [],
+   "name": "23212",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "9103edc6f2fe6d63",
+   "product": "Skip Hop Baby Sesame Street Elmo Silicone Teether",
+   "us": [
+    "26739"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "26739",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Skip Hop",
+     "recall_words": "Skip Hop"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Baby Sesame Street Elmo Silicone Teether",
+     "recall_words": "Baby Sesame Street Elmo Silicone Teether"
+    },
+    {
+     "kind": "look",
+     "listing_words": "shape of Elmo’s face (red, orange, black, white)",
+     "recall_words": "shape of Elmo’s face (red, orange, and white, with black eyes)"
+    }
+   ],
+   "differences": [],
+   "name": "26739",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "eefef164c13abb5e",
+   "product": "Kids Preferred Disney Baby \"My First\" Mickey Mouse, Minnie Mouse, Buzz Lightyear, and Stitch Figurines",
+   "us": [
+    "23127"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "23127",
+   "right": true,
+   "rule": "Only one matching fact, and pulling an item takes two.",
+   "facts": [
+    {
+     "kind": "name",
+     "listing_words": "\"My First\" Mickey Mouse, Minnie Mouse, Buzz Lightyear, and Stitch Figurines",
+     "recall_words": "My First Mickey Mouse, Minnie Mouse, Buzz Lightyear, and Stitch Figurines"
+    },
+    {
+     "kind": "look",
+     "listing_words": "soft vinyl figurines",
+     "recall_words": "soft vinyl figurines"
+    }
+   ],
+   "differences": [],
+   "name": "23127",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "5098165e4d3d8b78",
+   "product": "Bose S1 Pro and S1 Pro+ System Battery Packs",
+   "us": [
+    "27065"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "27065",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "083723",
+     "recall_words": "083723"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Bose S1 Pro and S1 Pro+ System Battery Packs",
+     "recall_words": "Bose S1 Pro System Battery Pack"
+    },
+    {
+     "kind": "name",
+     "listing_words": "S1 Pro and S1 Pro+ System Battery Packs",
+     "recall_words": "S1 Pro System Battery Pack"
+    }
+   ],
+   "differences": [],
+   "name": "27065",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "ab2267599cd06704",
+   "product": "HTP ELU Elite Ultra Wall Hung Gas-fired Boiler",
+   "us": [
+    "25325"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "25325",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "ELU-150WBN",
+     "recall_words": "ELU-150WBN"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "HTP ELU Elite Ultra",
+     "recall_words": "HTP-brand ELU Elite Ultra"
+    },
+    {
+     "kind": "name",
+     "listing_words": "ELU Elite Ultra Wall Hung",
+     "recall_words": "ELU Elite Ultra residential"
+    },
+    {
+     "kind": "look",
+     "listing_words": "black in colour",
+     "recall_words": "black in color"
+    }
+   ],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "8f26ae404e3a8c9a",
+   "product": "Delta Gas Ball valves",
+   "us": [
+    "25255"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "25255",
+   "right": true,
+   "rule": "Two separate facts match: brand and name.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Delta Gas Ball valves",
+     "recall_words": "Delta Gas Ball Valves"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Gas Ball valves",
+     "recall_words": "Gas Ball Valves"
+    },
+    {
+     "kind": "look",
+     "listing_words": "chrome side of the body",
+     "recall_words": "chrome-colored sides of the body"
+    }
+   ],
+   "differences": [],
+   "name": "25255",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "1d7368b557b2ea63",
+   "product": "GIANT SureLock Bicycle Locks with LED Key",
+   "us": [
+    "27015"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "27015",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "GIANT SureLock Bicycle Locks",
+     "recall_words": "Giant Bicycle-branded black-and-white LED-light bike lock keys"
+    },
+    {
+     "kind": "name",
+     "listing_words": "SURELOCK FLEX KEY COIL 15",
+     "recall_words": "SURELOCK FLEX KEY COIL 15"
+    }
+   ],
+   "differences": [],
+   "name": "27015",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "e2fe915807690392",
+   "product": "Ergonomic Chairs",
+   "us": [
+    "26735"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "26735",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "name",
+     "listing_words": "ergonomic chairs",
+     "recall_words": "ergonomic chairs"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Branch",
+     "recall_words": "Branch"
+    }
+   ],
+   "differences": [],
+   "name": "26735",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "8001a3e51a79a872",
+   "product": "Supacaz Orbitron – CNC Alloy flat pedals",
+   "us": [
+    "24718"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "24718",
+   "right": true,
+   "rule": "Two separate facts match: name and brand.",
+   "facts": [
+    {
+     "kind": "name",
+     "listing_words": "Orbitron – CNC Alloy flat pedals",
+     "recall_words": "Supacaz Orbitron bicycle pedals"
+    },
+    {
+     "kind": "look",
+     "listing_words": "oilslick multicolor",
+     "recall_words": "oil slick multicolor"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Specialized Bicycle",
+     "recall_words": "Specialized Bicycle"
+    }
+   ],
+   "differences": [],
+   "name": "24718",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "44c5be76bb6a56cf",
+   "product": "MGA’s Miniverse \"Make It Mini\"",
+   "us": [
+    "24281"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "24281",
+   "right": true,
+   "rule": "Two separate facts match: brand and name.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "MGA's Miniverse",
+     "recall_words": "MGA's Miniverse"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Make It Mini",
+     "recall_words": "Make It Mini Food"
+    }
+   ],
+   "differences": [],
+   "name": "24281",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "6379e705adfae533",
+   "product": "Insignia Gas Ranges",
+   "us": [
+    "26606"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "26606",
+   "right": true,
+   "rule": "Two separate facts match: code and brand and name.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "NS-RGFCGS2",
+     "recall_words": "NS-RGFCGS2"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Insignia gas ranges",
+     "recall_words": "Insignia gas ranges"
+    },
+    {
+     "kind": "name",
+     "listing_words": "gas ranges",
+     "recall_words": "gas ranges"
+    },
+    {
+     "kind": "look",
+     "listing_words": "stainless steel with five front-knobs on the oven",
+     "recall_words": "stainless steel with five front-knobs on the oven"
+    }
+   ],
+   "differences": [],
+   "name": "26606",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "91681fb6e02f4d75",
+   "product": "Certain LG 86-inch Smart TVs and associated support stands",
+   "us": [
+    "23721"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "23721",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "86UQ8000AUB",
+     "recall_words": "86UQ8000AUB"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "LG",
+     "recall_words": "LG Electronics"
+    },
+    {
+     "kind": "name",
+     "listing_words": "86-inch Smart TVs",
+     "recall_words": "86-inch smart televisions"
+    }
+   ],
+   "differences": [],
+   "name": "23721",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "2e7b44f1d343dd27",
+   "product": "Step2 My First Snowman",
+   "us": [
+    "25308"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "25308",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Step2",
+     "recall_words": "The Step2 logo is on the front"
+    },
+    {
+     "kind": "name",
+     "listing_words": "My First Snowman",
+     "recall_words": "My First Snowman toy"
+    },
+    {
+     "kind": "look",
+     "listing_words": "black, with a red band",
+     "recall_words": "The snowman's hat is black and red"
+    }
+   ],
+   "differences": [],
+   "name": "25308",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "75239290a35534e0",
+   "product": "IKEA LETTAN Mirror",
+   "us": [
+    "23159"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "24024",
+   "right": false,
+   "rule": "The doubter could not rule out another version.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "supplier number 21944",
+     "recall_words": "supplier number 21944"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "IKEA",
+     "recall_words": "IKEA"
+    },
+    {
+     "kind": "name",
+     "listing_words": "LETTAN Mirror",
+     "recall_words": "LETTAN flat mirrors"
+    }
+   ],
+   "differences": [],
+   "name": "23159",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "9087f6d8b4100e4b",
+   "product": "2-piece Tommy Bahama Set (Smiley Crew Neck Long Sleeve with Twill Pant)",
+   "us": [
+    "24152"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "24152",
+   "right": true,
+   "rule": "Only one matching fact, and pulling an item takes two.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Tommy Bahama",
+     "recall_words": "Tommy Bahama brand"
+    },
+    {
+     "kind": "look",
+     "listing_words": "brown stretch twill children’s pants with rib cuffs",
+     "recall_words": "brown stretch twill children's pants with rib cuffs"
+    }
+   ],
+   "differences": [],
+   "name": "24152",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "ac41bbb5169199b8",
+   "product": "Super Off-Road 12,000 mAh Solar Wireless Power Bank",
+   "us": [
+    "26575"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "26575",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Super Off-Road",
+     "recall_words": "Super Off-Road"
+    },
+    {
+     "kind": "name",
+     "listing_words": "12,000 mAh Solar Wireless Power Bank",
+     "recall_words": "12,000 mAh Solar Wireless Power Bank"
+    },
+    {
+     "kind": "look",
+     "listing_words": "The power bank is black",
+     "recall_words": "The power bank is black"
+    }
+   ],
+   "differences": [],
+   "name": "26575",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "ec67031fd112a5d4",
+   "product": "Raindrop Toy Component that is sold with the Skip Hop Silver Lining Activity Gym",
+   "us": [
+    "23117"
+   ],
+   "inFive": true,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "23117",
+   "nameRight": true,
+   "bar": "23117",
+   "barRight": true
+  },
+  {
+   "key": "92c62e1a5114c7d7",
+   "product": "BISSELL® Cordless Multi-Surface Wet Dry Vacuum, Model 2551",
+   "us": [
+    "23091"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "23091",
+   "right": true,
+   "rule": "Two separate facts match: code and brand.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "Model 2551",
+     "recall_words": "models 2551"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "BISSELL® Cordless Multi-Surface Wet Dry Vacuum",
+     "recall_words": "BISSELL® Cordless Multi-Surface Wet Dry Vacuums"
+    }
+   ],
+   "differences": [],
+   "name": "23091",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "91f035c8ef58c61e",
+   "product": "Forever 21, Too Cute t-shirt and short pajama set",
+   "us": [
+    "25158"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "25158",
+   "right": true,
+   "rule": "Two separate facts match: code and brand and name.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "style number is 01263030",
+     "recall_words": "\"Too Cute\" white t-shirt and floral Shorts 01263030"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Forever 21",
+     "recall_words": "Forever 21 children's pajamas"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Too Cute t-shirt and short pajama set",
+     "recall_words": "\"Too Cute\" white t-shirt and floral Shorts"
+    },
+    {
+     "kind": "look",
+     "listing_words": "white t-shirt",
+     "recall_words": "\"Too Cute\" white t-shirt"
+    }
+   ],
+   "differences": [],
+   "name": "25158",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "ddf05b51673f80da",
+   "product": "NutriBullet 600 and 900 Series Personal Blending Cups",
+   "us": [
+    "27122"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "27122",
+   "right": true,
+   "rule": "Only one matching fact, and pulling an item takes two.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "NutriBullet 600 and 900 Series",
+     "recall_words": "Nutribullet 600 and 900 series blenders"
+    },
+    {
+     "kind": "look",
+     "listing_words": "600 watt or 900 watt motor",
+     "recall_words": "600-watt or 900-watt motor"
+    }
+   ],
+   "differences": [],
+   "name": "27122",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "0698315773a1441e",
+   "product": "LiftMaster myQ 889LM and 041A7928-3 garage door control panels that are sold as an individual accessory and/or packed-in with wall-mount residential jackshaft openers",
+   "us": [
+    "23725"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "23725",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "8500MC",
+     "recall_words": "8500MC"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "LiftMaster myQ",
+     "recall_words": "LiftMaster and myQ"
+    },
+    {
+     "kind": "name",
+     "listing_words": "garage door control panels",
+     "recall_words": "garage door control panels"
+    }
+   ],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "23725",
+   "barRight": true
+  },
+  {
+   "key": "17764cab859e3651",
+   "product": "Husqvarna petrol grass trimmer",
+   "us": [
+    "24113"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "24113",
+   "right": true,
+   "rule": "Two separate facts match: code and brand.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "330LK",
+     "recall_words": "330LK"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Husqvarna petrol grass trimmer",
+     "recall_words": "gas-powered Husqvarna Grass Trimmers"
+    }
+   ],
+   "differences": [],
+   "name": "24113",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "28e13b3736defa43",
+   "product": "Little Cotton Clothes Sleepwear",
+   "us": [
+    "23767"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "23767",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Little Cotton Clothes",
+     "recall_words": "Little Cotton Clothes"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Angelica Nightdress",
+     "recall_words": "Angelica Nightdresses"
+    },
+    {
+     "kind": "look",
+     "listing_words": "Picnic Check",
+     "recall_words": "Picnic check flannel"
+    }
+   ],
+   "differences": [],
+   "name": "23767",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "0ad20097bea7f701",
+   "product": "APOTHEKE Pumpkin Ginger 3 Wick Candle",
+   "us": [
+    "25199"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "25199",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "batch code CB-240603",
+     "recall_words": "Batch code \"CB-240603\""
+    },
+    {
+     "kind": "brand",
+     "listing_words": "APOTHEKE Pumpkin Ginger 3 Wick Candle",
+     "recall_words": "APOTHEKE's Pumpkin Ginger 3-Wick Scented Candles"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Pumpkin Ginger 3 Wick Candle",
+     "recall_words": "Pumpkin Ginger 3-Wick Scented Candles"
+    },
+    {
+     "kind": "look",
+     "listing_words": "amber glass container",
+     "recall_words": "amber glass container"
+    }
+   ],
+   "differences": [],
+   "name": "25199",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "1709a3229b80a983",
+   "product": "Stanley-Branded Stanley JR Kids Wheelbarrow and 7-piece Garden Set’s long hoe and rake",
+   "us": [
+    "24357"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "24357",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "model number 1662178",
+     "recall_words": "model number 1662178"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Stanley JR",
+     "recall_words": "Stanley Jr."
+    },
+    {
+     "kind": "name",
+     "listing_words": "Kids Wheelbarrow and 7-piece Garden Set",
+     "recall_words": "Kids Wheelbarrow and 7-piece Garden Set"
+    },
+    {
+     "kind": "look",
+     "listing_words": "yellow-painted long wooden handle",
+     "recall_words": "yellow-painted long wooden handle"
+    }
+   ],
+   "differences": [],
+   "name": "24357",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "f76d437a95d1288e",
+   "product": "StyleCraft Instinct Cordless Hair Clipper",
+   "us": [
+    "24269"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "24269",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "model number SC607M",
+     "recall_words": "model number SC607M"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "StyleCraft Instinct",
+     "recall_words": "StyleCraft Instinct"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Instinct Cordless Clipper",
+     "recall_words": "Instinct Cordless Clippers"
+    }
+   ],
+   "differences": [],
+   "name": "24269",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "0ee96d70605c9e09",
+   "product": "Lenovo USB-C Laptop Power Bank",
+   "us": [
+    "24031"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "24031",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "PBLG2W",
+     "recall_words": "model number PBLG2W"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Lenovo USB-C Laptop Power Bank",
+     "recall_words": "Lenovo USB USB-C Laptop Power Bank"
+    },
+    {
+     "kind": "look",
+     "listing_words": "red tag",
+     "recall_words": "red tag"
+    }
+   ],
+   "differences": [],
+   "name": "24031",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "91c015fdea35e5e0",
+   "product": "Wagner 900 Series Power Steamers",
+   "us": [
+    "26328"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "26328",
+   "right": true,
+   "rule": "Two separate facts match: code and brand and name.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "905e Auto Steamer",
+     "recall_words": "905e Auto Steamer"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Wagner 900 Series power steamers",
+     "recall_words": "Wagner 900 Series power steamers"
+    },
+    {
+     "kind": "name",
+     "listing_words": "900 Series power steamers",
+     "recall_words": "900 Series power steamers"
+    },
+    {
+     "kind": "look",
+     "listing_words": "yellow and black pressurized boiler base",
+     "recall_words": "yellow and black pressurized boiler base"
+    }
+   ],
+   "differences": [],
+   "name": "26328",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "a852be6d398d44d0",
+   "product": "Arizer Solo II Vaporizer",
+   "us": [
+    "25470"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "25470",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "UPC 628078800836",
+     "recall_words": "UPC 628078800836"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Arizer Solo II Vaporizer",
+     "recall_words": "the Arizer Solo II"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Solo II",
+     "recall_words": "Arizer Solo II"
+    },
+    {
+     "kind": "look",
+     "listing_words": "Mystic Blue and Carbon Black",
+     "recall_words": "Carbon Black and Mystic Blue"
+    }
+   ],
+   "differences": [],
+   "name": "25470",
+   "nameRight": true,
+   "bar": "25470",
+   "barRight": true
+  },
+  {
+   "key": "9ee37de950e0e41b",
+   "product": "SCUBAPRO Monorail Weight Pockets",
+   "us": [
+    "26393"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "26393",
+   "right": true,
+   "rule": "Two separate facts match: brand and name.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "SCUBAPRO Monorail Weight Pockets",
+     "recall_words": "SCUBAPRO is printed on the cover"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Monorail Weight Pocket, sold as an accessory",
+     "recall_words": "This recall involves the Monorail Weight Pocket, which is sold as an accessory"
+    },
+    {
+     "kind": "look",
+     "listing_words": "Monorail Pocket Set - Orange.",
+     "recall_words": "black, blue, green, orange, pink, teal, white and yellow"
+    }
+   ],
+   "differences": [],
+   "name": "26393",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "a72e4412a4ff83ec",
+   "product": "Lolanta Children’s Hooded Flannel Bathrobes",
+   "us": [
+    "24114"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "24114",
+   "right": true,
+   "rule": "Two separate facts match: brand and name.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Lolanta",
+     "recall_words": "Lolanta"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Children’s Hooded Flannel Bathrobes",
+     "recall_words": "children's hooded flannel bathrobes"
+    },
+    {
+     "kind": "look",
+     "listing_words": "100% polyester hooded children's bathrobes",
+     "recall_words": "100% polyester hooded children's bathrobes"
+    }
+   ],
+   "differences": [],
+   "name": "24114",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "da56f3d4e95dd9c0",
+   "product": "509 Youth Tactical 2.0 helmets and 509 for Polaris Youth Tactical 2.0 helmets",
+   "us": [
+    "27102"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "27102",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "509 Youth Tactical 2.0 helmets",
+     "recall_words": "509 branded Youth Tactical 2.0 helmets"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Youth Tactical 2.0 helmets",
+     "recall_words": "Youth Tactical 2.0 helmets"
+    },
+    {
+     "kind": "look",
+     "listing_words": "Black Camouflage",
+     "recall_words": "Black Camouflage"
+    }
+   ],
+   "differences": [],
+   "name": "27102",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "de60fcaa68b3c552",
+   "product": "Residential Gas Boilers",
+   "us": [
+    "27051"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "27051",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "NTI brand residential gas boilers",
+     "recall_words": "NTI brand residential gas boilers"
+    },
+    {
+     "kind": "name",
+     "listing_words": "FTVN and TFTN model series",
+     "recall_words": "FTVN and TFTN model series"
+    }
+   ],
+   "differences": [],
+   "name": "25326",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "2d5a542b8acb089e",
+   "product": "Belkin BoostCharge Pro Fast Wireless Charger for Apple Watch + Power Bank 10K",
+   "us": [
+    "25061"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "25061",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "model BPD005",
+     "recall_words": "model number BPD005"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Belkin BoostCharge Pro",
+     "recall_words": "Belkin BoostCharge Pro"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Fast Wireless Charger for Apple Watch + Power Bank 10K",
+     "recall_words": "Fast Wireless Charger Power Banks 10K"
+    }
+   ],
+   "differences": [],
+   "name": "25061",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "e7dfaf079272c0e5",
+   "product": "Goal Zero Yeti Link Expansion Module (and associated EC8 cables)",
+   "us": [
+    "24270"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "24270",
+   "right": true,
+   "rule": "Two separate facts match: code and brand and name.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "98200 and 98210",
+     "recall_words": "98200 and 98210"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Goal Zero",
+     "recall_words": "Goal Zero"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Yeti Link Expansion Module",
+     "recall_words": "Yeti Link Expansion Module"
+    }
+   ],
+   "differences": [],
+   "name": "24270",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "8084cf92dd5a6e3c",
+   "product": "Petzl GYM, PANDION, and PANJI Harnesses",
+   "us": [
+    "24358"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "24358",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "C032AA00",
+     "recall_words": "C032AA00"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Petzl",
+     "recall_words": "Petzl"
+    },
+    {
+     "kind": "name",
+     "listing_words": "GYM, PANDION, and PANJI Harnesses",
+     "recall_words": "GYM, PANDION and PANJI climbing harnesses"
+    }
+   ],
+   "differences": [],
+   "name": "24358",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "b94b946f58bcc108",
+   "product": "Universal Broadmoore Canopy Bed Frames",
+   "us": [
+    "26382"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "26382",
+   "right": true,
+   "rule": "Two separate facts match: code and brand and name.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "M24109240",
+     "recall_words": "M24109240"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Universal Broadmoore Canopy Bed frames",
+     "recall_words": "Universal Broadmoor brand name"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Canopy Bed frames",
+     "recall_words": "canopy bed frames"
+    }
+   ],
+   "differences": [],
+   "name": "26382",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "61e1aeeda79d24d0",
+   "product": "Sunbeam® Queen Size Heated Blankets",
+   "us": [
+    "23157"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "23157",
+   "right": true,
+   "rule": "Two separate facts match: code and brand.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "model number 32810027",
+     "recall_words": "model number 32810027"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Sunbeam® Queen Size Heated Blankets",
+     "recall_words": "Sunbeam Queen Size Heated Blanket"
+    },
+    {
+     "kind": "look",
+     "listing_words": "light green",
+     "recall_words": "light green"
+    }
+   ],
+   "differences": [],
+   "name": "23157",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "cfec088d40e86943",
+   "product": "Daikin, Amana and Goodman-branded heat pumps",
+   "us": [
+    "24286"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "24286",
+   "right": true,
+   "rule": "Two separate facts match: code and brand.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "DZ6VSA1810. AB",
+     "recall_words": "DZ6VSA1810-AB"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Daikin",
+     "recall_words": "Daikin FIT"
+    }
+   ],
+   "differences": [],
+   "name": "24260",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "5c421332f3793220",
+   "product": "Generac branded pressure washers",
+   "us": [
+    "26494"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "26494",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "G0088941",
+     "recall_words": "G0088941"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Generac",
+     "recall_words": "Generac brand"
+    },
+    {
+     "kind": "name",
+     "listing_words": "electric start pressure washers",
+     "recall_words": "electric start pressure washers"
+    }
+   ],
+   "differences": [],
+   "name": "26494",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "be8f2ee588707410",
+   "product": "PowerBlock Commercial Pro 100 adjustable dumbbell system",
+   "us": [
+    "25020"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "25020",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "PowerBlock",
+     "recall_words": "PowerBlock"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Commercial Pro 100",
+     "recall_words": "Commercial Pro 100"
+    },
+    {
+     "kind": "look",
+     "listing_words": "5 lb grip handles",
+     "recall_words": "5 lb grip handles"
+    }
+   ],
+   "differences": [],
+   "name": "25020",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "cf50d8a8c4af5d2e",
+   "product": "Stephan Baby Boo Bunnie and Friends Comfort Toys—Distilled Water Filled Cube Component",
+   "us": [
+    "26456"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "26456",
+   "right": true,
+   "rule": "Two separate facts match: brand and name.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Stephan Baby Boo Bunnie and Friends",
+     "recall_words": "Stephan Baby-branded Boo Bunnie and Friends"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Boo Bunnie and Friends Comfort Toys",
+     "recall_words": "Boo Bunnie and Friends children's toys"
+    },
+    {
+     "kind": "look",
+     "listing_words": "distilled Water Filled Cube",
+     "recall_words": "water-filled plastic cube"
+    }
+   ],
+   "differences": [],
+   "name": "26456",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "68a93c98794c8f59",
+   "product": "AirJet and HydroJet Spa Pumps",
+   "us": [
+    "24359"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "24359",
+   "right": true,
+   "rule": "The doubter found a different model.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "HydroJet. P05511",
+     "recall_words": "P05511, P07034"
+    },
+    {
+     "kind": "name",
+     "listing_words": "AirJet and HydroJet Spa Pumps",
+     "recall_words": "AirJet and HydroJet Spa Pump"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Saluspa, Coleman",
+     "recall_words": "Saluspa, Coleman"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "model",
+     "listing_words": "P05333. 2021-2023. AirJet. P05340. 2021-2023. AirJet. P07002. 2021-2023. AirJet. P07003.",
+     "recall_words": "P05332, P05339, P05711, P05807, P07000, P07001",
+     "why": "The listing's four AirJet model numbers are not in the notice, though its HydroJet numbers P05511 and P07034 are."
+    }
+   ],
+   "name": "24359",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "4cfe6752435b292d",
+   "product": "Yardworks and Worx electric corded chainsaws and pole saws",
+   "us": [
+    "25371"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "25371",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "WG305",
+     "recall_words": "WG305"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Worx Electric Chainsaw",
+     "recall_words": "Worx 8 Amp 14\" Electric Chainsaws"
+    },
+    {
+     "kind": "look",
+     "listing_words": "Orange and black saw marked WORX",
+     "recall_words": "orange and black saw marked WORX"
+    }
+   ],
+   "differences": [],
+   "name": "25371",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "df6c3d79af152c7b",
+   "product": "RYOBI 40 Volt Brushless 21” Cordless Walk-Behind Mowers",
+   "us": [
+    "25127"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "25127",
+   "right": true,
+   "rule": "The doubter found a different model.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "RY401014BTLUS",
+     "recall_words": "RY401014BTLUS"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Ryobi",
+     "recall_words": "RYOBI"
+    },
+    {
+     "kind": "name",
+     "listing_words": "40 Volt Brushless 21” Cordless Walk-Behind Mowers",
+     "recall_words": "40-Volt Brushless 21\" Cordless Walk-Behind Mowers"
+    },
+    {
+     "kind": "look",
+     "listing_words": "black cutting deck with gray top housing",
+     "recall_words": "black cutting deck with gray top housing"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "model",
+     "listing_words": "RY401160US and RY401016US",
+     "recall_words": "The recall only includes model numbers",
+     "why": "The listing names two models that the notice does not include, although its other eight model numbers are covered."
+    }
+   ],
+   "name": "25127",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "af7910d345fa76c4",
+   "product": "Sahara Folding Food Dehydrators",
+   "us": [
+    "23753"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "23753",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "model number DR710",
+     "recall_words": "model number DR710"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Brod & Taylor Sahara Folding Food Dehydrators",
+     "recall_words": "Brod & Taylor Sahara Folding Food Dehydrators"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Sahara Folding Food Dehydrators",
+     "recall_words": "Sahara Folding Food Dehydrators"
+    },
+    {
+     "kind": "look",
+     "listing_words": "folds to one third its size",
+     "recall_words": "folds to one third its size"
+    }
+   ],
+   "differences": [],
+   "name": "23753",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "18b6ed4887d7ee9f",
+   "product": "IKEA BLÅVINGAD fishing game multicolour",
+   "us": [
+    "23175"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "23175",
+   "right": true,
+   "rule": "Two separate facts match: code and brand.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "article number 10539622",
+     "recall_words": "article number \"10539622,\""
+    },
+    {
+     "kind": "brand",
+     "listing_words": "IKEA BLÅVINGAD fishing game",
+     "recall_words": "IKEA BLÅVINGAD fishing game"
+    }
+   ],
+   "differences": [],
+   "name": "23175",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "c2335e9fc081e6d3",
+   "product": "Various models of GoveeLife and Govee Smart Electric Space Heaters",
+   "us": [
+    "25036"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "25036",
+   "right": true,
+   "rule": "Two separate facts match: code and brand and name.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "Model Numbers H7130",
+     "recall_words": "Model Numbers H7130"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "GoveeLife and Govee",
+     "recall_words": "GoveeLife and Govee"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Smart Electric Space Heaters",
+     "recall_words": "smart electric space heaters"
+    },
+    {
+     "kind": "look",
+     "listing_words": "sold in black and white",
+     "recall_words": "sold in black and white"
+    }
+   ],
+   "differences": [],
+   "name": "25036",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "b6fca29179bc5fe9",
+   "product": "Flo Smart Water Lithium Ion Battery Backup",
+   "us": [
+    "23178"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "23178",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "920‐001",
+     "recall_words": "model number 920-001"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Moen",
+     "recall_words": "Moen's Flo"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Flo Smart Water Lithium Ion Battery Backup",
+     "recall_words": "Flo Smart Water Monitor Lithium-Ion Battery Back-Ups"
+    }
+   ],
+   "differences": [],
+   "name": "23178",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "1b29bb748abaa986",
+   "product": "Taleco Gear 2-in-1 Jumper & Swing-A",
+   "us": [
+    "26688"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "26688",
+   "right": true,
+   "rule": "Two separate facts match: code and brand and name.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "Jumper-01",
+     "recall_words": "jumper-01"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Taleco Gear",
+     "recall_words": "G Taleco Gear"
+    },
+    {
+     "kind": "name",
+     "listing_words": "2-in-1 Jumper & Swing-A",
+     "recall_words": "2-in-1 Jumper & Swing-A"
+    },
+    {
+     "kind": "look",
+     "listing_words": "sold in black",
+     "recall_words": "sold in black"
+    }
+   ],
+   "differences": [],
+   "name": "26688",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "ba7d5f91f3f7f24e",
+   "product": "Bugaboo Giraffe High Chair",
+   "us": [
+    "25336"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "25336",
+   "right": true,
+   "rule": "Two separate facts match: brand and name.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Bugaboo",
+     "recall_words": "Bugaboo"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Giraffe High Chair",
+     "recall_words": "Giraffe highchairs"
+    }
+   ],
+   "differences": [],
+   "name": "25336",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "569fadec3ad17e45",
+   "product": "The Children's Place Baby and Toddler Boy Basic Stretch Straight Jeans, in Dustbowl Wash, Style #3022341, Vendor #7000541. Sizes 6-9M up to 5T",
+   "us": [
+    "23257"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "23257",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "Style #3022341, Vendor #7000541",
+     "recall_words": "3022341 7000541"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "The Children's Place Baby and Toddler Boy",
+     "recall_words": "Baby and Toddler Boy Basic Stretch Straight Leg Jeans"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Basic Stretch Straight Jeans",
+     "recall_words": "Basic Stretch Straight Leg Jeans"
+    },
+    {
+     "kind": "look",
+     "listing_words": "Dustbowl Wash",
+     "recall_words": "Dustbowl Wash"
+    }
+   ],
+   "differences": [],
+   "name": "23257",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "89e46c1bd8452feb",
+   "product": "GT LaBomba Bicycles and Framesets",
+   "us": [
+    "24148"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "24148",
+   "right": true,
+   "rule": "Only one matching fact, and pulling an item takes two.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "GT LaBomba",
+     "recall_words": "GT Model Year 2019 through 2023 LaBomba"
+    },
+    {
+     "kind": "look",
+     "listing_words": "26 U LaBomba RED",
+     "recall_words": "purple, and red"
+    }
+   ],
+   "differences": [],
+   "name": "24148",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "d8a14f9936a4b2ae",
+   "product": "Amana Packaged Terminal Air Conditioners/Heat Pumps (PTACs) equipped with “DigiAir” modules",
+   "us": [
+    "23779"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "23779",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Amana-branded Packaged Terminal Air Conditioners",
+     "recall_words": "Amana-branded Packaged Terminal Air Conditioners"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Heat Pumps (PTACs) equipped with “DigiAir” modules",
+     "recall_words": "Heat Pumps (PTACs) assembled with \"DigiAir\" modules"
+    },
+    {
+     "kind": "look",
+     "listing_words": "The units are beige",
+     "recall_words": "The recalled units are beige"
+    }
+   ],
+   "differences": [],
+   "name": "23779",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "830f54976bd1542f",
+   "product": "Oster French Door Toaster Countertop Ovens",
+   "us": [
+    "25475"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "25475",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Oster",
+     "recall_words": "Oster"
+    },
+    {
+     "kind": "name",
+     "listing_words": "French Door Toaster Countertop Ovens",
+     "recall_words": "French Door Countertop Ovens"
+    },
+    {
+     "kind": "look",
+     "listing_words": "spring-loaded bilateral",
+     "recall_words": "spring-loaded bilateral"
+    }
+   ],
+   "differences": [],
+   "name": "25475",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "58a05cc93c599bdf",
+   "product": "BISSELL® Multi Reach® Hand and Floor Vacuum Cleaner, Models 1985, 1985C, 2151, 21518, and 2151C",
+   "us": [
+    "24107"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "24107",
+   "right": true,
+   "rule": "The doubter found a different model.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "BISSELL®",
+     "recall_words": "BISSELL"
+    },
+    {
+     "kind": "name",
+     "listing_words": "BISSELL® Multi Reach® Hand and Floor Vacuum Cleaner",
+     "recall_words": "BISSELL Multi Reach Hand and Floor Vacuum Cleaners"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "model",
+     "listing_words": "1985C",
+     "recall_words": "models 1985, 19851",
+     "why": "Model 1985C is not in the notice, though the listing also includes model 1985, which is."
+    },
+    {
+     "kind": "model",
+     "listing_words": "2151C",
+     "recall_words": "2151A, 2151T, 2151W, 2151V",
+     "why": "Model 2151C is not among the recalled 2151 variants, though the listing also includes 2151 and 21518, which are."
+    }
+   ],
+   "name": "24107",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "cdc3229ff99b363a",
+   "product": "Snowmobile by TEXTRON",
+   "us": [
+    "24223"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "24223",
+   "right": true,
+   "rule": "The doubter could not rule out another version.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "ARCTIC CAT",
+     "recall_words": "Arctic Cat"
+    },
+    {
+     "kind": "name",
+     "listing_words": "ZR 9000",
+     "recall_words": "8000 and 9000 series snowmobiles"
+    }
+   ],
+   "differences": [],
+   "name": "23765",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "a6c25b831a2ba731",
+   "product": "Insignia™ Digital Air Fryers, Insignia™ Analog Air Fryers and Insignia™ Digital Air Fryer Ovens",
+   "us": [
+    "24159"
+   ],
+   "inFive": true,
+   "answer": "none",
+   "recall": "24159",
+   "right": true,
+   "rule": "No matching fact could be found word for word on both sides.",
+   "facts": [],
+   "differences": [
+    {
+     "kind": "model",
+     "listing_words": "NS-AF32MBK2-C",
+     "recall_words": "NS-AF34D2, NS-AF5DSS2, NS-AF5MSS2, NS-AF8DBD2, NS-AF10DBK2, and NS-AF10DSS2",
+     "why": "This model is not among those the notice names."
+    },
+    {
+     "kind": "model",
+     "listing_words": "NS-AF50DBK2-C",
+     "recall_words": "NS-AF34D2, NS-AF5DSS2, NS-AF5MSS2, NS-AF8DBD2, NS-AF10DBK2, and NS-AF10DSS2",
+     "why": "This model is not among those the notice names."
+    },
+    {
+     "kind": "version",
+     "listing_words": "NS-AF5MSS2-C",
+     "recall_words": "NS-AF5MSS2",
+     "why": "The listing's model has a -C ending that the notice does not, which may mark a different market version."
+    },
+    {
+     "kind": "version",
+     "listing_words": "NS-AF8DBD2-C",
+     "recall_words": "NS-AF8DBD2",
+     "why": "The listing's model has a -C ending that the notice does not."
+    },
+    {
+     "kind": "version",
+     "listing_words": "NS-AF10DSS2-C",
+     "recall_words": "NS-AF10DSS2",
+     "why": "The listing's model has a -C ending that the notice does not."
+    }
+   ],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "c4ab122986eacea0",
+   "product": "ARIENS DELUXE - PLATINUM - and PROFESSIONAL-Series Snow Throwers",
+   "us": [
+    "25124"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "25124",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "ARIENS",
+     "recall_words": "Ariens DELUXE-, PLATINUM- and PROFESSIONAL-series Sno-Thro® models"
+    },
+    {
+     "kind": "name",
+     "listing_words": "DELUXE - PLATINUM - and PROFESSIONAL-Series Snow Throwers",
+     "recall_words": "DELUXE-, PLATINUM- and PROFESSIONAL-series Snow Throwers"
+    },
+    {
+     "kind": "look",
+     "listing_words": "bright orange color",
+     "recall_words": "bright orange color"
+    }
+   ],
+   "differences": [],
+   "name": "25124",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "ef96c5ed2d147a91",
+   "product": "Kimpex Rush and Arrow II ski kits and adaptors for snowmobiles",
+   "us": [
+    "25186"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "25186",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Kimpex",
+     "recall_words": "\"Kimpex\" is stamped"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Rush and Arrow II ski kits",
+     "recall_words": "Kimpex Rush and Kimpex Arrow II Ski Kits"
+    }
+   ],
+   "differences": [],
+   "name": "25186",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "dd3740c93db97068",
+   "product": "DeWALT Battery Electric Walk Behind Lawn Mowers",
+   "us": [
+    "24345"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "24345",
+   "right": true,
+   "rule": "Only one matching fact, and pulling an item takes two.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "DeWALT",
+     "recall_words": "DeWALT"
+    }
+   ],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "afcb2620ca6fea3a",
+   "product": "Condor HMS Triple Carabiners",
+   "us": [
+    "26387",
+    "26373"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "26373",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "24003xx, 24004xx, 24010xx",
+     "recall_words": "24003xx, 24004xx, 24010xx"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Ocun Condor HMS Triple Carabiners",
+     "recall_words": "Ocun Condor HMS Triple Carabiners"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Condor HMS Triple Carabiners",
+     "recall_words": "Condor HMS Triple Locking Carabiners"
+    },
+    {
+     "kind": "look",
+     "listing_words": "dark grey and blue",
+     "recall_words": "dark gray and blue"
+    }
+   ],
+   "differences": [],
+   "name": "26373",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "14d8b7c8f829aa6a",
+   "product": "BD Recon LT Avalanche Transceiver",
+   "us": [
+    "25167"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "25167",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Black Diamond Equipment",
+     "recall_words": "Black Diamond Recon LT avalanche transceivers"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Recon LT Avalanche Transceiver",
+     "recall_words": "Recon LT avalanche transceivers"
+    },
+    {
+     "kind": "look",
+     "listing_words": "a blue top",
+     "recall_words": "a blue top"
+    }
+   ],
+   "differences": [],
+   "name": "25167",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "29c8f072b34db6b0",
+   "product": "Claire's and Icing Store's Halloween Witch Hat",
+   "us": [
+    "24299"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "24299",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "name",
+     "listing_words": "Halloween Witch Hat",
+     "recall_words": "Halloween witch hats"
+    },
+    {
+     "kind": "look",
+     "listing_words": "100% polyester",
+     "recall_words": "100% polyester"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Claire's",
+     "recall_words": "Claire's"
+    }
+   ],
+   "differences": [],
+   "name": "24299",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "386819687efd2a24",
+   "product": "Dupray Neat Steam Cleaner",
+   "us": [
+    "26283"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "26283",
+   "right": true,
+   "rule": "The doubter could not rule out another version.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "model number DUP020WNA",
+     "recall_words": "The Model Number is DUP020WNA"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Dupray Neat Steam Cleaner",
+     "recall_words": "Dupray Neat Steam Cleaner"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Neat Steam Cleaner, a lightweight, portable home steam cleaner",
+     "recall_words": "portable Dupray Neat Steam Cleaner"
+    },
+    {
+     "kind": "look",
+     "listing_words": "black flexible hose",
+     "recall_words": "black flexible hose"
+    }
+   ],
+   "differences": [],
+   "name": "26283",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "cf8b200a354d8807",
+   "product": "Fidget Bracelet",
+   "us": [
+    "27134"
+   ],
+   "inFive": true,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "27134",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "0f6cbe65c2ebb58d",
+   "product": "Trek and Electra brand bicycles",
+   "us": [
+    "26088"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "26088",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Trek and Electra brand bicycles",
+     "recall_words": "Trek and Electra-branded Bicycles"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Trek Precaliber 12",
+     "recall_words": "Trek Precaliber 12"
+    }
+   ],
+   "differences": [],
+   "name": "25137",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "548516d961fbb6ee",
+   "product": "Black Diamond Vision Harness",
+   "us": [
+    "25181"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "25181",
+   "right": true,
+   "rule": "Two separate facts match: brand and name.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Black Diamond",
+     "recall_words": "\"Black Diamond\" is printed"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Vision Harness",
+     "recall_words": "BD Vision Harnesses"
+    },
+    {
+     "kind": "look",
+     "listing_words": "black and white",
+     "recall_words": "black and white colors"
+    }
+   ],
+   "differences": [],
+   "name": "25181",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "cc49ac76f0a7e1c5",
+   "product": "Husqvarna 300 Series Snow Throwers",
+   "us": [
+    "23240"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "23240",
+   "right": true,
+   "rule": "Two separate facts match: code and brand and name.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "ST 324. 970528901",
+     "recall_words": "ST 324 970528901"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Husqvarna",
+     "recall_words": "Husqvarna-branded"
+    },
+    {
+     "kind": "name",
+     "listing_words": "300 Series Snow Throwers",
+     "recall_words": "300 Series Snow Blowers"
+    }
+   ],
+   "differences": [],
+   "name": "23240",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "3aedc1951be832eb",
+   "product": "Workbless Electric Pressure Washers",
+   "us": [
+    "26715"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "26715",
+   "right": true,
+   "rule": "Two separate facts match: code and brand.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "models WB0301 and WB0302",
+     "recall_words": "models WB0301 and WB0302"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Workbless-branded pressure washers",
+     "recall_words": "Workbless-branded pressure washers"
+    },
+    {
+     "kind": "look",
+     "listing_words": "green and black",
+     "recall_words": "green and black"
+    }
+   ],
+   "differences": [],
+   "name": "26715",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "6397efe1e05a8350",
+   "product": "Lancaster Table & Seating Standard Height Plastic Restaurant High Chair",
+   "us": [
+    "24311"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "24311",
+   "right": true,
+   "rule": "Two separate facts match: code and brand.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "274HCHRWHLBK",
+     "recall_words": "274HCHRWHLBK"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Lancaster Table & Seating",
+     "recall_words": "Lancaster Table & Seating"
+    },
+    {
+     "kind": "look",
+     "listing_words": "Black Plastic Highchair with Tray and Wheels",
+     "recall_words": "Black Plastic Highchair with Tray and Wheels"
+    }
+   ],
+   "differences": [],
+   "name": "24311",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "cba6b4142e5d9d44",
+   "product": "Manual Retractable Pool Covers",
+   "us": [
+    "25339"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "25339",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Endless Pools",
+     "recall_words": "Endless Pools"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Manual Retractable Pool Covers",
+     "recall_words": "Manual Retractable Security Pool Covers"
+    },
+    {
+     "kind": "look",
+     "listing_words": "light blue and royal blue",
+     "recall_words": "light blue and royal blue"
+    }
+   ],
+   "differences": [],
+   "name": "25339",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "617cd8b30612d1b1",
+   "product": "Various Fieldsheer branded heated socks",
+   "us": [
+    "25423"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "25423",
+   "right": true,
+   "rule": "Two separate facts match: code and brand and name.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "MWMS05",
+     "recall_words": "models MWMS07, MWWS07 and MWMS05"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Fieldsheer",
+     "recall_words": "Fieldsheer Apparel Technologies' heated socks"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Merino Wool Heated Socks",
+     "recall_words": "merino wool socks"
+    }
+   ],
+   "differences": [],
+   "name": "25423",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "1adc84134a363f1a",
+   "product": "DR Power Equipment lithium-ion battery-powered chainsaws",
+   "us": [
+    "25323"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "25323",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "414170",
+     "recall_words": "414170"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "DR Power Equipment",
+     "recall_words": "DR Power Equipment"
+    },
+    {
+     "kind": "name",
+     "listing_words": "lithium-ion battery-powered chainsaws",
+     "recall_words": "lithium-ion battery-powered chainsaws"
+    },
+    {
+     "kind": "look",
+     "listing_words": "black handle and orange buttons",
+     "recall_words": "black handle and orange buttons"
+    }
+   ],
+   "differences": [],
+   "name": "25323",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "6294a6c91374723e",
+   "product": "Fisher-Price Snuga Swings",
+   "us": [
+    "25009"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "25009",
+   "right": true,
+   "rule": "Two separate facts match: code and brand and name.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "CCF38",
+     "recall_words": "CCF38 My Little Snugabunny™ Swing"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Fisher-Price Snuga Swings",
+     "recall_words": "All Models of Fisher-Price Snuga Swings"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Snuga Swings",
+     "recall_words": "Snuga Swing"
+    }
+   ],
+   "differences": [],
+   "name": "25009",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "140ff88bac99cf47",
+   "product": "Bell Cadence Youth Helmets",
+   "us": [
+    "25359"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "25359",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "B0605Y",
+     "recall_words": "B0605Y"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Bell Sports",
+     "recall_words": "Bell Sports'"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Cadence Youth Helmets",
+     "recall_words": "Cadence"
+    }
+   ],
+   "differences": [],
+   "name": "25359",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "0f0bd1635c30a8f0",
+   "product": "Little Sleepies Sleepyhead Loveys and Bandana Bibs",
+   "us": [
+    "24007"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "24007",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Little Sleepies Sleepyhead",
+     "recall_words": "Little Sleepies Sleepyhead"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Sleepyhead Loveys and Bandana Bibs",
+     "recall_words": "Sleepyhead Loveys and Bandana Bibs"
+    }
+   ],
+   "differences": [],
+   "name": "24007",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "f9da0f5e5c45d535",
+   "product": "Cannondale Dave Bicycles",
+   "us": [
+    "24136"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "24136",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Cannondale",
+     "recall_words": "Cannondale"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Dave bicycles",
+     "recall_words": "Dave\" bicycles"
+    },
+    {
+     "kind": "look",
+     "listing_words": "26 U Dave",
+     "recall_words": "26\" Dave"
+    }
+   ],
+   "differences": [],
+   "name": "24136",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "7fba47185bb3fe54",
+   "product": "Prime-Line Defender Security Glass Knobs",
+   "us": [
+    "23271"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "23271",
+   "right": true,
+   "rule": "Two separate facts match: code and brand and name.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "E 2279",
+     "recall_words": "E 2279"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Defender Security",
+     "recall_words": "Defender Security"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Prime-Line",
+     "recall_words": "Prime-Line"
+    }
+   ],
+   "differences": [],
+   "name": "23271",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "182b661c3c7e0427",
+   "product": "Babboe N.V. Cargo bicycles",
+   "us": [
+    "24275"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "24275",
+   "right": true,
+   "rule": "Two separate facts match: brand and name.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Babboe N.V. Cargo bicycles",
+     "recall_words": "Babboe cargo bicycles"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Cargo bicycles",
+     "recall_words": "cargo bicycles"
+    }
+   ],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "ec3f09e663bafb34",
+   "product": "Boon PIVOT Toddler Tower Kids Kitchen Step Stool",
+   "us": [
+    "26620"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "26620",
+   "right": true,
+   "rule": "Two separate facts match: brand and name.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Boon PIVOT Toddler Tower",
+     "recall_words": "\"boon\" is visible along the top rail"
+    },
+    {
+     "kind": "name",
+     "listing_words": "PIVOT Toddler Tower",
+     "recall_words": "PIVOT Collapsible Toddler Tower"
+    },
+    {
+     "kind": "look",
+     "listing_words": "gray and white",
+     "recall_words": "sold in gray and white"
+    }
+   ],
+   "differences": [],
+   "name": "26620",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "f6f76f8847d8a8a9",
+   "product": "Certain Epic brand residential condensing boilers, combi boilers and packaged systems",
+   "us": [
+    "24018"
+   ],
+   "inFive": true,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "3744e1c7a80afcbf",
+   "product": "Stanley FATMAX and DEWALT Fiberglass Sledgehammers",
+   "us": [
+    "23183"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "23183",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "DWHT56141. 2lb Fiberglass Drilling Hammer",
+     "recall_words": "DWHT56141 2lb Fiberglass Drilling Hammer"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "DeWALT",
+     "recall_words": "DeWALT"
+    }
+   ],
+   "differences": [],
+   "name": "23183",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "96bb5ea5c62c0226",
+   "product": "Lutron Power Interface for LED Tape Lights",
+   "us": [
+    "25317"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "25317",
+   "right": true,
+   "rule": "Two separate facts match: code and brand.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "model LU-PH3-B",
+     "recall_words": "model LU-PH3-B"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Lutron-branded power interfaces",
+     "recall_words": "Lutron-branded power interfaces"
+    }
+   ],
+   "differences": [],
+   "name": "25317",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "b8a0a6cdb3164e46",
+   "product": "Byron Emperador Dining Tables and Byron Reeded Stone Dining Tables and Desks",
+   "us": [
+    "26023"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "26023",
+   "right": true,
+   "rule": "Two separate facts match: code and brand and name.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "10138977NATT",
+     "recall_words": "10138977NATT"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Byron",
+     "recall_words": "Byron"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Byron Emperador Dining Table",
+     "recall_words": "Byron Emperador dining tables"
+    },
+    {
+     "kind": "look",
+     "listing_words": "Gold Emperador Marble",
+     "recall_words": "gold Emperador marble top"
+    }
+   ],
+   "differences": [],
+   "name": "26023",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "4e258a5b75bbb634",
+   "product": "Insignia™ Multi-Function Pressure Cookers",
+   "us": [
+    "24013"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "24013",
+   "right": true,
+   "rule": "Only one matching fact, and pulling an item takes two.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Insignia™ Multi-Function Pressure Cookers",
+     "recall_words": "Insignia Multi-Function Pressure Cookers"
+    },
+    {
+     "kind": "look",
+     "listing_words": "black with a non-stick coating",
+     "recall_words": "black with a non-stick coating"
+    }
+   ],
+   "differences": [],
+   "name": "24013",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "d29a01460b2d8030",
+   "product": "Soundcore A3102 Speaker (Black) and AnkerWork A3302 PowerConf S3 Speakerphone",
+   "us": [
+    "25056"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "25056",
+   "right": true,
+   "rule": "The doubter could not rule out another version.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "A3102",
+     "recall_words": "A3102"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Anker",
+     "recall_words": "Anker"
+    }
+   ],
+   "differences": [],
+   "name": "25056",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "57ca4c93423cd3eb",
+   "product": "Finnleo, Tylo, Polar, Radiant Health, and Helo Brand Saunas and Infrared Kits",
+   "us": [
+    "26784"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "26784",
+   "right": true,
+   "rule": "Only one matching fact, and pulling an item takes two.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Tylö",
+     "recall_words": "Tylö"
+    }
+   ],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "bf616c2c58ca9ea7",
+   "product": "Kubota MX5400DTC tractors",
+   "us": [
+    "25141"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "25141",
+   "right": true,
+   "rule": "Two separate facts match: code and brand and name.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "MX5400DTC",
+     "recall_words": "model MX5400DTC"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Kubota MX5400DTC tractors",
+     "recall_words": "Kubota Utility Tractors, model MX5400DTC"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Kubota MX5400DTC tractors",
+     "recall_words": "Kubota Utility Tractors, model MX5400DTC"
+    },
+    {
+     "kind": "look",
+     "listing_words": "orange and black",
+     "recall_words": "sold in an orange color"
+    }
+   ],
+   "differences": [],
+   "name": "25141",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "db3c5911fae290fd",
+   "product": "Tegu Floating Stacker (Rainbow and Big top models)",
+   "us": [
+    "25413"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "25413",
+   "right": true,
+   "rule": "Two separate facts match: code and brand and name.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "STA-BGY-801T",
+     "recall_words": "STA-BGY-801T (Rainbow)"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Tegu Floating Stacker",
+     "recall_words": "Tegu Magnetic Floating Stackers"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Floating Stacker",
+     "recall_words": "Magnetic Floating Stackers"
+    }
+   ],
+   "differences": [],
+   "name": "25413",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "16c2ddc82c6d2050",
+   "product": "U Window Air Conditioners",
+   "us": [
+    "25320"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "25320",
+   "right": true,
+   "rule": "The doubter found a different model.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "DAC080B6IWDB-6",
+     "recall_words": "DAC080B6IWDB-6"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "made by Midea",
+     "recall_words": "made by Midea"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Window Air Conditioners",
+     "recall_words": "Window Air Conditioners"
+    },
+    {
+     "kind": "look",
+     "listing_words": "The air conditioners are white",
+     "recall_words": "The air conditioners are white"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "model",
+     "listing_words": "MW08MSWBA5RCM",
+     "recall_words": "MAW08V1QWT",
+     "why": "The listing includes MW-prefix Midea models that the notice's model list does not include, so a unit with one of those numbers is not named in this notice."
+    },
+    {
+     "kind": "model",
+     "listing_words": "1PACU10000C",
+     "recall_words": "1PACU10000",
+     "why": "The listing's Perfect Aire number has a final C that the notice's number does not have."
+    }
+   ],
+   "name": "25320",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "fd9d7b368bfd14dd",
+   "product": "Steamist Tilt-Up Bath & Shower Seat",
+   "us": [
+    "24086"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "24086",
+   "right": true,
+   "rule": "Two separate facts match: code and name.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "SBS-101BN",
+     "recall_words": "SBS-101BN"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Tilt-Up Bath & Shower Seat",
+     "recall_words": "Tilt-Up Bath & Shower Seats"
+    },
+    {
+     "kind": "look",
+     "listing_words": "brushed nickel",
+     "recall_words": "brushed nickel"
+    }
+   ],
+   "differences": [],
+   "name": "24086",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "e0d357c76f2c976f",
+   "product": "Russound Model AW70V6 Loudspeakers",
+   "us": [
+    "24032"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "24032",
+   "right": true,
+   "rule": "Two separate facts match: code and brand and name.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "AW70V6",
+     "recall_words": "model number AW70V6"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Russound",
+     "recall_words": "Russound Loudspeakers"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Model AW70V6 loudspeakers",
+     "recall_words": "Model AW70V6 loudspeakers"
+    },
+    {
+     "kind": "look",
+     "listing_words": "12-1/6 inches high by 8-1/2 inches wide",
+     "recall_words": "12-1/6 inches high by 8-1/2 inches wide"
+    }
+   ],
+   "differences": [],
+   "name": "24032",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "48f26753985ae31b",
+   "product": "Steam Humidifiers",
+   "us": [
+    "23231"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "23231",
+   "right": true,
+   "rule": "Two separate facts match: code and brand.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "HUMXXSTM3034",
+     "recall_words": "HUMXXSTM3034"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Research Products Steam Humidifiers",
+     "recall_words": "Research Products Steam Humidifiers"
+    }
+   ],
+   "differences": [],
+   "name": "23231",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "86c0deef2d7d362b",
+   "product": "Black Diamond Equipment Recon LT Avalanche Transceiver",
+   "us": [
+    "23190"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "23190",
+   "right": true,
+   "rule": "Two separate facts match: code and brand and name.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "793661495475",
+     "recall_words": "793661495475"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Black Diamond Equipment Recon LT",
+     "recall_words": "Black Diamond Recon LT"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Recon LT Avalanche Transceiver",
+     "recall_words": "Recon LT Avalanche Transceivers"
+    },
+    {
+     "kind": "look",
+     "listing_words": "grey exterior, a blue top",
+     "recall_words": "gray exterior and a blue top"
+    }
+   ],
+   "differences": [],
+   "name": "23190",
+   "nameRight": true,
+   "bar": "23190",
+   "barRight": true
+  },
+  {
+   "key": "c65d7d4c9cb6e1ff",
+   "product": "XDEEP NX700 scuba regulator",
+   "us": [
+    "23133"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "23133",
+   "right": true,
+   "rule": "Two separate facts match: code and brand and name.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "NX700 model 1 st stage regulators",
+     "recall_words": "model number NX700"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "XDEEP NX700 scuba regulator",
+     "recall_words": "XDEEP is on the other"
+    },
+    {
+     "kind": "name",
+     "listing_words": "1 st stage regulators",
+     "recall_words": "1st stage scuba regulators"
+    }
+   ],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "886f1ee6653a5f1b",
+   "product": "A.T.V. by POLARIS",
+   "us": [
+    "23720"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "23734",
+   "right": false,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "POLARIS",
+     "recall_words": "POLARIS"
+    },
+    {
+     "kind": "name",
+     "listing_words": "SPORTSMAN 450",
+     "recall_words": "Sportsman 450"
+    }
+   ],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "26b2822d172ceb33",
+   "product": "Harkla Children’s Compression Sensory Swings",
+   "us": [
+    "27060"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "27060",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "LS-COMP-1BLU-SW",
+     "recall_words": "LS-COMP-1BLU or LS-COMP-1BLU-SW"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Harkla",
+     "recall_words": "Harkla’s"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Compression Sensory Swings",
+     "recall_words": "compression swings"
+    },
+    {
+     "kind": "look",
+     "listing_words": "blue fabric seat",
+     "recall_words": "blue fabric seat"
+    }
+   ],
+   "differences": [],
+   "name": "27060",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "701d78f37b99f43d",
+   "product": "DR Power Equipment Branded Walk-Behind Leaf Vacuum, Tow Behind Leaf Vacuum, and Leaf Blower",
+   "us": [
+    "26166",
+    "24222"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "24222",
+   "right": true,
+   "rule": "The doubter could not rule out another version.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "WL33006DMN",
+     "recall_words": "WL33006DMN"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "DR Power Equipment",
+     "recall_words": "DR Power Equipment"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Walk-Behind Leaf Vacuum",
+     "recall_words": "Walk-Behind Leaf Vacuum"
+    }
+   ],
+   "differences": [],
+   "name": "24222",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "09066f6fc662dd7b",
+   "product": "Petzl NOMIC and ERGONOMIC Ice Axes",
+   "us": [
+    "26347"
+   ],
+   "inFive": true,
+   "answer": "pull",
+   "recall": "26347",
+   "right": true,
+   "rule": "Two separate facts match: code and brand and name.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "U021AA00",
+     "recall_words": "model U021AA00"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Petzl NOMIC",
+     "recall_words": "Petzl Nomic ice climbing axes"
+    },
+    {
+     "kind": "name",
+     "listing_words": "NOMIC and ERGONOMIC Ice Axes",
+     "recall_words": "Nomic and Ergonomic Ice Climbing Axes"
+    },
+    {
+     "kind": "look",
+     "listing_words": "aluminum shaft",
+     "recall_words": "aluminum shaft"
+    }
+   ],
+   "differences": [],
+   "name": "26347",
+   "nameRight": true,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "27ac677a854d26c7",
+   "product": "Restricted-Use Vehicle by POLARIS",
+   "us": [
+    "23258"
+   ],
+   "inFive": true,
+   "answer": "check",
+   "recall": "23258",
+   "right": true,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "UV34",
+     "recall_words": "UV34"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "BOBCAT",
+     "recall_words": "Bobcat"
+    }
+   ],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  }
+ ],
+ "near": [
+  {
+   "key": "bf2083cf8b1790f3",
+   "product": "RIDGID 18 brushless 21-degree and 30-degree framing nailers",
+   "us": [
+    "25416"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "6e50f4ba21110d66",
+   "product": "BMC Kaius 01 Bicycles and Framesets",
+   "us": [
+    "25177"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "815cfb3d4f2359e8",
+   "product": "PIEPS Pro IPS avalanche transceivers",
+   "us": [
+    "25077"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "588379886c4a310b",
+   "product": "Isla Rae Magnetic Wireless Charger",
+   "us": [
+    "26179"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "e948a64b8af1609e",
+   "product": "Audiovisual Carts by Luxor Workspaces LLC",
+   "us": [
+    "23177"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "a04b5f7d9061853e",
+   "product": "Fisher-Price Brunch and Go Stroller Toy",
+   "us": [
+    "25215"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "b947bf96d9ddf6b6",
+   "product": "Angry Orange Stain Removers in Orange Twist and Fresh Clean scents",
+   "us": [
+    "26201"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "c036247dcac2c8f0",
+   "product": "Windsor Queen Xtrabed™ Mobile Murphy Beds",
+   "us": [
+    "24047"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "657bdf1847525acd",
+   "product": "Oceanic Excursion, Hera, and OceanPro QLR4 Weight Pockets",
+   "us": [
+    "23222"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "5257259fcd1096c8",
+   "product": "Retrospec Scout Bicycle Helmet",
+   "us": [
+    "24081"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "778465083ae84bee",
+   "product": "Lancaster Table & Seating Brand High Chairs",
+   "us": [
+    "23134"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "24311",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "29d207c9abc01e24",
+   "product": "BISSELL® brand Steam Shot™ Handheld Steam Cleaner",
+   "us": [
+    "24309"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "4cb2d114cfd1a1c8",
+   "product": "Joolz Aer2 Car Seat Adapter Set",
+   "us": [
+    "26568"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "26569",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "141dcffa672323c5",
+   "product": "Aiper Elite Pro GS100 robotic swimming pool vacuum cleaner",
+   "us": [
+    "23784"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "25187",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "59775ab1dc5eb7ad",
+   "product": "Anji Guotai Office Chair",
+   "us": [
+    "23137"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "2e696a6c58c979ed",
+   "product": "Atomi Smart Heaters",
+   "us": [
+    "24298"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "5ad455039265b7f4",
+   "product": "Hydromassage Rotary jets found inside some Highlife Collection spas",
+   "us": [
+    "26268"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "8f7926d336798a04",
+   "product": "Pre-July 2019 Shimano 11-Speed Bonded Hollowtech II Road Cranksets",
+   "us": [
+    "23294"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "f019ca25f3b355a0",
+   "product": "Ascent® Series and Venturist® Series 8-ounce and 20-ounce Blending Containers and Blade Bases",
+   "us": [
+    "24276"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "b997cc3edc25b85c",
+   "product": "Quad Lock MAG Battery Pack",
+   "us": [
+    "25035"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "eadd979e7345524e",
+   "product": "Baby Tummy Time Gallery",
+   "us": [
+    "24368"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "79e0e79b3ef28f5c",
+   "product": "Caframo Cabinet Heater",
+   "us": [
+    "24371"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "a17026e37ab567e3",
+   "product": "Bobcat & Steiner AirFX Finish Mower Deck",
+   "us": [
+    "25121"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "c5cc82bf43a04bd2",
+   "product": "DR Power PRO MAX30 30\" Deck Wide Cut Walk-Behind Power Lawn Mower",
+   "us": [
+    "26648"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "cb5a387cd2d27149",
+   "product": "Vuly Seat Swing V1",
+   "us": [
+    "27137"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "44d71c18e3130905",
+   "product": "Battery Packs within Higdon Outdoors XS Series Motion Waterfowl Decoys and XS Replacement Battery",
+   "us": [
+    "23166"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "4bac3f2a7014c662",
+   "product": "DT Swiss carbon fiber wheelsets",
+   "us": [
+    "25445"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "6b64c70753a3a380",
+   "product": "Delta Cycle Ceiling Hoist with Straps",
+   "us": [
+    "24354"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "ad276e41f9363b9a",
+   "product": "Ovation Protégé Equestrian Helmet",
+   "us": [
+    "23116"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "9c2d765d7af10b7a",
+   "product": "Frigidaire-Branded Rear-Control Range",
+   "us": [
+    "24117"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "8b59e8a69a568ba9",
+   "product": "Ninja Foodi Tendercrisp multi-cookers' pressure cooking lid",
+   "us": [
+    "25247"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "9865fdde58cf6837",
+   "product": "Sondiko Butane Torch Lighter",
+   "us": [
+    "25236"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "26626",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "354c172bf1723223",
+   "product": "Various Armada, Atomic, and Salomon brand ski bindings",
+   "us": [
+    "24021"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "57a8f4aef439eec6",
+   "product": "Crate & Barrel Hampshire Cribs",
+   "us": [
+    "24209"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "55bf10971a11a7d1",
+   "product": "Various Rainbow Road Board Books",
+   "us": [
+    "23292"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "f6b2433fd326cc0a",
+   "product": "Baby Kithmas and Kids Kithmas Plaid Lounge Sets",
+   "us": [
+    "26507"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "f7f22e4f02382516",
+   "product": "First Act America’s Got Talent Microphone",
+   "us": [
+    "25125"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "a8337939c6d6756a",
+   "product": "Rinnai i-Series Plus Boilers",
+   "us": [
+    "25313"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "cd7f35f608d1ee62",
+   "product": "Wolf Dual Fuel range with infrared griddle",
+   "us": [
+    "25034"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "2d1dc07dc1b68b6d",
+   "product": "DR Power Pilot and Premier Trimmers",
+   "us": [
+    "27016"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "fca615ed0ff853e0",
+   "product": "SCARPA F1 LT and F1 GT ski boots",
+   "us": [
+    "23131"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "bb0dc73a2efb742e",
+   "product": "Brompton T-Line Bike",
+   "us": [
+    "24332"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "16031f2e684bee18",
+   "product": "INMO AIR3 Smart Glasses",
+   "us": [
+    "26797"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "7e21170dc5db9286",
+   "product": "iStore Branded Magnetic Wireless Power Banks 5000 mAH Charger",
+   "us": [
+    "25390"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "1b1e3e722caef1df",
+   "product": "Wild Country Ropeman 1 Ascenders",
+   "us": [
+    "24259"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "7473be275cbdab73",
+   "product": "Bell Soquel Youth Helmets",
+   "us": [
+    "24118"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "4c6f6cfc2819d495",
+   "product": "Tubby Tots Fizzy Flash Bath Magic",
+   "us": [
+    "26286"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "f835e6b1b83f00e4",
+   "product": "VARMFRONT Power Banks (M5200mAh and 10400 mAh)",
+   "us": [
+    "24344"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "00e4e9e842ffdcae",
+   "product": "Signature Design by Ashley Furniture Industries, LLC Party Time Loveseats, Sofas and Recliners",
+   "us": [
+    "23215"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "144e4c9d79810b4a",
+   "product": "Anker 535 Power Bank (PowerCore 20k) A1366",
+   "us": [
+    "23147"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "fea55a73d62d35d8",
+   "product": "Canyon Speedmax CF bike models R073 and R41 equipped with V21 Aerostem",
+   "us": [
+    "25156"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "c9b45f2f67ab522c",
+   "product": "Vevor Ice Crusher",
+   "us": [
+    "26147"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "642260b6399165f7",
+   "product": "Fisher-Price 3-in-1 SnugaPuppy Activity Center",
+   "us": [
+    "25216"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "9103edc6f2fe6d63",
+   "product": "Skip Hop Baby Sesame Street Elmo Silicone Teether",
+   "us": [
+    "26739"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "0ab71837559820df",
+   "product": "EGO Power+ Cordless Brushless Hedge Trimmers",
+   "us": [
+    "23212"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "eefef164c13abb5e",
+   "product": "Kids Preferred Disney Baby \"My First\" Mickey Mouse, Minnie Mouse, Buzz Lightyear, and Stitch Figurines",
+   "us": [
+    "23127"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "8f26ae404e3a8c9a",
+   "product": "Delta Gas Ball valves",
+   "us": [
+    "25255"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "5098165e4d3d8b78",
+   "product": "Bose S1 Pro and S1 Pro+ System Battery Packs",
+   "us": [
+    "27065"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "44c5be76bb6a56cf",
+   "product": "MGA’s Miniverse \"Make It Mini\"",
+   "us": [
+    "24281"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "1d7368b557b2ea63",
+   "product": "GIANT SureLock Bicycle Locks with LED Key",
+   "us": [
+    "27015"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "e2fe915807690392",
+   "product": "Ergonomic Chairs",
+   "us": [
+    "26735"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "91681fb6e02f4d75",
+   "product": "Certain LG 86-inch Smart TVs and associated support stands",
+   "us": [
+    "23721"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "8001a3e51a79a872",
+   "product": "Supacaz Orbitron – CNC Alloy flat pedals",
+   "us": [
+    "24718"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "6379e705adfae533",
+   "product": "Insignia Gas Ranges",
+   "us": [
+    "26606"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "2e7b44f1d343dd27",
+   "product": "Step2 My First Snowman",
+   "us": [
+    "25308"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "9087f6d8b4100e4b",
+   "product": "2-piece Tommy Bahama Set (Smiley Crew Neck Long Sleeve with Twill Pant)",
+   "us": [
+    "24152"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "ac41bbb5169199b8",
+   "product": "Super Off-Road 12,000 mAh Solar Wireless Power Bank",
+   "us": [
+    "26575"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "ddf05b51673f80da",
+   "product": "NutriBullet 600 and 900 Series Personal Blending Cups",
+   "us": [
+    "27122"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "17764cab859e3651",
+   "product": "Husqvarna petrol grass trimmer",
+   "us": [
+    "24113"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "ec67031fd112a5d4",
+   "product": "Raindrop Toy Component that is sold with the Skip Hop Silver Lining Activity Gym",
+   "us": [
+    "23117"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "92c62e1a5114c7d7",
+   "product": "BISSELL® Cordless Multi-Surface Wet Dry Vacuum, Model 2551",
+   "us": [
+    "23091"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "23176",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "91f035c8ef58c61e",
+   "product": "Forever 21, Too Cute t-shirt and short pajama set",
+   "us": [
+    "25158"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "0698315773a1441e",
+   "product": "LiftMaster myQ 889LM and 041A7928-3 garage door control panels that are sold as an individual accessory and/or packed-in with wall-mount residential jackshaft openers",
+   "us": [
+    "23725"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "f76d437a95d1288e",
+   "product": "StyleCraft Instinct Cordless Hair Clipper",
+   "us": [
+    "24269"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "0ad20097bea7f701",
+   "product": "APOTHEKE Pumpkin Ginger 3 Wick Candle",
+   "us": [
+    "25199"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "0ee96d70605c9e09",
+   "product": "Lenovo USB-C Laptop Power Bank",
+   "us": [
+    "24031"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "28e13b3736defa43",
+   "product": "Little Cotton Clothes Sleepwear",
+   "us": [
+    "23767"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "1709a3229b80a983",
+   "product": "Stanley-Branded Stanley JR Kids Wheelbarrow and 7-piece Garden Set’s long hoe and rake",
+   "us": [
+    "24357"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "9ee37de950e0e41b",
+   "product": "SCUBAPRO Monorail Weight Pockets",
+   "us": [
+    "26393"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "a852be6d398d44d0",
+   "product": "Arizer Solo II Vaporizer",
+   "us": [
+    "25470"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "26565",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "91c015fdea35e5e0",
+   "product": "Wagner 900 Series Power Steamers",
+   "us": [
+    "26328"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "e7dfaf079272c0e5",
+   "product": "Goal Zero Yeti Link Expansion Module (and associated EC8 cables)",
+   "us": [
+    "24270"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "de60fcaa68b3c552",
+   "product": "Residential Gas Boilers",
+   "us": [
+    "27051"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "25326",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "ab2267599cd06704",
+   "product": "HTP ELU Elite Ultra Wall Hung Gas-fired Boiler",
+   "us": [
+    "25325"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "27051",
+   "right": false,
+   "rule": "The doubter found a different model.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "HTP ELU Elite Ultra",
+     "recall_words": "HTP brand residential gas boilers"
+    },
+    {
+     "kind": "look",
+     "listing_words": "black in colour",
+     "recall_words": "are black"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "model",
+     "listing_words": "ELU-150WBN",
+     "recall_words": "EFTU model series",
+     "why": "The listing's models are ELU, but the notice covers HTP boilers only in the EFTU series."
+    },
+    {
+     "kind": "product",
+     "listing_words": "HTP ELU Elite Ultra",
+     "recall_words": "HTP EFTU (Elite Fire Tube Ultra)",
+     "why": "The listing names the Elite Ultra ELU line, while the notice names the Elite Fire Tube Ultra EFTU line."
+    }
+   ],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "2d5a542b8acb089e",
+   "product": "Belkin BoostCharge Pro Fast Wireless Charger for Apple Watch + Power Bank 10K",
+   "us": [
+    "25061"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "b94b946f58bcc108",
+   "product": "Universal Broadmoore Canopy Bed Frames",
+   "us": [
+    "26382"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "61e1aeeda79d24d0",
+   "product": "Sunbeam® Queen Size Heated Blankets",
+   "us": [
+    "23157"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "5c421332f3793220",
+   "product": "Generac branded pressure washers",
+   "us": [
+    "26494"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "8084cf92dd5a6e3c",
+   "product": "Petzl GYM, PANDION, and PANJI Harnesses",
+   "us": [
+    "24358"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "be8f2ee588707410",
+   "product": "PowerBlock Commercial Pro 100 adjustable dumbbell system",
+   "us": [
+    "25020"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "df6c3d79af152c7b",
+   "product": "RYOBI 40 Volt Brushless 21” Cordless Walk-Behind Mowers",
+   "us": [
+    "25127"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "cf50d8a8c4af5d2e",
+   "product": "Stephan Baby Boo Bunnie and Friends Comfort Toys—Distilled Water Filled Cube Component",
+   "us": [
+    "26456"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "4cfe6752435b292d",
+   "product": "Yardworks and Worx electric corded chainsaws and pole saws",
+   "us": [
+    "25371"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "b6fca29179bc5fe9",
+   "product": "Flo Smart Water Lithium Ion Battery Backup",
+   "us": [
+    "23178"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "c2335e9fc081e6d3",
+   "product": "Various models of GoveeLife and Govee Smart Electric Space Heaters",
+   "us": [
+    "25036"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "18b6ed4887d7ee9f",
+   "product": "IKEA BLÅVINGAD fishing game multicolour",
+   "us": [
+    "23175"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "af7910d345fa76c4",
+   "product": "Sahara Folding Food Dehydrators",
+   "us": [
+    "23753"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "68a93c98794c8f59",
+   "product": "AirJet and HydroJet Spa Pumps",
+   "us": [
+    "24359"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "27123",
+   "right": false,
+   "rule": "The doubter found a different product.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Saluspa, Coleman",
+     "recall_words": "Bestway and Coleman-licensed"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "product",
+     "listing_words": "AirJet and HydroJet Spa Pumps",
+     "recall_words": "Above-Ground Pools with Compression Straps",
+     "why": "The listing is for spa pumps, while the notice recalls above-ground pools."
+    },
+    {
+     "kind": "model",
+     "listing_words": "AirJet. P05333. 2021-2023.",
+     "recall_words": "Bestway Power Steel, Steel Pro, Steel Pro MAX, APX 365",
+     "why": "The listed pump models are not among the recalled pool models."
+    }
+   ],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "1b29bb748abaa986",
+   "product": "Taleco Gear 2-in-1 Jumper & Swing-A",
+   "us": [
+    "26688"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "ba7d5f91f3f7f24e",
+   "product": "Bugaboo Giraffe High Chair",
+   "us": [
+    "25336"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "89e46c1bd8452feb",
+   "product": "GT LaBomba Bicycles and Framesets",
+   "us": [
+    "24148"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "a6c25b831a2ba731",
+   "product": "Insignia™ Digital Air Fryers, Insignia™ Analog Air Fryers and Insignia™ Digital Air Fryer Ovens",
+   "us": [
+    "24159"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "569fadec3ad17e45",
+   "product": "The Children's Place Baby and Toddler Boy Basic Stretch Straight Jeans, in Dustbowl Wash, Style #3022341, Vendor #7000541. Sizes 6-9M up to 5T",
+   "us": [
+    "23257"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "dd3740c93db97068",
+   "product": "DeWALT Battery Electric Walk Behind Lawn Mowers",
+   "us": [
+    "24345"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "58a05cc93c599bdf",
+   "product": "BISSELL® Multi Reach® Hand and Floor Vacuum Cleaner, Models 1985, 1985C, 2151, 21518, and 2151C",
+   "us": [
+    "24107"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "830f54976bd1542f",
+   "product": "Oster French Door Toaster Countertop Ovens",
+   "us": [
+    "25475"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "d8a14f9936a4b2ae",
+   "product": "Amana Packaged Terminal Air Conditioners/Heat Pumps (PTACs) equipped with “DigiAir” modules",
+   "us": [
+    "23779"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "ef96c5ed2d147a91",
+   "product": "Kimpex Rush and Arrow II ski kits and adaptors for snowmobiles",
+   "us": [
+    "25186"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "c4ab122986eacea0",
+   "product": "ARIENS DELUXE - PLATINUM - and PROFESSIONAL-Series Snow Throwers",
+   "us": [
+    "25124"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "386819687efd2a24",
+   "product": "Dupray Neat Steam Cleaner",
+   "us": [
+    "26283"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "afcb2620ca6fea3a",
+   "product": "Condor HMS Triple Carabiners",
+   "us": [
+    "26387",
+    "26373"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "0f6cbe65c2ebb58d",
+   "product": "Trek and Electra brand bicycles",
+   "us": [
+    "26088"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "25137",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "29c8f072b34db6b0",
+   "product": "Claire's and Icing Store's Halloween Witch Hat",
+   "us": [
+    "24299"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "548516d961fbb6ee",
+   "product": "Black Diamond Vision Harness",
+   "us": [
+    "25181"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "cba6b4142e5d9d44",
+   "product": "Manual Retractable Pool Covers",
+   "us": [
+    "25339"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "cfec088d40e86943",
+   "product": "Daikin, Amana and Goodman-branded heat pumps",
+   "us": [
+    "24286"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "24260",
+   "right": false,
+   "rule": "The doubter found a different product.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Daikin, Amana and Goodman-branded",
+     "recall_words": "Amana, Daikin, and Goodman branded"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "product",
+     "listing_words": "DZ6VSA1810",
+     "recall_words": "packaged air conditioners and heat pumps",
+     "why": "From general knowledge of these model families, DZ6VS, ASZS6 and GSZS6 are split-system outdoor heat pumps rather than packaged units, though the listing and notice do not say so."
+    }
+   ],
+   "name": "24260",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "cf8b200a354d8807",
+   "product": "Fidget Bracelet",
+   "us": [
+    "27134"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "6397efe1e05a8350",
+   "product": "Lancaster Table & Seating Standard Height Plastic Restaurant High Chair",
+   "us": [
+    "24311"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "23134",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "617cd8b30612d1b1",
+   "product": "Various Fieldsheer branded heated socks",
+   "us": [
+    "25423"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "26435",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "3aedc1951be832eb",
+   "product": "Workbless Electric Pressure Washers",
+   "us": [
+    "26715"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "cc49ac76f0a7e1c5",
+   "product": "Husqvarna 300 Series Snow Throwers",
+   "us": [
+    "23240"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "6294a6c91374723e",
+   "product": "Fisher-Price Snuga Swings",
+   "us": [
+    "25009"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "1adc84134a363f1a",
+   "product": "DR Power Equipment lithium-ion battery-powered chainsaws",
+   "us": [
+    "25323"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "7fba47185bb3fe54",
+   "product": "Prime-Line Defender Security Glass Knobs",
+   "us": [
+    "23271"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "140ff88bac99cf47",
+   "product": "Bell Cadence Youth Helmets",
+   "us": [
+    "25359"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "24118",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "f9da0f5e5c45d535",
+   "product": "Cannondale Dave Bicycles",
+   "us": [
+    "24136"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "0f0bd1635c30a8f0",
+   "product": "Little Sleepies Sleepyhead Loveys and Bandana Bibs",
+   "us": [
+    "24007"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "ec3f09e663bafb34",
+   "product": "Boon PIVOT Toddler Tower Kids Kitchen Step Stool",
+   "us": [
+    "26620"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "26658",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "182b661c3c7e0427",
+   "product": "Babboe N.V. Cargo bicycles",
+   "us": [
+    "24275"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "b8a0a6cdb3164e46",
+   "product": "Byron Emperador Dining Tables and Byron Reeded Stone Dining Tables and Desks",
+   "us": [
+    "26023"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "16c2ddc82c6d2050",
+   "product": "U Window Air Conditioners",
+   "us": [
+    "25320"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "3744e1c7a80afcbf",
+   "product": "Stanley FATMAX and DEWALT Fiberglass Sledgehammers",
+   "us": [
+    "23183"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "96bb5ea5c62c0226",
+   "product": "Lutron Power Interface for LED Tape Lights",
+   "us": [
+    "25317"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "4e258a5b75bbb634",
+   "product": "Insignia™ Multi-Function Pressure Cookers",
+   "us": [
+    "24013"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "25247",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "bf616c2c58ca9ea7",
+   "product": "Kubota MX5400DTC tractors",
+   "us": [
+    "25141"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "24736",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "db3c5911fae290fd",
+   "product": "Tegu Floating Stacker (Rainbow and Big top models)",
+   "us": [
+    "25413"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "fd9d7b368bfd14dd",
+   "product": "Steamist Tilt-Up Bath & Shower Seat",
+   "us": [
+    "24086"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "f6f76f8847d8a8a9",
+   "product": "Certain Epic brand residential condensing boilers, combi boilers and packaged systems",
+   "us": [
+    "24018"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "d29a01460b2d8030",
+   "product": "Soundcore A3102 Speaker (Black) and AnkerWork A3302 PowerConf S3 Speakerphone",
+   "us": [
+    "25056"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "48f26753985ae31b",
+   "product": "Steam Humidifiers",
+   "us": [
+    "23231"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "701d78f37b99f43d",
+   "product": "DR Power Equipment Branded Walk-Behind Leaf Vacuum, Tow Behind Leaf Vacuum, and Leaf Blower",
+   "us": [
+    "26166",
+    "24222"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "c65d7d4c9cb6e1ff",
+   "product": "XDEEP NX700 scuba regulator",
+   "us": [
+    "23133"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "e0d357c76f2c976f",
+   "product": "Russound Model AW70V6 Loudspeakers",
+   "us": [
+    "24032"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "09066f6fc662dd7b",
+   "product": "Petzl NOMIC and ERGONOMIC Ice Axes",
+   "us": [
+    "26347"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "26b2822d172ceb33",
+   "product": "Harkla Children’s Compression Sensory Swings",
+   "us": [
+    "27060"
+   ],
+   "inFive": false,
+   "answer": "none",
+   "recall": "",
+   "right": false,
+   "rule": "Nothing in the recalls is about this product.",
+   "facts": [],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  },
+  {
+   "key": "886f1ee6653a5f1b",
+   "product": "A.T.V. by POLARIS",
+   "us": [
+    "23720"
+   ],
+   "inFive": false,
+   "answer": "check",
+   "recall": "23734",
+   "right": false,
+   "rule": "The recall covers only some units.",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "POLARIS",
+     "recall_words": "POLARIS is stamped on the front grille"
+    },
+    {
+     "kind": "name",
+     "listing_words": "SPORTSMAN 450",
+     "recall_words": "Sportsman 450 and 570 All-Terrain Vehicles"
+    }
+   ],
+   "differences": [],
+   "name": "",
+   "nameRight": false,
+   "bar": "",
+   "barRight": false
+  }
+ ]
+}
