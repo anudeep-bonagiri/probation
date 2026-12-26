@@ -64,10 +64,23 @@ test("food and medicine go by lot, then by date", () => {
   const best = food("Best Before of Aug-02-24 and any earlier date"); assert.equal(judge(l, best).ask?.fact, "best"); assert.equal(state(l, best, { best: "July 1, 2024" }), "in"); assert.equal(state(l, best, { best: "2027-03-01" }), "out");
   assert.equal(state(l, food("All lots within expiry")), "all"); assert.equal(state(l, food("UPC: 748732000300")), "all"); assert.equal(state(l, food("All codes sold between June 1 and July 21, 2014")), "unsure");
 });
+test("a weight in the code line is not a lot, and a store's item numbers are not lots", () => {
+  assert.deepEqual(lotsIn("Good Start 19.4 oz: Lot 301557652Z - USE BY 16JUL2024").lots, ["301557652Z"]); assert.equal(state(item("Good Start 19.4 oz", "lot 626457651Z"), food("19.4 oz: Lot 301557652Z")), "out");
+  assert.equal(state(item("Pellwick mouthwash"), food("SKUs: 900733; 902704; 908114")), "unsure");
+});
+test("a thing made after the recall was filed is not part of it, whatever else the notice leaves open", () => {
+  const open = campaign(line({ text: "Pellwick Inc. is recalling certain Skyperch child seats. Please refer to the recall report for the specific models." }));
+  assert.equal(state(item("Pellwick Skyperch", "made Nov 9, 2026"), open), "out"); assert.equal(state(item("Pellwick Skyperch", "made Nov 9, 2024"), open), "unsure");
+});
+test("a name with a number in it is not taken for a model number", () => {
+  assert.equal(judge(item("Pellwick Skyperch R120"), seat, {}, { model: "R120" }).ask?.fact, "model"); assert.equal(judge(item("Pellwick 1812930 car seat"), seat, {}, { model: "1812930" }).state, "out");
+  assert.equal(judge(item("Pellwick Skyperch", "Model 1923980, box has a 2019 date"), seat, {}, { made: "2019 date" }).state, "out");
+});
 test("runs of lots, and codes that are not lots", () => {
   assert.deepEqual(lotsIn("Z324-Z350").ranges, [{ head: "z", lo: 324, hi: 350, wide: 3 }]); assert.deepEqual(lotsIn("LOT 001 to 154").ranges, [{ head: "", lo: 1, hi: 154, wide: 3 }]);
   assert.deepEqual(lotsIn("Lot 1-230813, item No. 03-02319, UPC 8 10129 11007 4, 12 oz").lots, ["1-230813"]);
   assert.equal(lotsIn("All lots up to 025014").open, true);
+  assert.equal(judge(item("Pellwick kimchi", "Date on lid 09152021"), food("09052021 to 09252021"), {}, { best: "09152021" }).state, "in");
 });
 test("what the reader keeps from each agency", () => {
   assert.equal(readRow(line({ type: "V" })), undefined, "whole cars are left out"); assert.equal(seat.source, "nhtsa"); assert.deepEqual(seat.numbers, ["1910130", "1923980"]);

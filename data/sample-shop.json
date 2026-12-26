@@ -133,17 +133,17 @@
   },
   {
    "id": 7006,
-   "title": "Linen curtains, set of two",
-   "handle": "linen-curtains-set-of-two",
-   "vendor": "",
+   "title": "WAYB Pico travel car seat",
+   "handle": "wayb-pico-travel-car-seat",
+   "vendor": "WAYB",
    "product_type": "",
-   "body_html": "<p>Off-white, 84 inches long, rod pocket.</p>",
+   "body_html": "<p>Folds up, comes with its bag. Gray. One owner.</p>",
    "published_at": "2026-12-05T10:00:00-06:00",
    "variants": [
     {
      "id": 9006,
      "title": "Default Title",
-     "price": "30.00",
+     "price": "150.00",
      "sku": ""
     }
    ],
@@ -315,17 +315,17 @@
   },
   {
    "id": 7013,
-   "title": "Enamel stockpot with lid",
-   "handle": "enamel-stockpot-with-lid",
-   "vendor": "",
+   "title": "Huel chocolate powder, 60 oz bag",
+   "handle": "huel-chocolate-powder-60-oz-bag",
+   "vendor": "Huel",
    "product_type": "",
-   "body_html": "<p>White with a blue rim, holds about 8 quarts.</p>",
+   "body_html": "<p>Sealed bag, 17 servings. Lot MK6231 on the back.</p>",
    "published_at": "2026-12-03T10:00:00-06:00",
    "variants": [
     {
      "id": 9013,
      "title": "Default Title",
-     "price": "24.00",
+     "price": "40.00",
      "sku": ""
     }
    ],
@@ -367,17 +367,17 @@
   },
   {
    "id": 7015,
-   "title": "Picture books, box of six",
-   "handle": "picture-books-box-of-six",
-   "vendor": "",
+   "title": "Crazy Al's Polo Featherlight helmet",
+   "handle": "crazy-al-s-polo-featherlight-helmet",
+   "vendor": "Crazy Al's",
    "product_type": "",
-   "body_html": "<p>Board books and paperbacks for ages 2 to 5.</p>",
-   "published_at": "2026-12-08T10:00:00-06:00",
+   "body_html": "<p>Black half helmet for a motorcycle, size L. Worn twice.</p>",
+   "published_at": "2026-12-06T10:00:00-06:00",
    "variants": [
     {
      "id": 9015,
      "title": "Default Title",
-     "price": "12.00",
+     "price": "48.00",
      "sku": ""
     }
    ],
@@ -497,17 +497,17 @@
   },
   {
    "id": 7020,
-   "title": "Bar stool, oak",
-   "handle": "bar-stool-oak",
-   "vendor": "",
+   "title": "Quaker puffed granola, apple cinnamon",
+   "handle": "quaker-puffed-granola-apple-cinnamon",
+   "vendor": "Quaker",
    "product_type": "",
-   "body_html": "<p>30 inch seat height. Solid, one scuff.</p>",
+   "body_html": "<p>17 oz bag. Best before Mar 12 2027.</p>",
    "published_at": "2026-11-26T10:00:00-06:00",
    "variants": [
     {
      "id": 9020,
      "title": "Default Title",
-     "price": "40.00",
+     "price": "4.00",
      "sku": ""
     }
    ],

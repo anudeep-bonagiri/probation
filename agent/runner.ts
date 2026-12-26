@@ -53,15 +53,15 @@ export class Runner {
   async check(l: Listing, told: Told = {}): Promise<Checked> {
     const { finder } = this.o, item = itemKey(l.id), steps: Event[] = [], desk: Desk = this.o.desk ?? (() => finder);
     const log = (e: Omit<Event, "item">) => { const x = { item: l.id, ...e }; steps.push(x); this.o.onEvent?.(x); };
-    let also: Exclude<Source, "cpsc">[] = [];
+    let also: Exclude<Source, "cpsc">[] = [], label: Told = {};
     if (this.o.desk) {
       // A planner that cannot be reached means looking everywhere, not looking less.
-      try { const p = readPlanned((await this.ask<Planned>(item, "planned", plan(l), log)).value); also = p.also; steps.at(-1)!.note = `${p.what || "An item"}: look in ${["cpsc", ...also].map((s) => AGENCY[s as Source]).join(" and ")}`; }
+      try { const p = readPlanned((await this.ask<Planned>(item, "planned", plan(l), log)).value, l); also = p.also; label = p.label; steps.at(-1)!.note = `${p.what || "An item"}: look in ${["cpsc", ...also].map((s) => AGENCY[s as Source]).join(" and ")}`; }
       catch (e) { also = ["nhtsa", "fda"]; log({ step: "planned", reused: false, turn: 1, ms: 0, usd: 0, note: `no plan (${(e as Error).message}): look in all three` }); }
     }
     let hide = this.o.hide, last: { verdict: Verdict; candidates: Candidate[]; seen?: Examined; doubted?: Doubted } | undefined;
     for (let round = 1; ; round++) {
-      const now = await this.look(l, item, also, desk, hide, told, log, round);
+      const now = await this.look(l, item, also, desk, hide, told, label, log, round);
       // A second look only counts when it flags something. Otherwise the first answer, with its proof, stands.
       if (!last || now.verdict.answer === "check" || now.verdict.answer === "pull") last = now;
       // Code cleared this unit from one recall. Is there another recall of the same product by name? Then around again, twice at most.
@@ -76,7 +76,7 @@ export class Runner {
   }
 
   /** Once around: search, examine, doubt, decide. */
-  private async look(l: Listing, item: string, also: Source[], desk: Desk, hide: ReadonlySet<string> | undefined, told: Told, log: (e: Omit<Event, "item">) => void, round: number) {
+  private async look(l: Listing, item: string, also: Source[], desk: Desk, hide: ReadonlySet<string> | undefined, told: Told, label: Told, log: (e: Omit<Event, "item">) => void, round: number) {
     const start = Date.now(), wide = also.length > 0, first = desk("cpsc").find(l, 5, hide), more = also.map((s) => ({ s, found: desk(s).find(l, 5, hide) })), candidates = [...more.flatMap((m) => m.found), ...first];
     const count = [...more.map((m) => `${m.found.length} from ${AGENCY[m.s]}`), ...(wide ? [`${first.length} from CPSC`] : [])].join(", ");
     log({ step: "found", reused: false, turn: 1, ms: Date.now() - start, usd: 0, note: `${round > 1 ? "looked for another recall of it: " : ""}${candidates.length ? (wide ? `recalls that look similar: ${count}` : `${candidates.length} recalls look similar`) : "no recall looks similar"}` });
@@ -89,7 +89,7 @@ export class Runner {
         recall = seen.recall ? desk(sourceOfId(seen.recall)).byId(seen.recall) : candidates.find((c) => codeNames(l, c.recall, book(c.recall).rarity))?.recall;
       }
       // When code already sees that this unit is outside the recall, the second model has nothing to argue about.
-      if (recall && !(recall.source && judge(l, recall, told).state === "out")) {
+      if (recall && !(recall.source && judge(l, recall, told, label).state === "out")) {
         // If the doubter cannot be reached the gate still answers, but never with "pull it", and never with "no match".
         try { doubted = readDoubted((await this.ask<Doubted>(item, "doubted", doubt(l, recall), log)).value); }
         catch (e) { stopped = (e as Error).message; }
@@ -97,7 +97,7 @@ export class Runner {
     } catch (e) { stopped = (e as Error).message; }
     const verdict: Verdict = stopped && !seen
       ? { answer: "person", facts: [], differences: [], rule: `Not checked, a person should look: ${stopped}.` }
-      : decide(l, recall, seen, doubted, book(recall ?? ({} as Recall)).rarity, told);
+      : decide(l, recall, seen, doubted, book(recall ?? ({} as Recall)).rarity, told, label);
     return { verdict, candidates, seen, doubted };
   }
 

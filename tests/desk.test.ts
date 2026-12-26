@@ -6,6 +6,7 @@ import { parseEnforcement } from "../agent/fda.ts";
 import { TryAgain, type Ask, type Model } from "../agent/model.ts";
 import { touched } from "../agent/news.ts";
 import { parseCampaign, readRow } from "../agent/nhtsa.ts";
+import { readPlanned } from "../agent/planner.ts";
 import { Runner } from "../agent/runner.ts";
 import { MemoryStore } from "../agent/store.ts";
 import type { Listing, Source } from "../agent/types.ts";
@@ -20,7 +21,7 @@ const car: Listing = { id: "car", title: "Pellwick Skyperch car seat", brand: "P
 /** Plans car seats to NHTSA and bars to the FDA. Names the first notice of the right agency that has the item's name. */
 const thinking = (log: string[] = [], o: { noPlan?: boolean } = {}): Model => (async (a: Ask) => {
   log.push(a.role); const input = a.input as any, title = input.listing.title as string; let data: any;
-  if (a.role === "planner") { if (o.noPlan) throw new TryAgain("down"); data = { what: "thing", also: /car seat/.test(title) ? ["nhtsa"] : /bar/.test(title) ? ["fda"] : [] }; }
+  if (a.role === "planner") { if (o.noPlan) throw new TryAgain("down"); data = { what: "thing", label: {}, also: /car seat/.test(title) ? ["nhtsa"] : /bar/.test(title) ? ["fda"] : [] }; }
   else if (a.role === "examiner") { const n = input.notices.find((x: any) => x.agency !== "CPSC" && new RegExp(title.split(" ").find((w) => /^[A-Z]/.test(w) && w !== "Pellwick") ?? "none", "i").test(x.product)); data = { recall: n?.id ?? "", why: "Same name.", facts: [], covers: "some_units", look_for: "" }; }
   else data = { same_product: "yes", why: "I found no difference.", differences: [], look_for: "" };
   return { data, model: "stand-in", ms: 0, tokensIn: 0, tokensOut: 0, usd: 0 };
@@ -44,6 +45,10 @@ test("outside one recall, it looks for another recall of the same seat before it
 test("an answer that cannot be read is asked for again", async () => {
   const c = await runner(thinking()).check(car, { made: "it is worn off" }); assert.equal(c.verdict.answer, "check"); assert.equal(c.verdict.ask?.misread, true);
 });
+test("what the planner points at must really be in the listing", () => {
+  const l = { ...car, text: "Gray. Date inside is 04/2018." }, label = { made: "04/2018", lot: "B77", best: "", model: "", size: "" };
+  assert.deepEqual(readPlanned({ what: "car seat", label, also: ["nhtsa"] }, l).label, { made: "04/2018" });
+});
 test("a planner that cannot be reached means looking everywhere", async () => {
   const c = await runner(thinking([], { noPlan: true }), { turns: 2 }).check(car); assert.match(c.steps[0].note, /all three/); assert.equal(c.verdict.recallId?.slice(0, 3), "99C");
 });
@@ -54,7 +59,7 @@ test("a lot that is not listed clears food, a listed one pulls it", async () => 
 test("without the other agencies nothing about the first one changes: no planner, the same questions to the models", async () => {
   const asked: Ask[] = [], base = fakeModel(), spy = (async (a: Ask) => { asked.push(a); return base(a); }) as Model;
   await new Runner({ store: new MemoryStore(), finder: books.cpsc, model: spy, space: "shop" }).check(items[0]); const alone = JSON.stringify(asked.splice(0));
-  const planned = (async (a: Ask) => (a.role === "planner" ? { data: { what: "chair", also: [] }, model: "stand-in", ms: 0, tokensIn: 0, tokensOut: 0, usd: 0 } : spy(a))) as Model;
+  const planned = (async (a: Ask) => (a.role === "planner" ? { data: { what: "chair", label: {}, also: [] }, model: "stand-in", ms: 0, tokensIn: 0, tokensOut: 0, usd: 0 } : spy(a))) as Model;
   await new Runner({ store: new MemoryStore(), finder: books.cpsc, desk, model: planned, space: "shop" }).check(items[0]); assert.equal(JSON.stringify(asked), alone);
 });
 test("a new recall touches only the listing that carries its names", () => {

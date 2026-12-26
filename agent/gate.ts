@@ -1,7 +1,7 @@
 // Gate: plain code decides. A quote that is not in the text counts for nothing, and a recall somebody named is only
 // cleared by a difference that is proven the same way.
-import { provenDifferences, provenFacts, recallText, wholeName } from "./facts.ts";
-import type { Doubted, Examined, Listing, Question, Recall, Told, Verdict } from "./types.ts";
+import { provenDifferences, provenFacts, recallText, codeFacts, namedPlainly } from "./facts.ts";
+import type { Doubted, Examined, Fact, Listing, Question, Recall, Told, Verdict } from "./types.ts";
 import { judge, madeSpans, ownUnits, place } from "./units.ts";
 import { quoted, type Rarity } from "./words.ts";
 
@@ -14,7 +14,7 @@ export function labelWords(r: Recall, ...said: string[]): string {
 
 const HARD = new Set(["brand", "product", "model", "version", "part"]);
 
-export function decide(l: Listing, r: Recall | undefined, seen: Examined | undefined, doubted: Doubted | undefined, rarity: Rarity, told: Told = {}): Verdict {
+export function decide(l: Listing, r: Recall | undefined, seen: Examined | undefined, doubted: Doubted | undefined, rarity: Rarity, told: Told = {}, label: Told = {}): Verdict {
   if (!r || !seen) return { answer: "none", facts: [], differences: [], rule: "No recall was named for this item.", ...(seen?.why ? { said: seen.why } : {}) };
   const named = seen.recall === r.id;
   const facts = provenFacts(l, r, seen.facts, rarity), strong = facts.filter((f) => f.kind !== "look");
@@ -26,7 +26,7 @@ export function decide(l: Listing, r: Recall | undefined, seen: Examined | undef
   if (r.source && !named && doubted?.same_product === "no" && differences.length) return { ...base, answer: "none", rule: `The doubter proved a different ${differences[0].kind}.` };
   // The only way out once a recall is named. No quote, no clearing.
   if (doubted?.same_product === "no" && hard.length) return { ...base, answer: "none", rule: `The doubter proved a different ${hard[0].kind}.` };
-  if (r.source) return byUnit(l, r, seen, doubted, base, named, told);
+  if (r.source) return byUnit(l, r, seen, doubted, base, named, told, label, rarity);
   const lookFor = labelWords(r, seen.look_for, doubted?.look_for ?? "");
   // A CPSC notice that names dates gets a question too. Only what a person reads off the item can answer it, never the listing.
   const q = madeQuestion(r), check = (rule: string): Verdict => ({ ...base, answer: "check", lookFor, rule, ...(q && doubted?.same_product !== "no" ? { ask: q } : {}) });
@@ -56,10 +56,12 @@ function madeQuestion(r: Recall): Question | undefined {
 
 /** Car seats, tires, equipment, food and medicine. The two models settle the product. Which unit it is, code settles: by date of manufacture and model number for a car seat,
  *  by size and DOT week for a tire, by lot and best-by date for food and medicine. What is missing becomes a question. */
-function byUnit(l: Listing, r: Recall, seen: Examined, doubted: Doubted | undefined, base: Omit<Verdict, "answer" | "rule">, named: boolean, told: Told): Verdict {
-  const unit = judge(l, r, told), proof = unit.proof.map((p) => ({ ...p, kind: p.kind === "model" ? "code" as const : p.kind }));
+function byUnit(l: Listing, r: Recall, seen: Examined, doubted: Doubted | undefined, base: Omit<Verdict, "answer" | "rule">, named: boolean, told: Told, label: Told, rarity: Rarity): Verdict {
+  const unit = judge(l, r, told, label), proof = unit.proof.map((p) => ({ ...p, kind: p.kind === "model" ? "code" as const : p.kind }));
   if (unit.state === "out") return { ...base, dispute: undefined, answer: "none", differences: unit.proof.map((p) => ({ ...p, why: "" })), rule: OUT[unit.proof[0].kind] };
-  const whole = wholeName(l, r, base.facts); if (whole) base = { ...base, facts: [...base.facts, whole] };
+  // A model can quote "National Commando" as one name. Code alone may still see a maker and a name in it.
+  const strong = (f: Fact[]) => f.filter((x) => x.kind !== "look").length, alone = codeFacts(l, r, rarity);
+  base = { ...base, facts: namedPlainly(l, r, strong(base.facts) < 2 && strong(alone) > 1 ? [...alone, ...base.facts.filter((f) => f.kind === "look")] : base.facts) };
   const facts = [...base.facts.filter((f) => !proof.some((p) => p.kind === f.kind)), ...proof], lookFor = r.limits.length ? undefined : labelWords(r, seen.look_for, doubted?.look_for ?? "");
   const check = (rule: string, ask = unit.ask): Verdict => ({ ...base, facts, answer: "check", lookFor, rule, ...(ask ? { ask } : {}) });
   if (!doubted) return check("The second look did not finish.");

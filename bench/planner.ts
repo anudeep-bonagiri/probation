@@ -12,7 +12,7 @@ import { asListing, type Notice } from "./names.ts";
 const read = (f: string) => JSON.parse(readFileSync(f, "utf8")), notices = read("bench/notices-new.json").notices as Notice[], then = read("bench/results/new.json"), real = claude(); let usd = 0, next = 0;
 const model: Model = async (a) => { const r = await real<any>(a); usd += r.usd; return r; }, sent: any[] = [], cases = [...then.finds.map((c: any) => ({ c, near: false })), ...then.near.map((c: any) => ({ c, near: true }))];
 const plans = new Map<string, Planned>(), keys = [...new Set(cases.map((x) => x.c.key))] as string[];
-await Promise.all(Array.from({ length: 6 }, async () => { while (next < keys.length) { const k = keys[next++]; plans.set(k, readPlanned((await model<Planned>(plan(asListing(notices.find((n) => n.key === k)!)))).data)); } }));
+await Promise.all(Array.from({ length: 6 }, async () => { while (next < keys.length) { const k = keys[next++], l = asListing(notices.find((n) => n.key === k)!); plans.set(k, readPlanned((await model<Planned>(plan(l))).data, l)); } }));
 for (const { c, near } of cases) { const p = plans.get(c.key)!; if (!p.also.length) continue;
   const v = (await new Runner({ store: new FileStore("state"), finder: desk("cpsc"), desk, model, space: `planner-${near ? "near" : "real"}`, hide: new Set(near ? c.us : []) }).check(asListing(notices.find((n) => n.key === c.key)!))).verdict;
   sent.push({ product: c.product, also: p.also, near, us: c.us, before: `${c.answer} ${c.recall}`.trim(), now: `${v.answer} ${v.recallId ?? ""}`.trim(), rule: v.rule }); }

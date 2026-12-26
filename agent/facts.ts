@@ -78,14 +78,20 @@ export function provenFacts(l: Listing, r: Recall, said: Fact[], rarity: Rarity)
   return kept.sort((a, b) => order[a.kind] - order[b.kind]);
 }
 
-/** For food and gear named only by what it is: after the maker's name, every word of the listing's title stands in the notice's name of the product. */
-export function wholeName(l: Listing, r: Recall, facts: Fact[]): Fact | undefined {
-  const brand = facts.find((f) => f.kind === "brand"); if (!brand || facts.some((f) => f.kind === "name")) return undefined;
-  const maker = new Set(inOrder(brand.listing_words)), title = ` ${inOrder(l.title).join(" ")} `;
-  // The road safety agency keeps the model's name in a field of its own: "RAVA".
-  if (r.source === "nhtsa") for (const n of r.name.split(", ")) { const own = inOrder(n).filter((w) => !maker.has(w)); if (own.length && title.includes(` ${own.join(" ")} `) && own.some((w) => w.length > 2 && !STOP.has(w) && !VAGUE.has(w) && !PLAIN.has(w))) return { kind: "name", listing_words: own.join(" "), recall_words: own.join(" ") }; }
-  const theirs = new Set(inOrder(r.name)), mine = inOrder(l.title).filter((w) => !maker.has(w) && w.length > 2 && !/\d/.test(w) && !STOP.has(w));
-  return mine.length >= 2 && mine.every((w) => theirs.has(w)) ? { kind: "name", listing_words: mine.join(" "), recall_words: mine.join(" ") } : undefined;
+/** The two other agencies name a product more plainly than the CPSC, so two more ways to see it.
+ *  NHTSA keeps the make and the model in fields of their own: "NATIONAL" and "COMMANDO A/T". Both must be in the listing.
+ *  And for food named only by what it is, every word of the listing's title after the maker stands in the notice's name of the product. */
+export function namedPlainly(l: Listing, r: Recall, facts: Fact[]): Fact[] {
+  const has = (k: Fact["kind"]) => facts.find((f) => f.kind === k), title = inOrder(l.title), mine = new Set(inOrder(`${l.brand} ${l.title}`)), out = new Map(facts.map((f) => [f.kind, f]));
+  if (r.source === "nhtsa") for (const n of r.name.split(", ")) {
+    const all = inOrder(n), lead = inOrder(l.brand), make = lead.length && lead.every((w, i) => all[i] === w) ? lead : all[0] === title[0] ? [all[0]] : has("brand") ? inOrder(has("brand")!.listing_words) : [];
+    const own = all.filter((w) => !make.includes(w) && !STOP.has(w) && !VAGUE.has(w) && !PLAIN.has(w)); if (!make.length || !own.some((w) => w.length > 2) || !own.every((w) => mine.has(w))) continue;
+    if (!has("brand")) out.set("brand", { kind: "brand", listing_words: l.brand || make.join(" "), recall_words: make.join(" ") });
+    if (!has("name") || !has("brand")) out.set("name", { kind: "name", listing_words: own.join(" "), recall_words: own.join(" ") }); return [...out.values()];
+  }
+  const brand = has("brand"); if (!brand || has("name")) return facts;
+  const maker = new Set(inOrder(brand.listing_words)), theirs = new Set(inOrder(r.name)), rest = title.filter((w) => !maker.has(w) && w.length > 2 && !/\d/.test(w) && !STOP.has(w));
+  return rest.length >= 2 && rest.every((w) => theirs.has(w)) ? [...facts, { kind: "name", listing_words: rest.join(" "), recall_words: rest.join(" ") }] : facts;
 }
 
 /** The same code must stand in both quotes. A year or a bare size is not a code. */

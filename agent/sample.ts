@@ -1,7 +1,7 @@
 // The sample shop, which is ours, so the agent is allowed to take things down in it.
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
-import { recallBook } from "./book.ts";
+import { desk } from "./book.ts";
 import type { Model } from "./model.ts";
 import { itemKey, Runner, type Checked } from "./runner.ts";
 import { toListings } from "./shop.ts";
@@ -24,7 +24,7 @@ export interface SampleRun { checked: Checked[]; tookDown: string[]; stillThere:
 /** The whole shop in one go, for the command line: checks each listing, takes down what the gate says to pull, then reads the shop again to be sure it is gone. */
 export async function runSample(o: { store: Store; space: string; model: Model; onDone?: (c: Checked) => void }): Promise<SampleRun> {
   const folder = `${o.space}/shelf`, tookDown: string[] = [];
-  const checked = await new Runner({ store: o.store, space: `${o.space}/items`, finder: recallBook().finder, model: o.model, turnMs: 25_000, atOnce: 4, onDone: async (c) => { o.onDone?.(c); if (c.verdict.answer === "pull") { await takeDown(o.store, c, folder); tookDown.push(c.listing.id); } } }).run(toListings(sampleProducts()));
+  const checked = await new Runner({ store: o.store, space: `${o.space}/items`, finder: desk("cpsc"), desk, model: o.model, turnMs: 25_000, atOnce: 4, onDone: async (c) => { o.onDone?.(c); if (c.verdict.answer === "pull") { await takeDown(o.store, c, folder); tookDown.push(c.listing.id); } } }).run(toListings(sampleProducts()));
   const now = new Set((await shelf(o.store, folder)).map((p) => String(p.id)));
   return { checked, tookDown, stillThere: tookDown.filter((id) => now.has(id)) };
 }

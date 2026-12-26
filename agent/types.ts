@@ -110,6 +110,8 @@ export interface Examined {
 export interface Planned {
   /** In a few words, what the item is. */
   what: string;
+  /** What the listing says is printed on this very item, copied word for word. Code checks that the words are there and reads them. */
+  label: Told;
   also: Exclude<Source, "cpsc">[];
 }
 

@@ -94,5 +94,13 @@
   "withLooks": 13,
   "without": 11,
   "of": 15
+ },
+ "more": {
+  "nhtsa": {
+   "total": 3720
+  },
+  "fda": {
+   "total": 34948
+  }
  }
 }

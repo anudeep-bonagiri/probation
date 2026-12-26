@@ -105,7 +105,7 @@ export function numbersIn(text: string): string[] {
 
 /** What the lot line of an FDA notice says. */
 export interface Lots { all: boolean; lots: string[]; ranges: { head: string; lo: number; hi: number; wide: number }[]; best: Span[]; open: boolean }
-const NOT_A_LOT = /^(?:\d{1,2}\/\d{2}|wt\.?\d*|\d+(?:st|nd|rd|th|-?(?:oz|ozs|g|kg|mg|ml|l|lb|lbs|ct|count|pk|pack|packs|case|cases|digit|digits|day|days|month|months|fl|gal|x))|\d{1,2}|(?:19|20)\d\d)$/i;
+const NOT_A_LOT = /^(?:\d+\.\d+|\d{1,2}\/\d{2}|wt\.?\d*|\d+(?:st|nd|rd|th|-?(?:oz|ozs|g|kg|mg|ml|l|lb|lbs|ct|count|pk|pack|packs|case|cases|digit|digits|day|days|month|months|fl|gal|x))|\d{1,2}|(?:19|20)\d\d)$/i;
 export function lotsIn(line: string): Lots {
   const open = /\betc\b|\bmultiple\b|\bvarious\b|\band others\b|\bincluding but not\b|\bsee attach/i.test(line) || line.length >= 8000;
   // Barcodes and catalog numbers name the product, not the batch.
@@ -115,6 +115,8 @@ export function lotsIn(line: string): Lots {
   // "Z324-Z350" is a run of lots, "072010-22" is one lot.
   const codes = rest.replace(/\b([A-Z]{0,4})(\d{3,})-\1(\d{3,})\b/gi, (x, _h, a, b) => (a.length === b.length && Number(a) < Number(b) && Number(b) - Number(a) < 2000 ? x.replace("-", " to ") : x));
   const lots: string[] = [], ranges: Lots["ranges"] = [], words = [...codes.matchAll(/[A-Za-z0-9][A-Za-z0-9./+-]*[A-Za-z0-9]|\d/g)].map((m) => ({ w: m[0], at: m.index, end: m.index + m[0].length })).filter((x) => /\d/.test(x.w) && !NOT_A_LOT.test(x.w) && code(x.w).length >= 3);
+  // A line of the store's own item numbers names products, not batches.
+  if (/\bSKUs?\b/i.test(line) && !/\b(?:lots?|batch\w*|codes?)\b/i.test(line)) words.length = 0;
   for (let i = 0; i < words.length; i++) {
     const a = words[i], b = words[i + 1], split = (s: string) => /^(.*?)(\d+)$/.exec(code(s));
     const p = split(a.w), q = b && split(b.w);
@@ -133,9 +135,12 @@ function inLots(printed: string, l: Lots): "in" | "out" | "unsure" {
   return l.open || all.some((x) => c.length >= 3 && x.includes(c)) || (!all.length && !l.ranges.length) ? "unsure" : "out";
 }
 
+/** One date from a few words that are known to be a date: "06/13" is June 2013 here, and "09152021" is a day. */
+const oneDate = (s: string): Span | undefined => days(`date ${s.trim()}`)[0] ?? days(s.replace(/\b(\d{2})(\d{2})((?:19|20)\d{2})\b/, "$1/$2/$3").replace(/\b((?:19|20)\d{2})(\d{2})(\d{2})\b/, "$1-$2-$3"))[0];
+const wholeYear = (s: string): Span | undefined => { const y = /\b(?:19[5-9]\d|20[0-5]\d)\b/.exec(s)?.[0]; return y ? { from: `${y}-01-01`, to: `${y}-12-31`, words: y } : undefined; };
 /** What the item in hand says about itself, plus what a person has read off it. Told beats listed. */
 export interface Own { made?: Span; best?: Span; lots: string[]; model: string[]; sizes: string[]; misread?: Question["fact"] }
-export function ownUnits(l: Listing, kind: Kind | undefined, told: Told = {}, stamps = false): Own {
+export function ownUnits(l: Listing, kind: Kind | undefined, told: Told = {}, stamps = false, label: Told = {}): Own {
   const t = `${l.title}. ${l.text}`, out: Own = { lots: [], model: [], sizes: tireSizes(t) }, weeks = kind === "tire" ? weeksIn(false) : weeksIn(true);
   const near = (word: RegExp) => { for (const m of t.matchAll(word)) { const d = days(t.slice(m.index, m.index + m[0].length + 40))[0]; if (d) return d; } return undefined; };
   if (kind === "tire") { const dot = [...t.matchAll(/\b(?:DOT|date code|week code|code)\b[^;,\n]{0,34}?(?<![\d/])(\d{4})(?![\d/])/gi)][0], w = dot && weeks(dot[1])[0]; if (w) out.made = { ...w, words: dot[1] }; }
@@ -144,8 +149,12 @@ export function ownUnits(l: Listing, kind: Kind | undefined, told: Told = {}, st
   for (const m of t.matchAll(/\b(?:lot|batch)(?:\s*(?:number|no\.?|code|#))?\s*[:#]?\s*([A-Z0-9][A-Z0-9./+-]*(?: \d[A-Z0-9-]*)?)/gi)) if (/\d/.test(m[1])) out.lots.push(m[1]);
   // A number the seller calls the model or part number. "Model 2015" is a year, not a number to compare.
   for (const m of t.matchAll(/\b(?:model|part|item|style|p\/n)\s*(?:numbers?|nos?\.?|#)?\s*(?:is|:|#)?\s*([A-Z0-9][A-Z0-9./-]*\d[A-Z0-9./-]*)/gi)) if ((m[1].match(/\d/g) ?? []).length >= 3 && !/^(?:19|20)\d\d$/.test(m[1])) out.model.push(m[1].replace(/[./-]+$/, ""));
-  if (told.made) { const w = kind === "tire" || stamps ? weeks(told.made.trim().slice(kind === "tire" ? -4 : 0))[0] : undefined, d = w ?? days(told.made)[0]; if (d) out.made = d; else out.misread = "made"; }
-  if (told.best) { const d = days(`exp ${told.best}`)[0]; if (d) out.best = d; else out.misread = "best"; }
+  // What the planner pointed at in the listing. The words are really there; the rules above only read the plain cases.
+  if (label.made) { const d = (kind === "tire" ? weeks(label.made.trim().slice(-4))[0] : undefined) ?? oneDate(label.made) ?? wholeYear(label.made); if (d) out.made = d; }
+  if (label.best) { const d = oneDate(label.best); if (d) out.best = d; }
+  if (label.lot && /\d/.test(label.lot)) out.lots = [label.lot, ...out.lots]; if (label.model && /\d/.test(label.model)) out.model = [label.model, ...out.model]; if (label.size) { const s = tireSizes(label.size); if (s.length) out.sizes = s; }
+  if (told.made) { const w = kind === "tire" || stamps ? weeks(told.made.trim().slice(kind === "tire" ? -4 : 0))[0] : undefined, d = w ?? oneDate(told.made) ?? wholeYear(told.made); if (d) out.made = d; else out.misread = "made"; }
+  if (told.best) { const d = oneDate(told.best); if (d) out.best = d; else out.misread = "best"; }
   if (told.lot) { if (/\d/.test(told.lot)) { out.lots = [told.lot]; const d = days(told.lot)[0]; if (d) out.best ??= d; } else out.misread = "lot"; }
   if (told.model) { if (/[a-z0-9]{3}/i.test(told.model)) out.model = [told.model]; else out.misread = "model"; }
   if (told.size) { const s = tireSizes(told.size); if (s.length) out.sizes = s; else out.misread = "size"; }
@@ -166,13 +175,15 @@ const ASK: Record<Question["fact"], (k?: Kind) => string> = {
 const short = (s: string) => (s.length > 90 ? `${s.slice(0, 90).replace(/\s\S*$/, "")} ...` : s);
 
 /** Compares one item with the units one recall covers. Each check says in, out, unsure, or that the item has not told us yet. */
-export function judge(l: Listing, r: Recall, told: Told = {}): Judged {
-  const stamps = /\bYYWW\b/.test(r.text), own = ownUnits(l, r.kind, told, stamps), proof: (Judged["proof"][number] & { state: string })[] = [], states: string[] = []; let missing: Question["fact"] | undefined;
+export function judge(l: Listing, r: Recall, told: Told = {}, label: Told = {}): Judged {
+  const stamps = /\bYYWW\b/.test(r.text), own = ownUnits(l, r.kind, told, stamps, label), proof: (Judged["proof"][number] & { state: string })[] = [], states: string[] = []; let missing: Question["fact"] | undefined;
   const add = (kind: Judged["proof"][number]["kind"], state: string, mine: string, theirs: string) => { states.push(state); proof.push({ kind, listing_words: short(mine), recall_words: short(theirs), state }); };
   if (r.lots) {
     const L = r.lots, listed = L.lots.length + L.ranges.length > 0; if (L.all) return { state: "all", proof: [] };
     // "Bag clip code 17721B": a listed lot counts wherever the listing prints it.
     const seen = `${l.title} ${l.text}`.split(/[\s,;:()]+/).find((w) => (w.match(/\d/g) ?? []).length >= 3 && L.lots.some((x) => code(x) === code(w))); if (seen && !told.lot) own.lots.unshift(seen);
+    // "Date on lid 09152021" can be the very thing the notice lists as a run of codes.
+    if (!told.lot) for (const x of [label.best, label.made]) if (x && inLots(x, L) === "in") own.lots.unshift(x);
     if (listed && own.lots.length) { const got = own.lots.map((x) => inLots(x, L)), i = got.indexOf("in"), all = L.lots.slice(0, 4).join(", ") || L.ranges.slice(0, 2).map((x) => `${x.head}${x.lo} to ${x.head}${x.hi}`).join(", "); add("lot", i >= 0 ? "in" : got.every((x) => x === "out") ? "out" : "unsure", own.lots[Math.max(i, 0)], i >= 0 ? L.lots.find((x) => code(own.lots[i]).includes(code(x))) ?? all : all); }
     else if (L.best.length && own.best) {
       const where = L.best.map((s) => place(own.best!, [s])), hit = where.indexOf("in"), out = where.every((x) => x === "out") && !L.open;
@@ -182,6 +193,8 @@ export function judge(l: Listing, r: Recall, told: Told = {}): Judged {
     const mine = [...own.model, ...l.codes, ...(`${l.title} ${l.text}`.match(/[A-Za-z0-9][A-Za-z0-9./-]{2,}/g) ?? [])], known = new Map((r.numbers ?? []).map((n) => [code(n).replace(/x{2,}$/, ""), n]));
     if (r.kind === "tire") { const sizes = r.sizes ?? []; if (sizes.length) { if (!own.sizes.length) missing = "size"; else { const same = (a: string) => sizes.find((b) => plainSize(a) === plainSize(b)), hit = own.sizes.find(same); add("size", hit ? "in" : r.partial ? "unsure" : "out", hit ?? own.sizes[0], hit ? same(hit)! : sizes.slice(0, 4).join(", ")); } } }
     else if (known.size) {
+      // "R120" is a name with a number in it. A model number has the length or the pattern of the ones in the notice.
+      const like = (c: string) => code(c).replace(/\d/g, "9").replace(/[a-z]/g, "a"), forms = new Set([...known.keys()].map(like)); own.model = told.model ? own.model : own.model.filter((c) => (c.match(/\d/g) ?? []).length >= 3 && (forms.has(like(c)) || code(c).length >= 5));
       const hit = mine.find((c) => known.has(code(c)) && /\d/.test(c)), near = own.model.some((c) => [...known.keys()].some((k) => k.includes(code(c)) || code(c).includes(k)));
       if (hit) add("model", "in", hit, known.get(code(hit))!); else if (own.model.length) add("model", near || r.partial ? "unsure" : "out", own.model[0], (r.numbers ?? []).slice(0, 4).join(", ")); else missing = "model";
     }
@@ -196,6 +209,8 @@ export function judge(l: Listing, r: Recall, told: Told = {}): Judged {
       }
     }
   }
+  // Whatever the notice leaves open, a thing made after the recall was filed is not part of it.
+  if (r.source === "nhtsa" && own.made && own.made.from > r.date) { states.push("out"); proof.push({ kind: "made", listing_words: own.made.words, recall_words: `filed ${r.date}`, state: "out" }); }
   const state = states.includes("out") ? "out" : states.includes("unsure") ? "unsure" : missing ? "ask" : states.includes("in") ? "in" : "unsure";
   return { state, proof: proof.filter((p) => p.state === (state === "out" ? "out" : "in")).map(({ state: _, ...p }) => p), ...(missing && state === "ask" ? { ask: { fact: missing, words: ASK[missing](r.kind), ...(own.misread === missing || (own.misread && told[missing]) ? { misread: true } : {}) } } : {}) };
 }
