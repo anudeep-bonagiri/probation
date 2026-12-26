@@ -6,6 +6,67 @@
   "usableBarcode": 428,
   "someUnitsOnly": 3841
  },
+ "more": {
+  "nhtsa": {
+   "total": 3720,
+   "from": "1977-01-03",
+   "to": "2026-12-11",
+   "kinds": {
+    "tire": 661,
+    "equipment": 2815,
+    "seat": 244
+   }
+  },
+  "fda": {
+   "total": 34948,
+   "from": "2012-06-20",
+   "to": "2026-12-16",
+   "kinds": {
+    "drug": 5231,
+    "food": 29717
+   }
+  }
+ },
+ "wider": {
+  "recalled": 60,
+  "clean": 60,
+  "agent": {
+   "found": 59,
+   "falseAlarms": 8,
+   "pullOnClean": 1
+  },
+  "pullWhenGiven": "22 of 31",
+  "asked": {
+   "right": 23,
+   "of": 27
+  },
+  "titles": {
+   "found": 38,
+   "falseAlarms": 20
+  },
+  "usd": 0.6276,
+  "calls": 358
+ },
+ "wider2": {
+  "recalled": 60,
+  "clean": 60,
+  "agent": {
+   "found": 57,
+   "falseAlarms": 5,
+   "pullOnClean": 0
+  },
+  "pullWhenGiven": "23 of 36",
+  "asked": {
+   "right": 20,
+   "of": 23
+  },
+  "titles": {
+   "found": 32,
+   "falseAlarms": 20
+  },
+  "usd": 0.5824,
+  "calls": 339
+ },
  "first": {
   "agent": {
    "found": 40,
@@ -94,13 +155,5 @@
   "withLooks": 13,
   "without": 11,
   "of": 15
- },
- "more": {
-  "nhtsa": {
-   "total": 3720
-  },
-  "fda": {
-   "total": 34948
-  }
  }
 }

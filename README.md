@@ -1,8 +1,16 @@
-# Still For Sale
+# Still For Sale, the three-agency version (not live)
 
-It is [against US law](https://www.foley.com/insights/publications/2025/10/what-every-consumer-products-retailer-needs-to-know-about-the-cpsc/) to sell a recalled product. This agent checks a shop's listings against the 10,142 recalls the US Consumer Product Safety Commission has on file, from 1973 to December 2026. It says **pull it**, **check the label**, with the limit copied from the notice, or **no match**, with the reason.
+**This branch failed its own test, twice, so it is not what runs at the live address.** On car seats, tires, vehicle gear, food and medicine it found 57 of 60 recalled items, and raised 5 false alarms in 60 where 3 were allowed (`bench/WIDER_RESULT.md`, `bench/WIDER_2_RESULT.md`). The live version is on `master` and checks consumer products only.
 
-Live: https://anudeepb.tech/hackathon/zyrelyx. The sample shop there is made up. The recalls are real.
+
+It is [against US law](https://www.foley.com/insights/publications/2025/10/what-every-consumer-products-retailer-needs-to-know-about-the-cpsc/) to sell a recalled product. Three US agencies publish recalls, each in its own way. This agent reads all three and checks a shop's listings by itself:
+
+- It **plans** which agencies an item needs. Every item is checked against 10,142 product recalls (CPSC, 1973 to December 2026). Car seats, tires, helmets and vehicle gear also go to 3,720 NHTSA recalls. Food, supplements and medicine also go to 34,948 FDA recalls.
+- It **decides** with proof: **pull it**, **check the label**, with the limit copied from the notice, or **no match**, with the reason.
+- It **asks** when one fact is missing. "What date was it made?" Type the answer, and code settles it.
+- It **keeps watch**. Every morning it reads what the agencies have published, and checks again only what a new recall touches.
+
+Run it with `npm run dev`. The sample shop is made up. The recalls are real.
 
 ![Items wrongly accused, of 146: Still For Sale 1, its own search without AI 10, matching titles 15. It also missed 7 of 155 real recalls](docs/media/ours-vs-theirs.png)
 
@@ -10,22 +18,34 @@ Live: https://anudeepb.tech/hackathon/zyrelyx. The sample shop there is made up.
 
 ## Why not just scan barcodes?
 
-Of 10,142 recalls, 428 have a usable barcode in the government feed. By my count of the wording, 3,841 cover only some batches, dates, serial numbers or versions. So the honest answer is often "look for this on the label".
+Of the 10,142 CPSC recalls, 428 have a usable barcode in the government feed. By my count of the wording, 3,841 cover only some batches, dates, serial numbers or versions. So the honest answer is often "look for this on the label".
 
 The feed also files a children's foam roller's barcode (021196051706) under a leaf blower recall. A barcode match alone would accuse the wrong product.
 
 ## How it works
 
-![Reader, finder, examiner, doubter and gate, with a runner that saves every step](docs/media/how.svg)
+![Reader, planner, finder, examiner, doubter and gate, with a runner that saves every step and a watch that wakes it](docs/media/how.svg)
 
 | Part | File | What it is |
 |---|---|---|
-| Reader | `agent/recalls.ts`, `agent/shop.ts` | Code. The recall feed and a shop's product export become short records. |
-| Finder | `agent/finder.ts` | Code. Searches all recalls and keeps five at most. |
-| Examiner | `agent/examiner.ts` | `claude-haiku-5-5`. Picks one or none. It decides whether to look further: search again with other words, or open a long notice in full, three times at most. |
+| Reader | `agent/recalls.ts`, `agent/nhtsa.ts`, `agent/fda.ts`, `agent/shop.ts` | Code. Three official feeds and a shop's product export become short records of one shape. |
+| Planner | `agent/planner.ts` | `claude-haiku-5-5`. Picks the agencies an item needs, and points at what the listing says is printed on it. |
+| Finder | `agent/finder.ts` | Code. Searches all recalls of those agencies and keeps five of each at most. |
+| Examiner | `agent/examiner.ts` | `claude-haiku-5-5`. Picks one or none. It decides whether to look further: search again with other words or in another agency's list, or open a long notice in full, three times at most. |
 | Doubter | `agent/doubter.ts` | `claude-sonnet-5-6`. Gets the listing and that one recall, not the examiner's reasons, and argues it is a different product. |
-| Gate | `agent/gate.ts`, `agent/facts.ts` | Code. Drops any quote that is not in the text, looks for facts itself, then decides. |
-| Runner | `agent/runner.ts`, `agent/store.ts`, `agent/seal.ts` | Saves, retries and resumes. |
+| Gate | `agent/gate.ts`, `agent/facts.ts`, `agent/units.ts` | Code. Drops any quote that is not in the text, looks for facts itself, compares dates, lots, sizes and model numbers, then decides or asks. |
+| Runner | `agent/runner.ts`, `agent/store.ts`, `agent/seal.ts` | Saves, retries and resumes. When code proves that one recall does not cover this very item, it goes around again for another recall of the same product. |
+| Watch | `agent/news.ts`, `app/watch.ts` | Woken by a clock. Reads the live feeds, lets code find the listings a new recall touches, and sends only those around again. |
+
+**What counts as proof depends on the agency.** All of them need two facts about the product. Then code settles whether this very item is covered:
+
+| | What settles it | When it is missing |
+|---|---|---|
+| Car seats, helmets, vehicle gear (NHTSA) | model number, and the date it was made | "What date was it made?" |
+| Tires (NHTSA) | size, and the week in the DOT number | "What are the last four digits of the DOT number?" |
+| Food, supplements, medicine (FDA) | lot number, or the printed date when the notice goes by date | "What lot number is printed on the pack?" |
+
+An item made or packed outside the recall is cleared, with both sides shown. The notices write dates in many styles, and some feed lines have the two dates the wrong way round. Those lines count for nothing. When the feed and the notice's own sentence disagree, a person decides.
 
 **"Pull it"** needs two separate facts out of brand, product name and model number, each found word for word on both sides by code, a doubter who found no difference, and a notice with no limit on units.
 
@@ -37,6 +57,7 @@ The feed also files a children's foam roller's barcode (021196051706) under a le
 - A timeout, a rate limit or a broken answer gets three tries with growing waits. Then the item goes to a person.
 - If the doubter cannot be reached, the answer is "check the label", never "pull it" and never "no match".
 - Orders hidden in a listing cannot invent a match, because the gate checks the quotes itself.
+- If the planner cannot be reached, the item goes to all three agencies. If one agency's live feed is silent, the watch says so and uses the others.
 - Money is set aside before each paid call, in one step, so 200 calls at once cannot pass the day's limit on one server. Past it, or without a key, the page plays a saved run and says so.
 - Fields are cut before they are cleaned. A 200 KB file of "<" used to freeze the reader for 15 seconds.
 
@@ -99,8 +120,8 @@ Shopify apps already match a shop's catalog to recalls every day. [Recall Watch]
 ## Run it
 
 ```
-npm install
-npm test                                  # 46 tests, no keys needed; one kills a run halfway and resumes it
+npm install                               # Node 24
+npm test                                  # 72 tests, no keys needed; one kills a run halfway and resumes it
 npm run dev                               # the page; without a key it plays a saved run
 ```
 
@@ -109,7 +130,8 @@ With `ANTHROPIC_API_KEY` in `.env.local`:
 ```
 node --env-file=.env.local agent/cli.ts sample              # check the made-up shop; kill it and run it again
 node --env-file=.env.local agent/cli.ts list products.csv   # check your own shop's product export
-node scripts/pull-recalls.ts                                # get the newest recalls, then run the list again: only what changed is asked
+node --env-file=.env.local agent/cli.ts watch products.csv  # check it, then stay awake and check again when a new recall touches it
+node scripts/pull-recalls.ts && node scripts/pull-more.ts   # print the book again from the three agencies' own files
 node --env-file=.env.local checks/4-resume.ts               # a real kill and restart, about $0.10
 ```
 
@@ -118,7 +140,8 @@ The checks are in `checks/`. Recorded runs are in `docs/PROOF.md`. The scripts t
 ## What it does not do
 
 - It reads words, not photos.
-- It does not know food, drugs and cars, which other agencies recall.
+- It does not know whole cars, prescription medicine or medical devices. The FDA's public data has no cosmetics.
+- Many NHTSA notices keep their list of models in a separate report. Then the answer stays "check the label".
 - It does not read a shop by its web address. Shopify asks server programs to sign their requests and this one does not. One shop and Shopify's demo store turned it away. So a shop gives it its own export file.
 - A run on the web cannot move to another device.
 - "No match" does not mean an item is safe.
@@ -126,9 +149,9 @@ The checks are in `checks/`. Recorded runs are in `docs/PROOF.md`. The scripts t
 
 ## Sources, libraries and models
 
-- **Data:** US Consumer Product Safety Commission recall API and photos (some photos belong to the makers; they are linked, not copied, except in this repo's screenshots). Contains information licensed under the Open Government Licence - Canada, from recalls-rappels.canada.ca.
+- **Data:** NHTSA recall files and api.nhtsa.gov (US government work). FDA enforcement reports through openFDA, which is public domain and asks that nobody rely on it for medical decisions. US Consumer Product Safety Commission recall API and photos (some photos belong to the makers; they are linked, not copied, except in this repo's screenshots). Contains information licensed under the Open Government Licence - Canada, from recalls-rappels.canada.ca.
 - **Models:** `claude-haiku-5-5` and `claude-sonnet-5-6`.
-- **Libraries:** `@anthropic-ai/sdk`, Next.js, React, TypeScript, Fontsource builds of Familjen Grotesk and Nanum Pen Script. No template.
+- **Libraries:** `@anthropic-ai/sdk`, `@vercel/functions` (its cache holds the log of wakes), Next.js, React, TypeScript, Fontsource builds of Familjen Grotesk and Nanum Pen Script. No template.
 - **Services:** Vercel.
 - Built with Claude Code, an AI coding assistant.
 - **Music in the video:** Pulsar, by The Grey Room / Density & Time, from the YouTube Audio Library.

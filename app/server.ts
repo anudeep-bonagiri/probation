@@ -2,11 +2,12 @@
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
-import { recallBook } from "../agent/book.ts";
+import { recallBook, sourceOf, sourceOfId } from "../agent/book.ts";
 import { headline } from "../agent/examiner.ts";
 import { Purse } from "../agent/limits.ts";
 import { claude, type Model } from "../agent/model.ts";
 import type { Checked } from "../agent/runner.ts";
+import type { Recall, Told } from "../agent/types.ts";
 import type { Shown } from "./shown.ts";
 
 export const live = () => !!process.env.ANTHROPIC_API_KEY;
@@ -40,11 +41,17 @@ export async function begin(r: Request, most: number): Promise<{ body: any } | {
   try { return { body: JSON.parse(text) }; } catch { return { stop: no("That could not be read.") }; }
 }
 
-export function show(c: Checked): Shown {
-  const { finder } = recallBook(), r = finder.byId(c.verdict.recallId ?? ""), { listing: l, verdict: v } = c;
+/** What a person typed after the agent asked. Five short fields and nothing else. */
+export function readTold(x: any): Told {
+  const out: Told = {}; for (const k of ["made", "lot", "best", "model", "size"] as const) if (typeof x?.[k] === "string" && x[k].trim()) out[k] = x[k].replace(/[<>\u0000-\u001f]/g, " ").trim().slice(0, 60); return out;
+}
+
+export function show(c: Checked, found?: Recall): Shown {
+  const { listing: l, verdict: v } = c, id = v.recallId ?? "", r = found ?? (id ? recallBook(sourceOfId(id)).finder.byId(id) : undefined);
   return {
+    sources: (["cpsc", "nhtsa", "fda"] as const).filter((s) => s === "cpsc" || new RegExp(s === "fda" ? "FDA|all three" : "NHTSA|all three").test(c.steps[0]?.note ?? "")), ask: v.ask,
     id: l.id, title: l.title, text: l.text.slice(0, 1500), price: l.price, listed: l.listed, answer: v.answer, rule: v.rule, lookFor: v.lookFor, limit: v.limit, facts: v.facts, differences: v.differences, dispute: v.dispute,
-    recall: r && { id: r.id, name: r.name, headline: headline(r), date: r.date, url: r.url, text: r.text.slice(0, 6000), hazard: r.hazard.slice(0, 260), remedy: r.remedy, advice: r.advice, photo: r.photo?.replace(/ /g, "%20").replace(/^http:/, "https:"), photoCaption: r.photoCaption },
+    recall: r && { id: r.id, source: sourceOf(r), name: r.name, headline: headline(r), date: r.date, url: r.url, text: r.text.slice(0, 6000), hazard: r.hazard.slice(0, 260), remedy: r.remedy, advice: r.advice, photo: r.photo?.replace(/ /g, "%20").replace(/^http:/, "https:"), photoCaption: r.photoCaption },
     steps: c.steps.map(({ step, reused, turn, ms, note, looked }) => ({ step, reused, turn, ms, note, looked })),
   };
 }
@@ -52,5 +59,5 @@ export function show(c: Checked): Shown {
 /** The last recorded run of the sample shop, for when live checks are off or used up. The page says that it is a saved one. */
 export function savedRun() {
   const s = JSON.parse(readFileSync(join(process.cwd(), "runs", "sample.json"), "utf8")) as { ran: string; seconds: number; checked: Checked[] };
-  return yes({ ran: s.ran, seconds: s.seconds, items: s.checked.map(show) });
+  return yes({ ran: s.ran, seconds: s.seconds, items: s.checked.map((c) => show(c)) });
 }

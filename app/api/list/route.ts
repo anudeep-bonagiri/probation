@@ -1,5 +1,7 @@
 // Checks the product export a shop owner drops in. The answer goes to that visitor only and never says more than "looks like, check the label".
-import { recallBook } from "../../../agent/book.ts";
+import { desk } from "../../../agent/book.ts";
+import { codeNames } from "../../../agent/facts.ts";
+import { SOURCES } from "../../../agent/news.ts";
 import { Runner, type Checked } from "../../../agent/runner.ts";
 import { sampleProducts } from "../../../agent/sample.ts";
 import { BadList, readList } from "../../../agent/shop.ts";
@@ -15,9 +17,10 @@ export async function POST(req: Request) {
   let listings; try { listings = readList(b.body.file); } catch (e) { return no(e instanceof BadList ? e.message : "That file could not be read."); }
   if (!listings.length) return no("No products were found in that file.");
   // Plain search looks at everything. The paid part looks only at the listings most like a recall.
-  const { finder } = recallBook(), alike = listings.map((x) => ({ x, top: finder.find(x, 1)[0]?.score ?? 0 })).filter((y) => y.top > 0).sort((a, b) => b.top - a.top), picked = alike.slice(0, MOST_ITEMS).map((y) => y.x);
+  const alike = listings.map((x) => { const hits = SOURCES.flatMap((s) => desk(s).find(x, 2).map((c) => ({ score: c.score, named: codeNames(x, c.recall, desk(s).rarity) }))); return { x, named: hits.some((h) => h.named), top: Math.max(0, ...hits.map((h) => h.score)) }; })
+    .filter((y) => y.top > 0).sort((a, b) => Number(b.named) - Number(a.named) || b.top - a.top), picked = alike.slice(0, MOST_ITEMS).map((y) => y.x);
   // Kept in memory for this one answer. Nothing from the file is saved.
-  const out: Checked[] = await new Runner({ store: new MemoryStore(), finder, model: paidModel(who(req)), space: "list", turnMs: 25_000, turns: 2 }).run(picked);
+  const out: Checked[] = await new Runner({ store: new MemoryStore(), finder: desk("cpsc"), desk, model: paidModel(who(req)), space: "list", turnMs: 25_000, turns: 2 }).run(picked);
   const items = out.filter((c) => c.verdict.answer === "pull" || c.verdict.answer === "check").map((c) => ({ ...show(c), answer: "check" as const })), failed = out.filter((c) => c.verdict.answer === "person").length;
   return yes({ read: listings.length, looked: picked.length - failed, notLooked: alike.length - picked.length + failed, items });
 }

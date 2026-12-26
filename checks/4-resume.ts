@@ -5,7 +5,7 @@ import { readdirSync } from "node:fs";
 const space = `check4-${Date.now()}`, dir = `state/sample-${space}`;
 const need = (ok: boolean, what: string) => { console.log(`${ok ? "ok  " : "FAIL"} ${what}`); if (!ok) process.exitCode = 1; };
 const files = () => { try { return readdirSync(dir, { recursive: true, encoding: "utf8" }).filter((f) => f.endsWith(".json")); } catch { return []; } };
-const steps = () => files().filter((f) => /(examined|doubted)-[0-9a-f]+\.json$/.test(f)), turns = () => files().filter((f) => /\.turn\d+\.json$/.test(f));
+const steps = () => files().filter((f) => /(planned|examined|doubted)-[0-9a-f]+\.json$/.test(f)), turns = () => files().filter((f) => /\.turn\d+\.json$/.test(f));
 const go = (killAt?: number) => new Promise<{ out: string; signal: string | null }>((ok) => {
   const p = spawn(process.execPath, ["agent/cli.ts", "sample", space], { env: process.env }); let out = "";
   p.stdout.on("data", (b) => { out += b; if (killAt && out.split("\n").length > killAt) p.kill("SIGKILL"); }); p.on("exit", (_, signal) => ok({ out, signal }));
