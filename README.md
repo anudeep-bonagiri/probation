@@ -118,7 +118,7 @@ The checks are in `checks/`. Recorded runs are in `docs/PROOF.md`. The scripts t
 ## What it does not do
 
 - It reads words, not photos.
-- It does not know food, drugs and cars, which other agencies recall.
+- It does not know food, drugs and cars, which other agencies recall. I built a version that reads them. It failed its own test twice, with 8 and then 5 false alarms in 60 where 3 were allowed, so it is not live (`bench/THREE_AGENCIES.md`).
 - It does not read a shop by its web address. Shopify asks server programs to sign their requests and this one does not. One shop and Shopify's demo store turned it away. So a shop gives it its own export file.
 - A run on the web cannot move to another device.
 - "No match" does not mean an item is safe.

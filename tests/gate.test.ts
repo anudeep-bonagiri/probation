@@ -104,17 +104,3 @@ test("a limited recall hands over the limit itself", () => assert.match(decide(l
 test("a title that is exactly the product's name, with no brand field, still gives two facts", () => {
   assert.deepEqual(codeFacts(listing({ title: "Pellwick Skyperch high chair", brand: "", text: "" }), chair, rarity).map((x) => `${x.kind}:${x.listing_words}`), ["brand:pellwick", "name:skyperch high chair"]);
 });
-
-test("a recall from another agency: the unit decides, and the two models only settle the product", () => {
-  const seat = { ...chair, id: "99C001000", source: "nhtsa" as const, kind: "seat" as const, date: "2026-12-03", name: "PELLWICK SKYPERCH", numbers: [], sizes: [], made: [{ model: "SKYPERCH", from: "2016-07-01", to: "2016-10-31" }], partial: false, text: "Pellwick Inc. (Pellwick) is recalling certain Skyperch child seats.", limits: ["Pellwick is recalling certain Skyperch child seats."] };
-  const l = listing({ title: "Pellwick Skyperch car seat", text: "Gray." }), s = { ...seen([f("brand", "Pellwick"), f("name", "Skyperch")]), recall: seat.id };
-  const v = (told = {}, d = said("yes")) => decide(l, seat, s, d, rarity, told);
-  assert.equal(v().answer, "check"); assert.equal(v().ask?.fact, "made"); assert.equal(v({ made: "Aug 2016" }).answer, "pull"); assert.equal(v({ made: "Aug 2018" }).answer, "none");
-  assert.equal(v({ made: "Aug 2016" }, said("no")).answer, "check", "a doubter who disagrees keeps it from being pulled"); assert.equal(decide(l, seat, s, undefined, rarity, { made: "Aug 2016" }).answer, "check");
-});
-test("a consumer product notice that names dates gets a question, and only a person's answer settles it", () => {
-  const dated = parseRecall({ RecallNumber: "99003", RecallDate: "2026-01-10", Title: "Drumlin Recalls Emberline Heaters", Products: [{ Name: "Drumlin Emberline Heaters" }], Description: "This recall involves Drumlin Emberline heaters. Only units manufactured from April 2025 through January 2026 are included in this recall." });
-  const l = listing({ title: "Drumlin Emberline heater", brand: "Drumlin", text: "Made June 2025." }), s = { ...seen([f("brand", "Drumlin"), f("name", "Emberline")]), recall: dated.id }, r = new Rarity([dated, chair, ...others]);
-  assert.equal(decide(l, dated, s, said("yes"), r).answer, "check"); assert.equal(decide(l, dated, s, said("yes"), r).ask?.fact, "made");
-  assert.equal(decide(l, dated, s, said("yes"), r, { made: "June 2025" }).answer, "pull"); assert.equal(decide(l, dated, s, said("yes"), r, { made: "2023" }).answer, "none"); assert.equal(decide(l, dated, s, said("yes"), r, { made: "no idea" }).ask?.misread, true);
-});
