@@ -27,7 +27,7 @@ export class CarriedStore extends MemoryStore {
   async create(name: string, value: unknown) {
     const won = await super.create(name, value);
     // Turns and failures belong to this request. Only finished steps travel.
-    if (won && /\/(?:examined|doubted|down)-[^./]+$/.test(name)) this.made.push(seal(this.run, name, value, this.secret));
+    if (won && /\/(?:planned|examined|doubted|down)-[^./]+$/.test(name)) this.made.push(seal(this.run, name, value, this.secret));
     return won;
   }
   fresh(): Sealed[] { return this.made; }

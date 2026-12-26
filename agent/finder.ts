@@ -48,7 +48,9 @@ export class Finder {
     const digits = new Set([...mine].filter((c) => /^\d{11,14}$/.test(c)));
     for (const c of mine) for (const i of this.byCode.get(c) ?? []) score.set(i, (score.get(i) ?? 0) + 15);
     for (const u of digits) for (const i of this.byBarcode.get(u) ?? []) score.set(i, (score.get(i) ?? 0) + 100);
-    return [...score].filter(([i]) => !hide.has(this.docs[i].recall.id)).sort((a, b) => b[1] - a[1] || a[0] - b[0]).slice(0, limit)
+    // One event can hold a hundred flavors of one product. Two of them are enough to choose from.
+    const events = new Map<string, number>(), room = (r: Recall) => { if (!r.event) return true; const n = (events.get(r.event) ?? 0) + 1; events.set(r.event, n); return n <= 2; };
+    return [...score].filter(([i]) => !hide.has(this.docs[i].recall.id)).sort((a, b) => b[1] - a[1] || a[0] - b[0]).filter(([i]) => room(this.docs[i].recall)).slice(0, limit)
       .map(([i, s]) => {
         const d = this.docs[i];
         const shared = [...new Set([...[...ask.keys()].filter((w) => d.tf.has(w)), ...[...d.codes].filter((c) => mine.has(c)), ...[...d.upcs].filter((u) => digits.has(u))])]

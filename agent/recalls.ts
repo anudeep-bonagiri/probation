@@ -4,7 +4,7 @@ import type { Recall } from "./types.ts";
 const FEED = "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallDateStart=";
 export const BOT = "StillForSaleBot/0.1 (student project; reads public recall data)";
 
-const clean = (s: unknown): string => String(s ?? "").replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim();
+export const clean = (s: unknown): string => String(s ?? "").replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim();
 
 const COLORS = "black white red blue green yellow pink purple orange brown gray grey beige tan cream gold silver navy teal ivory natural".split(" ");
 

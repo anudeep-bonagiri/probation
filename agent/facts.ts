@@ -31,6 +31,8 @@ export function codeFacts(l: Listing, r: Recall, rarity: Rarity): Fact[] {
 
 /** Words that say who it is for or how it runs, not what it is. */
 const VAGUE = new Set("baby infant toddler kid child children adult youth men women girl boy toy electric portable wireless cordless digital mini multi home indoor outdoor classic original brand combination system accessory replacement style series model".split(" "));
+/** What a thing is, not what it is called. */
+const PLAIN = new Set("car seat booster base tire helmet hitch jack light bulb wheel trailer motorcycle bike kit system travel convertible combination".split(" "));
 /** Enough for code to object when the examiner passes a recall over: the same number, two facts, the product's proper name, or the same maker and the same kind of thing. */
 export function codeNames(l: Listing, r: Recall, rarity: Rarity): boolean {
   const facts = codeFacts(l, r, rarity), kinds = facts.map((f) => f.kind); if (kinds.length >= 2 || kinds.includes("code")) return true;
@@ -74,6 +76,16 @@ export function provenFacts(l: Listing, r: Recall, said: Fact[], rarity: Rarity)
   }
   for (const f of codeFacts(l, r, rarity)) if (!kept.some((k) => k.kind === f.kind) && !inOrder(f.listing_words).every((w) => spent.has(w))) { kept.push(f); inOrder(f.listing_words).forEach((w) => spent.add(w)); }
   return kept.sort((a, b) => order[a.kind] - order[b.kind]);
+}
+
+/** For food and gear named only by what it is: after the maker's name, every word of the listing's title stands in the notice's name of the product. */
+export function wholeName(l: Listing, r: Recall, facts: Fact[]): Fact | undefined {
+  const brand = facts.find((f) => f.kind === "brand"); if (!brand || facts.some((f) => f.kind === "name")) return undefined;
+  const maker = new Set(inOrder(brand.listing_words)), title = ` ${inOrder(l.title).join(" ")} `;
+  // The road safety agency keeps the model's name in a field of its own: "RAVA".
+  if (r.source === "nhtsa") for (const n of r.name.split(", ")) { const own = inOrder(n).filter((w) => !maker.has(w)); if (own.length && title.includes(` ${own.join(" ")} `) && own.some((w) => w.length > 2 && !STOP.has(w) && !VAGUE.has(w) && !PLAIN.has(w))) return { kind: "name", listing_words: own.join(" "), recall_words: own.join(" ") }; }
+  const theirs = new Set(inOrder(r.name)), mine = inOrder(l.title).filter((w) => !maker.has(w) && w.length > 2 && !/\d/.test(w) && !STOP.has(w));
+  return mine.length >= 2 && mine.every((w) => theirs.has(w)) ? { kind: "name", listing_words: mine.join(" "), recall_words: mine.join(" ") } : undefined;
 }
 
 /** The same code must stand in both quotes. A year or a bare size is not a code. */
