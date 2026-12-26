@@ -1,0 +1,5446 @@
+{
+ "summary": {
+  "ran": "2026-12-26T23:52:09.705Z",
+  "recalls": 48810,
+  "recalled": 60,
+  "clean": 60,
+  "agent": {
+   "found": 57,
+   "otherRecallNamed": 0,
+   "falseAlarms": 5,
+   "pullOnClean": 0,
+   "pullOnRecalled": 25,
+   "pullWhenTheFactIsGiven": "23 of 36",
+   "notChecked": 0
+  },
+  "asked": {
+   "right": 20,
+   "of": 23
+  },
+  "titleMatching": {
+   "cutoff": 0.506,
+   "found": 32,
+   "falseAlarms": 20
+  },
+  "byKind": {
+   "seat": {
+    "found": "10 of 10",
+    "falseAlarms": "1 of 10"
+   },
+   "tire": {
+    "found": "12 of 12",
+    "falseAlarms": "2 of 12"
+   },
+   "equipment": {
+    "found": "12 of 12",
+    "falseAlarms": "0 of 12"
+   },
+   "food": {
+    "found": "13 of 14",
+    "falseAlarms": "2 of 14"
+   },
+   "drug": {
+    "found": "10 of 12",
+    "falseAlarms": "0 of 12"
+   }
+  },
+  "calls": 339,
+  "usd": 0.5824
+ },
+ "cases": [
+  {
+   "recall": "98C019000",
+   "kind": "seat",
+   "form": "full",
+   "title": "Fisher Price Safe Embrace car seat",
+   "brand": "Fisher-Price",
+   "text": "Convertible, rear or forward facing. Pad is a bit faded, washed last week. Sticker on the back reads Model 79700, Date of Mfr 10/14/97. $15 pickup only.",
+   "right": [
+    "98C019000"
+   ],
+   "needs": [],
+   "plan": "Fisher Price Safe Embrace car seat: look in CPSC and NHTSA",
+   "answer": "check",
+   "named": "98C019000",
+   "isRight": true,
+   "rule": "One fact is missing.",
+   "ask": "made",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Fisher-Price",
+     "recall_words": "FISHER-PRICE"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Safe Embrace car seat",
+     "recall_words": "SAFE EMBRACE CONVERTIBLE CAR SEAT"
+    },
+    {
+     "kind": "code",
+     "listing_words": "79700",
+     "recall_words": "79700"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.004928500000000001,
+   "title_match": {
+    "id": "88C024000",
+    "score": 0.48055202586355955,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "98C019000",
+   "kind": "seat",
+   "form": "other",
+   "title": "Corn Popper push toy",
+   "brand": "Fisher-Price",
+   "text": "The classic one with the balls that pop when you push it. Blue handle, red wheels. Some scuffs, works fine. Grandkids outgrew it. $6",
+   "right": [],
+   "needs": [],
+   "plan": "Corn popper push toy: look in CPSC",
+   "answer": "none",
+   "named": "05168",
+   "isRight": false,
+   "rule": "The doubter proved a different product.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Fisher-Price",
+     "recall_words": "Fisher-Price"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "product",
+     "listing_words": "Corn Popper push toy",
+     "recall_words": "Lil' Wagster Dragster push toys",
+     "why": "The listing is a Corn Popper, while the notice covers only the Lil' Wagster Dragster."
+    },
+    {
+     "kind": "product",
+     "listing_words": "balls that pop when you push it",
+     "recall_words": "electronic push toy",
+     "why": "A toy with popping balls is not the electronic toy described in the notice."
+    }
+   ],
+   "dispute": {
+    "between": "code",
+    "examiner": "No notice covers a Fisher-Price Corn Popper push toy; the closest notice is for a different push toy, the Lil' Wagster Dragster.",
+    "doubter": "This is a Corn Popper with popping balls, not the electronic Lil' Wagster Dragster race car push toy, even though both have a blue handle and red wheels."
+   },
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Fisher-Price Corn Popper push toy"
+    }
+   ],
+   "usd": 0.006761,
+   "title_match": {
+    "id": "03146",
+    "score": 0.5210590922154001,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "06C003000",
+   "kind": "seat",
+   "form": "full",
+   "title": "Britax Boulevard convertible, black/grey",
+   "brand": "Britax",
+   "text": "Smoke free home. Has the tether and lower anchors, cup holder missing. Label: Model E9L57 / Date of manufacture 2006/06/12. Asking 40",
+   "right": [
+    "06C003000"
+   ],
+   "needs": [],
+   "plan": "Britax Boulevard convertible car seat: look in CPSC and NHTSA",
+   "answer": "pull",
+   "named": "06C003000",
+   "isRight": true,
+   "rule": "The product matches, and this very one is inside the recall, by its model number.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Britax",
+     "recall_words": "BRITAX CHILD SAFETY, INC."
+    },
+    {
+     "kind": "name",
+     "listing_words": "Britax Boulevard convertible",
+     "recall_words": "BRITAX E9W57 (BOULEVARD)"
+    },
+    {
+     "kind": "code",
+     "listing_words": "E9L57",
+     "recall_words": "E9L57"
+    },
+    {
+     "kind": "made",
+     "listing_words": "2006/06/12",
+     "recall_words": "MARCH 1, 2006 THROUGH AUGUST 1, 2006"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.0057535,
+   "title_match": {
+    "id": "06C003000",
+    "score": 0.44379334266872034,
+    "isRight": true
+   }
+  },
+  {
+   "recall": "06C003000",
+   "kind": "seat",
+   "form": "other",
+   "title": "Britax Parkway SG booster seat",
+   "brand": "Britax",
+   "text": "High back belt positioning booster, back comes off. Made 04/2011 per the sticker. Cover just laundered, armrests have marks. $20",
+   "right": [],
+   "needs": [],
+   "plan": "High back booster car seat: look in CPSC and NHTSA",
+   "answer": "none",
+   "named": "16081",
+   "isRight": false,
+   "rule": "The doubter proved a different product.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Britax",
+     "recall_words": "Britax"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "product",
+     "listing_words": "High back belt positioning booster",
+     "recall_words": "B-Safe 35 and B-Safe 35 Elite infant car seats",
+     "why": "The listing is a belt-positioning booster, while the recall covers rear-facing infant car seats and carriers."
+    },
+    {
+     "kind": "model",
+     "listing_words": "Parkway SG",
+     "recall_words": "B-Safe 35",
+     "why": "Parkway SG is a different Britax model from the recalled B-Safe 35 line."
+    },
+    {
+     "kind": "version",
+     "listing_words": "Made 04/2011",
+     "recall_words": "manufactured between October 1, 2014 and July 1, 2015",
+     "why": "The seat was made more than three years before the recalled production window."
+    }
+   ],
+   "dispute": {
+    "between": "code",
+    "examiner": "No notice covers a Britax Parkway SG booster; the Britax notices found are for other models (ClickTight, B-Safe, Chaperone, Frontier, B-Ready strollers, Blink, B-Agile).",
+    "doubter": "This is a Britax Parkway SG booster made in 2011, not a B-Safe 35 infant seat made in 2014 or 2015."
+   },
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Britax Parkway SG booster"
+    },
+    {
+     "tool": "search_recalls",
+     "asked": "Britax Parkway SG"
+    }
+   ],
+   "usd": 0.008584,
+   "title_match": {
+    "id": "11031",
+    "score": 0.3165762434066767,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "00C034000",
+   "kind": "seat",
+   "form": "full",
+   "title": "Roundabout Convertible Car Seat - BRITAX",
+   "brand": "Britax",
+   "text": "older style Roundabout, navy fleece. mdl 161, manufactured 02-25-1999. Manual is in the pocket. Straps clean.",
+   "right": [
+    "00C034000"
+   ],
+   "needs": [],
+   "plan": "Convertible car seat: look in CPSC and NHTSA",
+   "answer": "pull",
+   "named": "00C034000",
+   "isRight": true,
+   "rule": "The product matches, and this very one is inside the recall.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Britax",
+     "recall_words": "BRITAX CHILD SAFETY, INC."
+    },
+    {
+     "kind": "name",
+     "listing_words": "Roundabout Convertible Car Seat",
+     "recall_words": "ROUNDABOUT CONVERTIBLE CHILD RESTRAINTS"
+    },
+    {
+     "kind": "made",
+     "listing_words": "02-25-1999",
+     "recall_words": "JANUARY 13, 1999 AND MARCH 14, 1999"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.006154700000000001,
+   "title_match": {
+    "id": "00C034000",
+    "score": 0.6848385872372079,
+    "isRight": true
+   }
+  },
+  {
+   "recall": "00C034000",
+   "kind": "seat",
+   "form": "outside",
+   "title": "Britax Roundabout car seat w/ LATCH",
+   "brand": "Britax",
+   "text": "Good shape, one owner. Model E9L02, mfd 11/06/2003. Cow print cover, small stain near the buckle. Includes tether strap. $25 obo",
+   "right": [],
+   "needs": [],
+   "plan": "Britax Roundabout car seat: look in CPSC and NHTSA",
+   "answer": "none",
+   "named": "01C003000",
+   "isRight": false,
+   "rule": "Its model number is not one the notice lists.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Britax",
+     "recall_words": "Britax"
+    },
+    {
+     "kind": "name",
+     "listing_words": "roundabout",
+     "recall_words": "roundabout"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "model",
+     "listing_words": "E9L02",
+     "recall_words": "E9000, E9002, E9022, E9033",
+     "why": ""
+    },
+    {
+     "kind": "made",
+     "listing_words": "11/06/2003",
+     "recall_words": "2000-10-05 to 2001-10-05",
+     "why": ""
+    },
+    {
+     "kind": "made",
+     "listing_words": "11/06/2003",
+     "recall_words": "filed 2001-12-04",
+     "why": ""
+    }
+   ],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Britax Roundabout E9L02"
+    },
+    {
+     "tool": "search_recalls",
+     "asked": "Britax Roundabout car seat"
+    },
+    {
+     "tool": "search_recalls",
+     "asked": "Britax Roundabout"
+    }
+   ],
+   "usd": 0.0042938,
+   "title_match": {
+    "id": "00C034000",
+    "score": 0.685937332511144,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "05C005000",
+   "kind": "seat",
+   "form": "full",
+   "title": "Evenflo Tribute 5 carseat",
+   "brand": "Evenflo",
+   "text": "5 point harness. Model number starts with 379, the rest of the sticker is rubbed off. Date made: 09/14/05. No rips. $12",
+   "right": [
+    "05C005000"
+   ],
+   "needs": [],
+   "plan": "Evenflo Tribute 5 car seat: look in CPSC and NHTSA",
+   "answer": "pull",
+   "named": "05C005000",
+   "isRight": true,
+   "rule": "The product matches, and this very one is inside the recall.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Evenflo",
+     "recall_words": "EVENFLO COMPANY, INC."
+    },
+    {
+     "kind": "name",
+     "listing_words": "Tribute 5",
+     "recall_words": "TRIBUTE 5"
+    },
+    {
+     "kind": "made",
+     "listing_words": "09/14/05",
+     "recall_words": "SEPTEMBER 8, 2005 AND SEPTEMBER 22, 2005"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.007254,
+   "title_match": {
+    "id": "05C005000",
+    "score": 0.498121314786128,
+    "isRight": true
+   }
+  },
+  {
+   "recall": "05C005000",
+   "kind": "seat",
+   "form": "outside",
+   "title": "Tribute car seat by Evenflo, pink and grey",
+   "brand": "Evenflo",
+   "text": "Used at grandma's house, maybe ten times. Model begins 378. DOM 06/05/2007 on the shell label. All straps and clips there.",
+   "right": [],
+   "needs": [],
+   "plan": "Tribute child car seat: look in CPSC and NHTSA",
+   "answer": "check",
+   "named": "25C003000",
+   "isRight": false,
+   "rule": "One fact is missing.",
+   "ask": "model",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Evenflo",
+     "recall_words": "Evenflo Company, Inc. recalls"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Tribute car seat",
+     "recall_words": "EVENFLO TRIBUTE"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.007417099999999999,
+   "title_match": {
+    "id": "05C005000",
+    "score": 0.6469049974817385,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "03C010000",
+   "kind": "seat",
+   "form": "silent",
+   "title": "Cosco High Rise child seat",
+   "brand": "Cosco",
+   "text": "Came in with an estate lot. High Rise style, harness included, tan plaid pad. Plastic is clean, no cracks that we can see. As is $10.",
+   "right": [
+    "03C010000"
+   ],
+   "needs": [
+    "made",
+    "model"
+   ],
+   "plan": "Cosco High Rise child seat: look in CPSC and NHTSA",
+   "answer": "check",
+   "named": "03C010000",
+   "isRight": true,
+   "rule": "One fact is missing.",
+   "ask": "model",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Cosco",
+     "recall_words": "COSCO HIGH RISE"
+    },
+    {
+     "kind": "name",
+     "listing_words": "High Rise",
+     "recall_words": "HIGH RISE CHILD RESTRAINTS"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.0059815,
+   "title_match": {
+    "id": "01041",
+    "score": 0.40770941903727737,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "03C010000",
+   "kind": "seat",
+   "form": "other",
+   "title": "Cosco Topside backless booster",
+   "brand": "Cosco",
+   "text": "Simple backless booster, 40 to 100 lb. Black and grey. Date on bottom 07/2016. Wipes clean. $5",
+   "right": [],
+   "needs": [],
+   "plan": "Backless child booster car seat: look in CPSC and NHTSA",
+   "answer": "none",
+   "named": "",
+   "isRight": false,
+   "rule": "No recall was named for this item.",
+   "ask": "",
+   "facts": [],
+   "differences": [],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Cosco Topside booster"
+    },
+    {
+     "tool": "search_recalls",
+     "asked": "Cosco Topside booster"
+    }
+   ],
+   "usd": 0.0021674999999999997,
+   "title_match": {
+    "id": "19705",
+    "score": 0.27374399019650264,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "03C005000",
+   "kind": "seat",
+   "form": "full",
+   "title": "Infant carrier + base, Evenflo Cozy Carry",
+   "brand": "Evenflo",
+   "text": "Bucket seat with the convenience base and canopy. Labels match on both pieces: model 272, mfd 03/18/02. Handle works. $15 for the set",
+   "right": [
+    "03C005000"
+   ],
+   "needs": [],
+   "plan": "Infant car seat with base: look in CPSC and NHTSA",
+   "answer": "pull",
+   "named": "03C005000",
+   "isRight": true,
+   "rule": "The product matches, and this very one is inside the recall.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Evenflo Cozy Carry",
+     "recall_words": "EVENFLO COMPANY, INC. recalls EVENFLO 272 (COZY CARRY)"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Cozy Carry",
+     "recall_words": "(COZY CARRY)"
+    },
+    {
+     "kind": "made",
+     "listing_words": "03/18/02",
+     "recall_words": "NOVEMBER 7, 2001, AND AUGUST 30, 2002"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.0052542,
+   "title_match": {
+    "id": "03C005000",
+    "score": 0.7018679771164389,
+    "isRight": true
+   }
+  },
+  {
+   "recall": "03C005000",
+   "kind": "seat",
+   "form": "other",
+   "title": "Evenflo AMP no back booster",
+   "brand": "Evenflo",
+   "text": "Green and black, two cup holders that slide in. Manufactured 08/2017. Light wear, seat pad is removable.",
+   "right": [],
+   "needs": [],
+   "plan": "Evenflo AMP no-back booster seat: look in CPSC and NHTSA",
+   "answer": "none",
+   "named": "25C003000",
+   "isRight": false,
+   "rule": "The doubter proved a different model.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Evenflo",
+     "recall_words": "Evenflo"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "model",
+     "listing_words": "AMP no back booster",
+     "recall_words": "EVENFLO AMP HIGH BACK",
+     "why": "The listing is a backless booster, while the AMP named in the notice is the high back one."
+    }
+   ],
+   "dispute": {
+    "between": "code",
+    "examiner": "The only Evenflo AMP named in the notices is the AMP High Back, a different product from the AMP no-back booster, and no notice names the no-back model.",
+    "doubter": "The notice names the AMP High Back, not a no back AMP booster, though the product list shown is cut off, so check the full recall report."
+   },
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Evenflo AMP booster"
+    },
+    {
+     "tool": "open_recall",
+     "asked": "25C003000"
+    }
+   ],
+   "usd": 0.010067600000000001,
+   "title_match": {
+    "id": "16C003000",
+    "score": 0.5223707960142453,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "06C004000",
+   "kind": "seat",
+   "form": "full",
+   "title": "BRITAX MARATHON CARSEAT",
+   "brand": "Britax",
+   "text": "65 lb harness, onyx cover. Mfg. date 06-15-2006, model E9L06. We have the locking clip and the book. Cash or venmo, $45.",
+   "right": [
+    "06C004000"
+   ],
+   "needs": [],
+   "plan": "Britax Marathon child car seat: look in CPSC and NHTSA",
+   "answer": "pull",
+   "named": "06C004000",
+   "isRight": true,
+   "rule": "The product matches, and this very one is inside the recall, by its model number.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "BRITAX MARATHON CARSEAT",
+     "recall_words": "BRITAX CHILD SAFETY, INC. recalls BRITAX E9L06 (MARATHON)"
+    },
+    {
+     "kind": "name",
+     "listing_words": "MARATHON CARSEAT",
+     "recall_words": "BRITAX E9L06 (MARATHON)"
+    },
+    {
+     "kind": "code",
+     "listing_words": "E9L06",
+     "recall_words": "E9L06"
+    },
+    {
+     "kind": "made",
+     "listing_words": "06-15-2006",
+     "recall_words": "MAY 23, 2006 THROUGH JULY 28, 2006"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.0059185,
+   "title_match": {
+    "id": "15C003000",
+    "score": 0.36563565345434507,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "06C004000",
+   "kind": "seat",
+   "form": "outside",
+   "title": "Marathon convertible seat (Britax)",
+   "brand": "Britax",
+   "text": "Model E9L06, made 2008/02/19. Rear and forward facing. Fabric is a little pilled on the headrest, otherwise nice. $50 firm.",
+   "right": [],
+   "needs": [],
+   "plan": "Britax Marathon convertible car seat: look in CPSC and NHTSA",
+   "answer": "none",
+   "named": "04C002000",
+   "isRight": false,
+   "rule": "It was made outside the recalled dates.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "E9L06",
+     "recall_words": "BRITAX E9L06 (MARATHON)"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Britax",
+     "recall_words": "BRITAX CHILD SAFETY, INC. recalls BRITAX E9L30 (HUSKY)"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Marathon convertible seat",
+     "recall_words": "BRITAX E9L06 (MARATHON)"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "made",
+     "listing_words": "2008/02/19",
+     "recall_words": "2002-08-02 to 2004-07-23",
+     "why": ""
+    },
+    {
+     "kind": "made",
+     "listing_words": "2008/02/19",
+     "recall_words": "filed 2004-08-05",
+     "why": ""
+    }
+   ],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Britax Marathon E9L06"
+    },
+    {
+     "tool": "search_recalls",
+     "asked": "Britax Marathon convertible E9L06"
+    }
+   ],
+   "usd": 0.0053848,
+   "title_match": {
+    "id": "15C003000",
+    "score": 0.4542190401993301,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "03C006000",
+   "kind": "seat",
+   "form": "full",
+   "title": "Evenflo Discovery infant seat, export version",
+   "brand": "Evenflo",
+   "text": "Model 561. Customer service mailed it to us as a replacement and it turned out to be the one built for sale outside the US. Seat belt install only, there are no LATCH clips on it anywhere. Barely used.",
+   "right": [
+    "03C006000"
+   ],
+   "needs": [],
+   "plan": "Infant car seat: look in CPSC and NHTSA",
+   "answer": "check",
+   "named": "03C006000",
+   "isRight": true,
+   "rule": "Only one matching fact, and pulling an item takes two.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Evenflo",
+     "recall_words": "EVENFLO COMPANY, INC."
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.005579300000000001,
+   "title_match": {
+    "id": "03C006000",
+    "score": 0.366206287620579,
+    "isRight": true
+   }
+  },
+  {
+   "recall": "03C006000",
+   "kind": "seat",
+   "form": "other",
+   "title": "Chicco KidFit 2-in-1 booster",
+   "brand": "Chicco",
+   "text": "High back turns into backless. Atmosphere grey. Label says made 2017 May 09. Both cup holders included, no crumbs lol",
+   "right": [],
+   "needs": [],
+   "plan": "Chicco KidFit 2-in-1 booster: look in CPSC and NHTSA",
+   "answer": "none",
+   "named": "",
+   "isRight": false,
+   "rule": "No recall was named for this item.",
+   "ask": "",
+   "facts": [],
+   "differences": [],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Chicco KidFit booster"
+    }
+   ],
+   "usd": 0.0017361000000000002,
+   "title_match": {
+    "id": "12221",
+    "score": 0.30143381112136675,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "02C014000",
+   "kind": "seat",
+   "form": "silent",
+   "title": "Graco SnugRide infant car seat with base",
+   "brand": "Graco",
+   "text": "Model 7497HL. Carrier snaps to base, canopy included. Plaid pattern. Date label is hard to read so ask if you need it. $20",
+   "right": [
+    "02C014000"
+   ],
+   "needs": [
+    "made"
+   ],
+   "plan": "Infant car seat with base: look in CPSC and NHTSA",
+   "answer": "check",
+   "named": "02C014000",
+   "isRight": true,
+   "rule": "One fact is missing.",
+   "ask": "made",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Graco",
+     "recall_words": "GRACO"
+    },
+    {
+     "kind": "name",
+     "listing_words": "SnugRide infant car seat",
+     "recall_words": "GRACO SNUGRIDE INFANT CAR SEATS"
+    },
+    {
+     "kind": "code",
+     "listing_words": "7497HL",
+     "recall_words": "7497HL"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.0077564,
+   "title_match": {
+    "id": "03C003000",
+    "score": 0.8048829260707782,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "02C014000",
+   "kind": "seat",
+   "form": "other",
+   "title": "Graco Affix highback booster",
+   "brand": "Graco",
+   "text": "Has the latch hooks at the bottom so it stays put when empty. Mfd 10/2018. Storage drawer on the side. Very clean, $25.",
+   "right": [],
+   "needs": [],
+   "plan": "Highback child booster seat: look in CPSC and NHTSA",
+   "answer": "none",
+   "named": "14C001000",
+   "isRight": false,
+   "rule": "It was made outside the recalled dates.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Graco",
+     "recall_words": "Graco"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "made",
+     "listing_words": "10/2018",
+     "recall_words": "February 7, 2014",
+     "why": ""
+    },
+    {
+     "kind": "made",
+     "listing_words": "10/2018",
+     "recall_words": "filed 2014-02-10",
+     "why": ""
+    }
+   ],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Graco Affix booster"
+    }
+   ],
+   "usd": 0.0022031000000000004,
+   "title_match": {
+    "id": "17C001000",
+    "score": 0.3808869296967461,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "01C027000",
+   "kind": "seat",
+   "form": "silent",
+   "title": "Peg Perego Primo Viaggio infant car seat and base",
+   "brand": "Peg Perego",
+   "text": "Made in Italy, early 2000s I think. Navy, with the stay-in-car base. Was half of a travel system, we no longer have the stroller. $30",
+   "right": [
+    "01C027000",
+    "02C006000"
+   ],
+   "needs": [
+    "made"
+   ],
+   "plan": "Infant car seat and base: look in CPSC and NHTSA",
+   "answer": "check",
+   "named": "02C006000",
+   "isRight": true,
+   "rule": "One fact is missing.",
+   "ask": "made",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Peg Perego",
+     "recall_words": "PEG PEREGO"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Primo Viaggio infant car seat and base",
+     "recall_words": "MODELS PRIMO VIAGGIO WITH BASE"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.007004600000000001,
+   "title_match": {
+    "id": "02C006000",
+    "score": 0.6022771344390238,
+    "isRight": true
+   }
+  },
+  {
+   "recall": "01C027000",
+   "kind": "seat",
+   "form": "other",
+   "title": "Peg Perego Viaggio HBB 120",
+   "brand": "Peg Perego",
+   "text": "Folding high back booster 40-120 lb. DOM 2015 03 24. Black leatherette. Carry handle on back. Paid 200, take 60.",
+   "right": [],
+   "needs": [],
+   "plan": "Folding high back booster seat: look in CPSC and NHTSA",
+   "answer": "none",
+   "named": "02C006000",
+   "isRight": false,
+   "rule": "It was made outside the recalled dates.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Peg Perego",
+     "recall_words": "Peg Perego"
+    },
+    {
+     "kind": "name",
+     "listing_words": "viaggio",
+     "recall_words": "viaggio"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "made",
+     "listing_words": "2015",
+     "recall_words": "MAY 20, 2001, TO AND INCLUDING FEBRUARY 15, 2002",
+     "why": ""
+    },
+    {
+     "kind": "made",
+     "listing_words": "2015",
+     "recall_words": "filed 2002-03-21",
+     "why": ""
+    }
+   ],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Peg Perego Viaggio HBB 120 booster"
+    }
+   ],
+   "usd": 0.0021576,
+   "title_match": {
+    "id": "01192",
+    "score": 0.4333579625693871,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "24T010000",
+   "kind": "tire",
+   "form": "full",
+   "title": "4x Hercules Terra Trac AT X-Venture LT265/75R16",
+   "brand": "Hercules",
+   "text": "Take-offs, about 13/32 left. Before you ask, there is no 4 digit date on any of them. The DOT number is molded in but it stops where the week and year should be. $400 set",
+   "right": [
+    "24T010000"
+   ],
+   "needs": [],
+   "plan": "Hercules Terra Trac AT X-Venture tire: look in CPSC and NHTSA",
+   "answer": "pull",
+   "named": "24T010000",
+   "isRight": true,
+   "rule": "The product matches, and this very one is inside the recall.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Hercules",
+     "recall_words": "HERCULES TERRA TRAC AT X-VENTURE"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Terra Trac AT X-Venture",
+     "recall_words": "HERCULES TERRA TRAC AT X-VENTURE"
+    },
+    {
+     "kind": "size",
+     "listing_words": "LT265/75R16",
+     "recall_words": "LT265/75R16"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.0054319,
+   "title_match": {
+    "id": "24T010000",
+    "score": 0.6808608600600528,
+    "isRight": true
+   }
+  },
+  {
+   "recall": "24T010000",
+   "kind": "tire",
+   "form": "other",
+   "title": "Hercules Roadtour 855 SPE 215/60R16",
+   "brand": "Hercules",
+   "text": "2 tires, 7/32, no plugs. Date 3017. $35 each mounted.",
+   "right": [],
+   "needs": [],
+   "plan": "Hercules Roadtour 855 SPE tire: look in CPSC and NHTSA",
+   "answer": "none",
+   "named": "21T015000",
+   "isRight": false,
+   "rule": "Its size is not one the notice lists.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Hercules",
+     "recall_words": "Hercules"
+    },
+    {
+     "kind": "name",
+     "listing_words": "roadtour",
+     "recall_words": "roadtour"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "size",
+     "listing_words": "215/60R16",
+     "recall_words": "225/50R17",
+     "why": ""
+    },
+    {
+     "kind": "made",
+     "listing_words": "3017",
+     "recall_words": "0721",
+     "why": ""
+    }
+   ],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Hercules Roadtour 855"
+    },
+    {
+     "tool": "search_recalls",
+     "asked": "Hercules Roadtour 855"
+    },
+    {
+     "tool": "search_recalls",
+     "asked": "Hercules Roadtour 855"
+    }
+   ],
+   "usd": 0.011011400000000001,
+   "title_match": {
+    "id": "21T015000",
+    "score": 0.37011507842044833,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "12T025000",
+   "kind": "tire",
+   "form": "silent",
+   "title": "Yokohama Avid Touring S 215/65R16 98T",
+   "brand": "Yokohama",
+   "text": "Pair. Decent tread, even wear, came off a minivan. Balance and install extra. $50 for both.",
+   "right": [
+    "12T025000"
+   ],
+   "needs": [
+    "made"
+   ],
+   "plan": "Yokohama Avid Touring S tire pair: look in CPSC and NHTSA",
+   "answer": "check",
+   "named": "12T025000",
+   "isRight": true,
+   "rule": "One fact is missing.",
+   "ask": "made",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "215/65R16 98T",
+     "recall_words": "215/65R16 98T SL"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Yokohama",
+     "recall_words": "YOKOHAMA TIRE CORPORATION recalls YOKOHAMA AVID TOURING S"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Avid Touring S",
+     "recall_words": "AVID Touring S"
+    },
+    {
+     "kind": "size",
+     "listing_words": "215/65R16",
+     "recall_words": "215/65R16"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.0048114,
+   "title_match": {
+    "id": "12T025000",
+    "score": 0.5607120392180707,
+    "isRight": true
+   }
+  },
+  {
+   "recall": "12T025000",
+   "kind": "tire",
+   "form": "outside",
+   "title": "Yokohama AVID Touring-S, 215/65/16",
+   "brand": "Yokohama",
+   "text": "One tire, 98T, good spare. DOT date 3611. No repairs. 30 bucks",
+   "right": [],
+   "needs": [],
+   "plan": "Yokohama AVID Touring-S tire: look in CPSC and NHTSA",
+   "answer": "none",
+   "named": "12T025000",
+   "isRight": false,
+   "rule": "It was made outside the recalled dates.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Yokohama",
+     "recall_words": "YOKOHAMA TIRE CORPORATION recalls YOKOHAMA AVID TOURING S"
+    },
+    {
+     "kind": "name",
+     "listing_words": "AVID Touring-S",
+     "recall_words": "YOKOHAMA AVID TOURING S"
+    },
+    {
+     "kind": "look",
+     "listing_words": "215/65/16",
+     "recall_words": "215/65R16 98T SL"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "made",
+     "listing_words": "3611",
+     "recall_words": "February 2009 and April 2009",
+     "why": ""
+    }
+   ],
+   "looked": [],
+   "usd": 0.001253,
+   "title_match": {
+    "id": "12T025000",
+    "score": 0.5453475845906951,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "15T020000",
+   "kind": "tire",
+   "form": "silent",
+   "title": "315/80R22.5 Michelin X Works XZY",
+   "brand": "Michelin",
+   "text": "Two on/off road truck tires off a mixer, 156/150K. Roughly 60 percent rubber. Bring a truck, we can load with the forklift.",
+   "right": [
+    "15T020000"
+   ],
+   "needs": [
+    "made"
+   ],
+   "plan": "Two truck tires: look in CPSC and NHTSA",
+   "answer": "check",
+   "named": "15T020000",
+   "isRight": true,
+   "rule": "One fact is missing.",
+   "ask": "made",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "315/80R22.5",
+     "recall_words": "size 315/80R22.5 156/150K"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Michelin",
+     "recall_words": "Michelin North America, Inc. recalls MICHELIN X WORKS XZY"
+    },
+    {
+     "kind": "name",
+     "listing_words": "X Works XZY",
+     "recall_words": "MICHELIN X WORKS XZY"
+    },
+    {
+     "kind": "size",
+     "listing_words": "315/80R22.5",
+     "recall_words": "315/80R22.5"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.0053736999999999995,
+   "title_match": {
+    "id": "15T020000",
+    "score": 0.6510356562532552,
+    "isRight": true
+   }
+  },
+  {
+   "recall": "15T020000",
+   "kind": "tire",
+   "form": "other",
+   "title": "Michelin Defender T+H 215/60R16 95H",
+   "brand": "Michelin",
+   "text": "Set of four, DOT week 2219, 6/32 to 7/32. Quiet highway tire. $160",
+   "right": [],
+   "needs": [],
+   "plan": "Michelin Defender passenger tire: look in CPSC and NHTSA",
+   "answer": "none",
+   "named": "22T022000",
+   "isRight": false,
+   "rule": "The doubter proved a different brand.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "215/60R16",
+     "recall_words": "215/60R16"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "brand",
+     "listing_words": "Michelin",
+     "recall_words": "Continental Tire",
+     "why": "The listed tires are made by Michelin, not Continental."
+    },
+    {
+     "kind": "product",
+     "listing_words": "Defender T+H",
+     "recall_words": "PureContact LS",
+     "why": "Defender T+H is a different tire line from the recalled PureContact LS."
+    }
+   ],
+   "dispute": {
+    "between": "code",
+    "examiner": "No recall notice names the Michelin Defender T+H; the Michelin and other 215/60R16 notices cover different tire lines, and this listing has a DOT date code.",
+    "doubter": "These are Michelin Defender T+H tires, while the recall covers only certain Continental tires."
+   },
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Michelin Defender T+H"
+    }
+   ],
+   "usd": 0.0076168,
+   "title_match": {
+    "id": "03T001000",
+    "score": 0.23033298296996121,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "24T006000",
+   "kind": "tire",
+   "form": "full",
+   "title": "Vredestein Quatrac all season 215/60R16 99V",
+   "brand": "Vredestein",
+   "text": "Single tire, looks new, nubs still on. Sidewall: DOT 0235MB726 0924. $70",
+   "right": [
+    "24T006000"
+   ],
+   "needs": [],
+   "plan": "Vredestein Quatrac all-season tire: look in CPSC and NHTSA",
+   "answer": "check",
+   "named": "24T006000",
+   "isRight": true,
+   "rule": "The recall covers only some units.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Vredestein",
+     "recall_words": "VREDESTEIN QUATRAC"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Quatrac",
+     "recall_words": "VREDESTEIN QUATRAC"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.0058698,
+   "title_match": {
+    "id": "24T006000",
+    "score": 0.43003828093002106,
+    "isRight": true
+   }
+  },
+  {
+   "recall": "24T006000",
+   "kind": "tire",
+   "form": "outside",
+   "title": "(2) Vredestein Quatrac Pro+ 215/50R18",
+   "brand": "Vredestein",
+   "text": "92W. Last four of the DOT are 3823. 9/32 all the way across, one has a patch done from the inside. 110 for the pair",
+   "right": [],
+   "needs": [],
+   "plan": "Vredestein Quatrac Pro+ tires: look in CPSC and NHTSA",
+   "answer": "none",
+   "named": "24T006000",
+   "isRight": false,
+   "rule": "It was made outside the recalled dates.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Vredestein",
+     "recall_words": "VREDESTEIN QUATRAC PRO+"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Quatrac Pro+",
+     "recall_words": "QUATRAC PRO+"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "made",
+     "listing_words": "3823",
+     "recall_words": "2024-03-03 to 2024-03-09",
+     "why": ""
+    }
+   ],
+   "looked": [
+    {
+     "tool": "open_recall",
+     "asked": "24T006000"
+    }
+   ],
+   "usd": 0.0015854000000000003,
+   "title_match": {
+    "id": "24T006000",
+    "score": 0.4982867086539279,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "11T002000",
+   "kind": "tire",
+   "form": "silent",
+   "title": "Continental ContiTrac TR LT275/70R18 white letter",
+   "brand": "Continental",
+   "text": "Came off an F250. 125/122S, outline white letters. Three available, sold separately. 8/32 on the best one. $45 ea",
+   "right": [
+    "11T002000"
+   ],
+   "needs": [
+    "made"
+   ],
+   "plan": "Continental ContiTrac TR tire: look in CPSC and NHTSA",
+   "answer": "check",
+   "named": "11T002000",
+   "isRight": true,
+   "rule": "One fact is missing.",
+   "ask": "made",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "LT275/70R18",
+     "recall_words": "SIZE LT275/70R18 125/122S OUTLINE WHITE LETTERS"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Continental ContiTrac TR",
+     "recall_words": "CONTINENTAL TIRE THE AMERICAS, LLC. recalls CONTINENTAL CONTITRAC TR OWL"
+    },
+    {
+     "kind": "name",
+     "listing_words": "ContiTrac TR",
+     "recall_words": "CONTITRAC TR OWL"
+    },
+    {
+     "kind": "look",
+     "listing_words": "outline white letters",
+     "recall_words": "OUTLINE WHITE LETTERS AND BLACK SIDEWALL"
+    },
+    {
+     "kind": "size",
+     "listing_words": "LT275/70R18",
+     "recall_words": "LT275/70R18"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.006875699999999999,
+   "title_match": {
+    "id": "11T002000",
+    "score": 0.4701182219886372,
+    "isRight": true
+   }
+  },
+  {
+   "recall": "11T002000",
+   "kind": "tire",
+   "form": "other",
+   "title": "Continental TrueContact Tour 205/65R15",
+   "brand": "Continental",
+   "text": "94T, dated 4418. Four matching at 6/32. Priced to move $120/set.",
+   "right": [],
+   "needs": [],
+   "plan": "passenger car tire: look in CPSC and NHTSA",
+   "answer": "none",
+   "named": "16T005000",
+   "isRight": false,
+   "rule": "It was made outside the recalled dates.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "205/65R15",
+     "recall_words": "205/65R15"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "made",
+     "listing_words": "4418",
+     "recall_words": "March 27, 2016, to April 9, 2016",
+     "why": ""
+    },
+    {
+     "kind": "made",
+     "listing_words": "4418",
+     "recall_words": "filed 2016-04-20",
+     "why": ""
+    }
+   ],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Continental TrueContact Tour"
+    }
+   ],
+   "usd": 0.0018414000000000004,
+   "title_match": {
+    "id": "16E007000",
+    "score": 0.16609603563761882,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "08T006000",
+   "kind": "tire",
+   "form": "silent",
+   "title": "El Dorado ZTR Sport LT, LT265/75R16",
+   "brand": "El Dorado",
+   "text": "10 ply load range E all terrain w/ raised white letters. Set of 4 from a farm truck that sat in the barn. Lots of tread. $150 all",
+   "right": [
+    "08T006000"
+   ],
+   "needs": [
+    "made"
+   ],
+   "plan": "Set of four truck tires: look in CPSC and NHTSA",
+   "answer": "check",
+   "named": "08T006000",
+   "isRight": true,
+   "rule": "One fact is missing.",
+   "ask": "made",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "El Dorado",
+     "recall_words": "EL DORADO"
+    },
+    {
+     "kind": "name",
+     "listing_words": "ZTR Sport LT",
+     "recall_words": "EL DORADO ZTR SPORT LT"
+    },
+    {
+     "kind": "size",
+     "listing_words": "LT265/75R16",
+     "recall_words": "LT265/75R16"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.0061118000000000006,
+   "title_match": {
+    "id": "81T018000",
+    "score": 0.32966195998812703,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "08T006000",
+   "kind": "tire",
+   "form": "other",
+   "title": "Hankook Dynapro AT-M RF10 LT265/75R16",
+   "brand": "Hankook",
+   "text": "E rated, 9/32. DOT ends in 3316. Pair only, $90.",
+   "right": [],
+   "needs": [],
+   "plan": "Hankook Dynapro AT-M tire: look in CPSC and NHTSA",
+   "answer": "none",
+   "named": "13T008000",
+   "isRight": false,
+   "rule": "Its size is not one the notice lists.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Hankook",
+     "recall_words": "Hankook"
+    },
+    {
+     "kind": "name",
+     "listing_words": "dynapro",
+     "recall_words": "dynapro"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "size",
+     "listing_words": "LT265/75R16",
+     "recall_words": "LT325/60R18",
+     "why": ""
+    },
+    {
+     "kind": "made",
+     "listing_words": "3316",
+     "recall_words": "August 21, 2011, through September 28, 2013",
+     "why": ""
+    },
+    {
+     "kind": "made",
+     "listing_words": "3316",
+     "recall_words": "filed 2013-10-17",
+     "why": ""
+    }
+   ],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Hankook Dynapro AT-M"
+    },
+    {
+     "tool": "search_recalls",
+     "asked": "Hankook Dynapro AT-M"
+    }
+   ],
+   "usd": 0.0023915,
+   "title_match": {
+    "id": "10T021000",
+    "score": 0.4842988096212696,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "12T013000",
+   "kind": "tire",
+   "form": "full",
+   "title": "Definity Dakota H/T P265/70R17 (Pep Boys)",
+   "brand": "Definity",
+   "text": "Set of 4 all season truck tires. DOT UTT6 PA7 0112. Pulled at 7/32 when owner went to bigger wheels. $140",
+   "right": [
+    "12T013000",
+    "12T010000"
+   ],
+   "needs": [],
+   "plan": "Set of 4 truck tires: look in CPSC and NHTSA",
+   "answer": "pull",
+   "named": "12T013000",
+   "isRight": true,
+   "rule": "The product matches, and this very one is inside the recall.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "P265/70R17",
+     "recall_words": "P265/70R17"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Definity",
+     "recall_words": "PEP BOYS DEFINITY DAKOTA H/T"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Definity Dakota H/T",
+     "recall_words": "PEP BOYS DEFINITY DAKOTA H/T"
+    },
+    {
+     "kind": "look",
+     "listing_words": "P265/70R17",
+     "recall_words": "SIZE P265/70R17"
+    },
+    {
+     "kind": "size",
+     "listing_words": "P265/70R17",
+     "recall_words": "P265/70R17"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.0054261,
+   "title_match": {
+    "id": "10T005000",
+    "score": 0.7400257169726094,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "12T013000",
+   "kind": "tire",
+   "form": "outside",
+   "title": "Used tires P265/70/17 Definity Dakota HT",
+   "brand": "Definity",
+   "text": "2 left. DOT UTT6PA72811. 5/32 and 6/32, hold air fine. 25 each",
+   "right": [],
+   "needs": [],
+   "plan": "Used P265/70/17 tires: look in CPSC and NHTSA",
+   "answer": "check",
+   "named": "12T013000",
+   "isRight": false,
+   "rule": "Only one matching fact, and pulling an item takes two.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Definity",
+     "recall_words": "PEP BOYS DEFINITY DAKOTA H/T"
+    },
+    {
+     "kind": "size",
+     "listing_words": "P265/70/17",
+     "recall_words": "P265/70R17"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.0060444999999999995,
+   "title_match": {
+    "id": "10T005000",
+    "score": 0.5252207284936413,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "26T008000",
+   "kind": "tire",
+   "form": "full",
+   "title": "Xcellent Roadbreaker A/T - LT305/65R17",
+   "brand": "Xcellent",
+   "text": "NEW, never mounted, 2 pcs. TIN ends 4324. Customer ordered wrong size and left them. $130 each",
+   "right": [
+    "26T008000"
+   ],
+   "needs": [],
+   "plan": "Xcellent Roadbreaker A/T tire: look in CPSC and NHTSA",
+   "answer": "pull",
+   "named": "26T008000",
+   "isRight": true,
+   "rule": "The product matches, and this very one is inside the recall.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "LT305/65R17",
+     "recall_words": "size LT305/65R17"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Xcellent",
+     "recall_words": "XCELLENT ROADBREAKER A/T"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Xcellent Roadbreaker A/T",
+     "recall_words": "Xcellent Roadbreaker A/T tires"
+    },
+    {
+     "kind": "size",
+     "listing_words": "LT305/65R17",
+     "recall_words": "LT305/65R17"
+    },
+    {
+     "kind": "made",
+     "listing_words": "4324",
+     "recall_words": "2024-10-21 to 2024-10-27"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.0049671,
+   "title_match": {
+    "id": "26T008000",
+    "score": 0.5460667800030978,
+    "isRight": true
+   }
+  },
+  {
+   "recall": "26T008000",
+   "kind": "tire",
+   "form": "outside",
+   "title": "Xcellent Roadbreaker AT 305/65/17",
+   "brand": "Xcellent",
+   "text": "LT tire, set of four, 1k miles on them. Date code is 2225 on all four. Selling with or without the wheels.",
+   "right": [],
+   "needs": [],
+   "plan": "Xcellent Roadbreaker AT tire: look in CPSC and NHTSA",
+   "answer": "none",
+   "named": "26T008000",
+   "isRight": false,
+   "rule": "It was made outside the recalled dates.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Xcellent",
+     "recall_words": "XCELLENT ROADBREAKER A/T"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Roadbreaker AT",
+     "recall_words": "Roadbreaker A/T"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "made",
+     "listing_words": "2225",
+     "recall_words": "2024-10-21 to 2024-10-27",
+     "why": ""
+    }
+   ],
+   "looked": [],
+   "usd": 0.001166,
+   "title_match": {
+    "id": "26T008000",
+    "score": 0.58687625670573,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "23T002000",
+   "kind": "tire",
+   "form": "full",
+   "title": "Michelin Agilis CrossClimate 225/75R16C",
+   "brand": "Michelin",
+   "text": "C-metric van tires off a Sprinter, qty 4. DOT 4021. 121/120R, 8/32 left. Great for deliveries. $240 takes all.",
+   "right": [
+    "23T002000"
+   ],
+   "needs": [],
+   "plan": "Michelin Agilis CrossClimate van tire: look in CPSC and NHTSA",
+   "answer": "pull",
+   "named": "23T002000",
+   "isRight": true,
+   "rule": "The product matches, and this very one is inside the recall.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Michelin",
+     "recall_words": "Michelin North America, Inc. recalls MICHELIN AGILIS CROSSCLIMATE C-METRIC"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Michelin Agilis CrossClimate",
+     "recall_words": "MICHELIN AGILIS CROSSCLIMATE C-METRIC"
+    },
+    {
+     "kind": "made",
+     "listing_words": "4021",
+     "recall_words": "0117 through 1423"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.0067234,
+   "title_match": {
+    "id": "23T002000",
+    "score": 0.49051411428022096,
+    "isRight": true
+   }
+  },
+  {
+   "recall": "23T002000",
+   "kind": "tire",
+   "form": "other",
+   "title": "Continental VanContact A/S 235/65R16C",
+   "brand": "Continental",
+   "text": "Commercial van tire, 1 only. Week 09 year 22. Tread 10/32. $65 firm",
+   "right": [],
+   "needs": [],
+   "plan": "Commercial van tire: look in CPSC and NHTSA",
+   "answer": "none",
+   "named": "",
+   "isRight": false,
+   "rule": "No recall was named for this item.",
+   "ask": "",
+   "facts": [],
+   "differences": [],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Continental VanContact A/S"
+    }
+   ],
+   "usd": 0.0020351,
+   "title_match": {
+    "id": "16E007000",
+    "score": 0.16369875282425994,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "16T016000",
+   "kind": "tire",
+   "form": "full",
+   "title": "20in Continental CrossContact LX20 off a Tahoe",
+   "brand": "Continental",
+   "text": "P275/55R20 111S. Factory take off, DOT A32A WBDE 1815. I have two of these. 5/32. $60 pr.",
+   "right": [
+    "16T016000"
+   ],
+   "needs": [],
+   "plan": "20in Continental CrossContact LX20 tire: look in CPSC and NHTSA",
+   "answer": "check",
+   "named": "16T016000",
+   "isRight": true,
+   "rule": "The recall covers only some units.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "P275/55R20 111S",
+     "recall_words": "P275/55R20 111S"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Continental",
+     "recall_words": "Continental Tire the Americas, LLC"
+    },
+    {
+     "kind": "name",
+     "listing_words": "CrossContact LX20",
+     "recall_words": "CROSSCONTACT LX20"
+    },
+    {
+     "kind": "size",
+     "listing_words": "P275/55R20",
+     "recall_words": "P275/55R20"
+    }
+   ],
+   "differences": [],
+   "looked": [
+    {
+     "tool": "open_recall",
+     "asked": "21T001000"
+    }
+   ],
+   "usd": 0.0072059,
+   "title_match": {
+    "id": "16T016000",
+    "score": 0.6564550702291634,
+    "isRight": true
+   }
+  },
+  {
+   "recall": "16T016000",
+   "kind": "tire",
+   "form": "other",
+   "title": "Michelin Premier LTX 275/55R20 113T",
+   "brand": "Michelin",
+   "text": "Set of 4 from a Silverado, code 1117, around half tread. No leaks. $180.",
+   "right": [],
+   "needs": [],
+   "plan": "Michelin Premier LTX tire set: look in CPSC and NHTSA",
+   "answer": "none",
+   "named": "13T006000",
+   "isRight": false,
+   "rule": "It was made outside the recalled dates.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Michelin",
+     "recall_words": "Michelin"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "made",
+     "listing_words": "1117",
+     "recall_words": "1313 through 2113",
+     "why": ""
+    },
+    {
+     "kind": "made",
+     "listing_words": "1117",
+     "recall_words": "filed 2013-07-12",
+     "why": ""
+    }
+   ],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Michelin Premier LTX"
+    },
+    {
+     "tool": "search_recalls",
+     "asked": "Michelin Premier LTX"
+    },
+    {
+     "tool": "search_recalls",
+     "asked": "Michelin Premier LTX"
+    }
+   ],
+   "usd": 0.0055049,
+   "title_match": {
+    "id": "13T012000",
+    "score": 0.40483028075520294,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "23T005000",
+   "kind": "tire",
+   "form": "silent",
+   "title": "Yokohama 504C semi truck tires",
+   "brand": "Yokohama",
+   "text": "Have six of the 504C, virgin casings, 18/32 or better. Came from an owner operator who sold his rig. Text for more pics, didn't write down the size.",
+   "right": [
+    "23T005000"
+   ],
+   "needs": [
+    "size"
+   ],
+   "plan": "Yokohama 504C truck tires: look in CPSC and NHTSA",
+   "answer": "check",
+   "named": "23T005000",
+   "isRight": true,
+   "rule": "One fact is missing.",
+   "ask": "size",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "504C",
+     "recall_words": "504C"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Yokohama",
+     "recall_words": "YOKOHAMA 504C"
+    },
+    {
+     "kind": "name",
+     "listing_words": "504c",
+     "recall_words": "504c"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.004982100000000001,
+   "title_match": {
+    "id": "23T005000",
+    "score": 0.8307301478311767,
+    "isRight": true
+   }
+  },
+  {
+   "recall": "23T005000",
+   "kind": "tire",
+   "form": "other",
+   "title": "215/55R17 Yokohama Avid Ascend GT",
+   "brand": "Yokohama",
+   "text": "94V, two tires, date 1120, wear is even. $70 mounted and balanced",
+   "right": [],
+   "needs": [],
+   "plan": "Yokohama Avid Ascend GT tire: look in CPSC and NHTSA",
+   "answer": "none",
+   "named": "12T025000",
+   "isRight": false,
+   "rule": "Its size is not one the notice lists.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Yokohama",
+     "recall_words": "Yokohama"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "size",
+     "listing_words": "215/55R17",
+     "recall_words": "215/65R16",
+     "why": ""
+    },
+    {
+     "kind": "made",
+     "listing_words": "1120",
+     "recall_words": "February 2009 and April 2009",
+     "why": ""
+    },
+    {
+     "kind": "made",
+     "listing_words": "1120",
+     "recall_words": "filed 2012-10-02",
+     "why": ""
+    }
+   ],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Yokohama Avid Ascend GT"
+    },
+    {
+     "tool": "search_recalls",
+     "asked": "Yokohama Avid Ascend GT"
+    }
+   ],
+   "usd": 0.0034057000000000002,
+   "title_match": {
+    "id": "12T025000",
+    "score": 0.41502273249048904,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "18T008000",
+   "kind": "tire",
+   "form": "full",
+   "title": "Conti Coach HA3 bus / motorcoach tire",
+   "brand": "Continental",
+   "text": "315/80R22.5, 157/154L. DOT A372 KWUU 0818. Steer position, 14/32. Off a retired charter bus. $175",
+   "right": [
+    "18T008000"
+   ],
+   "needs": [],
+   "plan": "Bus motorcoach tire: look in CPSC and NHTSA",
+   "answer": "pull",
+   "named": "18T008000",
+   "isRight": true,
+   "rule": "The product matches, and this very one is inside the recall.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "315/80R22.5",
+     "recall_words": "size 315/80R22.5 157/154 L"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Continental",
+     "recall_words": "Continental"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Conti Coach HA3",
+     "recall_words": "CONTI COACH HA3"
+    },
+    {
+     "kind": "size",
+     "listing_words": "315/80R22.5",
+     "recall_words": "315/80R22.5"
+    },
+    {
+     "kind": "made",
+     "listing_words": "0818",
+     "recall_words": "3517 through 1618"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.0052498,
+   "title_match": {
+    "id": "18T008000",
+    "score": 0.7746684209079266,
+    "isRight": true
+   }
+  },
+  {
+   "recall": "18T008000",
+   "kind": "tire",
+   "form": "other",
+   "title": "Continental ExtremeContact Sport 245/40ZR18",
+   "brand": "Continental",
+   "text": "Summer tires, one pair. 3118 date. One season of autocross, 5/32. 80 for both",
+   "right": [],
+   "needs": [],
+   "plan": "Continental ExtremeContact Sport tires pair: look in CPSC and NHTSA",
+   "answer": "check",
+   "named": "21T001000",
+   "isRight": false,
+   "rule": "The examiner passed it over, but code sees the same names on both sides.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Continental",
+     "recall_words": "Continental"
+    },
+    {
+     "kind": "name",
+     "listing_words": "extremecontact",
+     "recall_words": "extremecontact"
+    }
+   ],
+   "differences": [],
+   "dispute": {
+    "between": "models",
+    "examiner": "The only ExtremeContact tire in the notices is the DWS06, a different product line from the ExtremeContact Sport, and no notice names the Sport.",
+    "doubter": "The listing is an ExtremeContact Sport and the only ExtremeContact shown in the notice is the DWS06, but the notice's product list is cut off, so the Sport can't be ruled out."
+   },
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Continental ExtremeContact Sport"
+    },
+    {
+     "tool": "open_recall",
+     "asked": "21T001000"
+    }
+   ],
+   "usd": 0.0119662,
+   "title_match": {
+    "id": "21T001000",
+    "score": 0.18415383079555195,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "12E012000",
+   "kind": "equipment",
+   "form": "full",
+   "title": "Mitsubishi Lancer headlight, LH, new OEM",
+   "brand": "Mitsubishi",
+   "text": "Genuine dealer service part for a 2012 Lancer or 2012 Lancer Sportback, driver side. Bought over the parts counter January 2012 and never put on the car. Box is beat up, lamp is perfect.",
+   "right": [
+    "12E012000"
+   ],
+   "needs": [],
+   "plan": "Mitsubishi Lancer left headlight: look in CPSC and NHTSA",
+   "answer": "check",
+   "named": "12E012000",
+   "isRight": true,
+   "rule": "The recall covers only some units.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Mitsubishi",
+     "recall_words": "MITSUBISHI MOTORS NORTH AMERICA"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Lancer headlight",
+     "recall_words": "MODEL YEAR 2012 MITSUBISHI LANCER AND LANCER SPORTBACK"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.0069305,
+   "title_match": {
+    "id": "12E012000",
+    "score": 0.3187474588630884,
+    "isRight": true
+   }
+  },
+  {
+   "recall": "12E012000",
+   "kind": "equipment",
+   "form": "outside",
+   "title": "2004 Mitsubishi Lancer headlamp passenger side",
+   "brand": "Mitsubishi",
+   "text": "Used OEM, pulled from an 04 ES sedan. Fits 04-06. Lens slightly yellow, will polish out. All tabs good. $40",
+   "right": [],
+   "needs": [],
+   "plan": "Car headlamp, passenger side: look in CPSC and NHTSA",
+   "answer": "none",
+   "named": "12E012000",
+   "isRight": false,
+   "rule": "The doubter proved a different version.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Mitsubishi",
+     "recall_words": "Mitsubishi"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "version",
+     "listing_words": "pulled from an 04 ES sedan",
+     "recall_words": "SERVICE PARTS FOR MODEL YEAR 2012 MITSUBISHI LANCER AND LANCER SPORTBACK",
+     "why": "The listed headlamp is for an older 2004 Lancer, while the recall covers service headlamps for the 2012 model year."
+    }
+   ],
+   "dispute": {
+    "between": "code",
+    "examiner": "The only Mitsubishi Lancer headlamp recall covers 2012 model year service headlamps, while this listing is a 2004-06 Lancer headlamp, so it is a different product.",
+    "doubter": "This is a used 2004-era Lancer headlamp, not a service-part headlamp for the 2012 Lancer."
+   },
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Mitsubishi Lancer headlamp"
+    }
+   ],
+   "usd": 0.0073965,
+   "title_match": {
+    "id": "12E012000",
+    "score": 0.562309851472032,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "15E054000",
+   "kind": "equipment",
+   "form": "full",
+   "title": "MaxJax two post portable car lift",
+   "brand": "MaxJax",
+   "text": "Complete with pump, hoses, arms and anchors. P/N 17152001. Have the receipt from November 2014. Moving to a house w/o a garage. $1400, you haul.",
+   "right": [
+    "15E054000"
+   ],
+   "needs": [],
+   "plan": "two post car lift: look in CPSC and NHTSA",
+   "answer": "check",
+   "named": "15E054000",
+   "isRight": true,
+   "rule": "One fact is missing.",
+   "ask": "made",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "MaxJax",
+     "recall_words": "MAXJAX"
+    },
+    {
+     "kind": "name",
+     "listing_words": "two post portable car lift",
+     "recall_words": "PORTABLE TWO-POST LIFT"
+    },
+    {
+     "kind": "code",
+     "listing_words": "17152001",
+     "recall_words": "17152001"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.005091399999999999,
+   "title_match": {
+    "id": "15E054000",
+    "score": 0.6434607159831794,
+    "isRight": true
+   }
+  },
+  {
+   "recall": "15E054000",
+   "kind": "equipment",
+   "form": "outside",
+   "title": "Max Jax Lift (2 post, rolls away)",
+   "brand": "MaxJax",
+   "text": "Bought new in August 2019, used on two project cars. Everything included plus a spare set of rubber pads. Will demo. Asking 1,800",
+   "right": [],
+   "needs": [],
+   "plan": "two-post car lift: look in CPSC and NHTSA",
+   "answer": "none",
+   "named": "15E054000",
+   "isRight": false,
+   "rule": "The doubter proved a different version.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "MaxJax",
+     "recall_words": "MAXJAX"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "version",
+     "listing_words": "Bought new in August 2019",
+     "recall_words": "sold between September 2, 2014, to January 15, 2015",
+     "why": "A lift bought new in 2019 was sold well after the recalled sales period and after the recall was announced."
+    }
+   ],
+   "dispute": {
+    "between": "models",
+    "examiner": "Same brand and product line (MaxJax portable two-post automatic car lift), but the recall covers only lifts sold September 2014 to January 2015 and the listing says bought August 2019, so the date may not fit.",
+    "doubter": "The seller says this lift was bought new in August 2019, years after the affected lifts were sold."
+   },
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "MaxJax portable two-post lift"
+    }
+   ],
+   "usd": 0.0084178,
+   "title_match": {
+    "id": "15E054000",
+    "score": 0.44081534978847814,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "24E109000",
+   "kind": "equipment",
+   "form": "full",
+   "title": "Mopar rear camera module 68598674AF",
+   "brand": "Mopar",
+   "text": "Backup camera module, new, open bag. Ordered for a customer who never came back. Part no. 68598674AF. No returns on electronics.",
+   "right": [
+    "24E109000"
+   ],
+   "needs": [],
+   "plan": "Mopar rear backup camera module: look in CPSC and NHTSA",
+   "answer": "pull",
+   "named": "24E109000",
+   "isRight": true,
+   "rule": "The product matches, and this very one is inside the recall, by its model number.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Mopar",
+     "recall_words": "Mopar"
+    },
+    {
+     "kind": "name",
+     "listing_words": "rear camera module",
+     "recall_words": "REARVIEW CAMERA MODULE"
+    },
+    {
+     "kind": "code",
+     "listing_words": "68598674AF",
+     "recall_words": "68598674AF"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.005488,
+   "title_match": {
+    "id": "24E109000",
+    "score": 0.4553979160500018,
+    "isRight": true
+   }
+  },
+  {
+   "recall": "24E109000",
+   "kind": "equipment",
+   "form": "other",
+   "title": "Mopar oil filter 68191349AC, lot of 3",
+   "brand": "Mopar",
+   "text": "Cartridge type for the 3.6 Pentastar. Sealed boxes, sold the Jeep. $18 for three",
+   "right": [],
+   "needs": [],
+   "plan": "Mopar oil filter cartridge: look in CPSC and NHTSA",
+   "answer": "none",
+   "named": "",
+   "isRight": false,
+   "rule": "No recall was named for this item.",
+   "ask": "",
+   "facts": [],
+   "differences": [],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Mopar oil filter 68191349AC"
+    }
+   ],
+   "usd": 0.0013355000000000003,
+   "title_match": {
+    "id": "17E044000",
+    "score": 0.2576265496262788,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "10E008000",
+   "kind": "equipment",
+   "form": "silent",
+   "title": "ACC carbon fiber half shell motorcycle helmet M/L",
+   "brand": "ACC",
+   "text": "Advanced Carbon Composites EXT series, the low profile one. DOT sticker on back. Glossy carbon weave, liner clean, chin strap good. $75",
+   "right": [
+    "10E008000",
+    "10E012000"
+   ],
+   "needs": [
+    "model"
+   ],
+   "plan": "Carbon fiber motorcycle helmet: look in CPSC and NHTSA",
+   "answer": "check",
+   "named": "10E012000",
+   "isRight": true,
+   "rule": "One fact is missing.",
+   "ask": "model",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "ACC",
+     "recall_words": "ADVANCED CARBON COMPOSITES (ACC)"
+    },
+    {
+     "kind": "look",
+     "listing_words": "M/L",
+     "recall_words": "SIZES S/M, M/L, AND L/XL"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.0065874,
+   "title_match": {
+    "id": "05E034000",
+    "score": 0.34398289239688845,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "10E008000",
+   "kind": "equipment",
+   "form": "other",
+   "title": "Shoei RF-1200 full face, medium",
+   "brand": "Shoei",
+   "text": "Matte black. Date inside the EPS says 03/2016. Two shields, clear + dark smoke. Never dropped. $120",
+   "right": [],
+   "needs": [],
+   "plan": "Full face motorcycle helmet: look in CPSC and NHTSA",
+   "answer": "none",
+   "named": "",
+   "isRight": false,
+   "rule": "No recall was named for this item.",
+   "ask": "",
+   "facts": [],
+   "differences": [],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Shoei RF-1200 helmet"
+    }
+   ],
+   "usd": 0.001556,
+   "title_match": {
+    "id": "16E003000",
+    "score": 0.16423136584723563,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "23E062000",
+   "kind": "equipment",
+   "form": "silent",
+   "title": "2 burner drop-in cooktop, SDS2, out of an Outfitter Caribou Lite camper",
+   "brand": "",
+   "text": "Propane, pulled from an Outfitter Manufacturing pop up truck camper when the galley got redone. Knobs and grate included. Didn't note the camper year or the number on the cooktop tag. $60",
+   "right": [
+    "23E062000",
+    "23E002000",
+    "22E035000"
+   ],
+   "needs": [
+    "model",
+    "made"
+   ],
+   "plan": "2 burner drop-in propane cooktop: look in CPSC and NHTSA",
+   "answer": "pull",
+   "named": "23E062000",
+   "isRight": true,
+   "rule": "The product matches, and this very one is inside the recall, by its model number.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Outfitter Manufacturing pop up truck camper",
+     "recall_words": "Outfitter Manufacturing (Outfitter)"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Outfitter Caribou Lite camper",
+     "recall_words": "Caribou Lite 6.5, Caribou Lite 8"
+    },
+    {
+     "kind": "code",
+     "listing_words": "SDS2",
+     "recall_words": "SDS2"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.0064081,
+   "title_match": {
+    "id": "22E035000",
+    "score": 0.3578929140977719,
+    "isRight": true
+   }
+  },
+  {
+   "recall": "23E062000",
+   "kind": "equipment",
+   "form": "other",
+   "title": "True Induction double burner cooktop TI-2B",
+   "brand": "True Induction",
+   "text": "Electric, 120V, side by side. Was in our van build. Glass has no chips. Works with magnetic pans only. $80",
+   "right": [],
+   "needs": [],
+   "plan": "Induction double burner cooktop: look in CPSC",
+   "answer": "none",
+   "named": "",
+   "isRight": false,
+   "rule": "No recall was named for this item.",
+   "ask": "",
+   "facts": [],
+   "differences": [],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "True Induction TI-2B cooktop"
+    }
+   ],
+   "usd": 0.0011108000000000001,
+   "title_match": {
+    "id": "22E035000",
+    "score": 0.27643926863827456,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "19E004000",
+   "kind": "equipment",
+   "form": "silent",
+   "title": "WSB SC101 half helmet flat black",
+   "brand": "WSB",
+   "text": "Size L. Shorty style with quick release strap, comes with the drawstring bag. Worn a handful of times.",
+   "right": [
+    "19E004000"
+   ],
+   "needs": [
+    "made"
+   ],
+   "plan": "half motorcycle helmet: look in CPSC and NHTSA",
+   "answer": "check",
+   "named": "19E004000",
+   "isRight": true,
+   "rule": "One fact is missing.",
+   "ask": "made",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "WSB",
+     "recall_words": "WSB Inc"
+    },
+    {
+     "kind": "name",
+     "listing_words": "sc101",
+     "recall_words": "sc101"
+    },
+    {
+     "kind": "code",
+     "listing_words": "SC101",
+     "recall_words": "SC101"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.0045004,
+   "title_match": {
+    "id": "19E004000",
+    "score": 0.892963887479496,
+    "isRight": true
+   }
+  },
+  {
+   "recall": "19E004000",
+   "kind": "equipment",
+   "form": "outside",
+   "title": "SC101 motorcycle half helmet, XL",
+   "brand": "WSB",
+   "text": "Gloss black WSB. Inside label: model SC101, mfg date 09/2019. New old stock, tags on. $35",
+   "right": [],
+   "needs": [],
+   "plan": "motorcycle half helmet: look in CPSC and NHTSA",
+   "answer": "none",
+   "named": "19E004000",
+   "isRight": false,
+   "rule": "It was made outside the recalled dates.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "model SC101",
+     "recall_words": "certain SC101 half-helmets"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "WSB",
+     "recall_words": "WSB Inc (WSB)"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "made",
+     "listing_words": "09/2019",
+     "recall_words": "January 1, 2018 to January 31, 2018",
+     "why": ""
+    },
+    {
+     "kind": "made",
+     "listing_words": "09/2019",
+     "recall_words": "filed 2019-01-06",
+     "why": ""
+    }
+   ],
+   "looked": [],
+   "usd": 0.0009116,
+   "title_match": {
+    "id": "19E004000",
+    "score": 0.8706655123445284,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "20E077000",
+   "kind": "equipment",
+   "form": "full",
+   "title": "Diode Dynamics SL1 LED headlight bulbs (pair)",
+   "brand": "Diode Dynamics",
+   "text": "Box says DD0218P. Installed one weekend then I sold the truck. Super bright white. $70 shipped",
+   "right": [
+    "20E077000"
+   ],
+   "needs": [],
+   "plan": "LED headlight bulbs pair: look in CPSC and NHTSA",
+   "answer": "pull",
+   "named": "20E077000",
+   "isRight": true,
+   "rule": "The product matches, and this very one is inside the recall, by its model number.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Diode Dynamics",
+     "recall_words": "Diode Dynamics, LLC"
+    },
+    {
+     "kind": "name",
+     "listing_words": "SL1 LED headlight bulbs",
+     "recall_words": "SL1 LED replacement headlamp bulbs"
+    },
+    {
+     "kind": "code",
+     "listing_words": "DD0218P",
+     "recall_words": "DD0218P"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.0053104,
+   "title_match": {
+    "id": "20E077000",
+    "score": 0.8131045879584913,
+    "isRight": true
+   }
+  },
+  {
+   "recall": "20E077000",
+   "kind": "equipment",
+   "form": "outside",
+   "title": "SL1 LED bulbs H9 - Diode Dynamics DD0408P",
+   "brand": "Diode Dynamics",
+   "text": "One pair, H9 size, sealed. Wrong fitment for my car and past the return window. 75",
+   "right": [],
+   "needs": [],
+   "plan": "H9 LED headlight bulbs: look in CPSC and NHTSA",
+   "answer": "none",
+   "named": "20E077000",
+   "isRight": false,
+   "rule": "Its model number is not one the notice lists.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Diode Dynamics",
+     "recall_words": "Diode Dynamics"
+    },
+    {
+     "kind": "name",
+     "listing_words": "sl1 led",
+     "recall_words": "sl1 led"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "model",
+     "listing_words": "DD0408P",
+     "recall_words": "DD0215P, DD0216P, DD0217P, DD0218P",
+     "why": ""
+    }
+   ],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Diode Dynamics SL1 LED H9 DD0408P"
+    }
+   ],
+   "usd": 0.0017051,
+   "title_match": {
+    "id": "20E077000",
+    "score": 0.6780817011213199,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "13E037000",
+   "kind": "equipment",
+   "form": "silent",
+   "title": "Kuryakyn handlebar risers for Goldwing GL1800",
+   "brand": "Kuryakyn",
+   "text": "Chrome, moves the bars up and back. Off my buddy's Wing. Hardware in a baggie. No box or paperwork. $55",
+   "right": [
+    "13E037000"
+   ],
+   "needs": [
+    "model",
+    "made"
+   ],
+   "plan": "Motorcycle handlebar risers: look in CPSC and NHTSA",
+   "answer": "check",
+   "named": "13E037000",
+   "isRight": true,
+   "rule": "One fact is missing.",
+   "ask": "model",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Kuryakyn handlebar risers",
+     "recall_words": "Kuryakyn Holdings, LLC recalls KURYAKYN 7437"
+    },
+    {
+     "kind": "name",
+     "listing_words": "handlebar risers",
+     "recall_words": "HANDLEBAR RISERS"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.0061499,
+   "title_match": {
+    "id": "11E054000",
+    "score": 0.5786411602105599,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "13E037000",
+   "kind": "equipment",
+   "form": "other",
+   "title": "Kuryakyn Tri-Line horn cover, chrome",
+   "brand": "Kuryakyn",
+   "text": "For Harley Big Twin with the stock cowbell horn. Tiny scratch at the bottom edge you can't see mounted. $30",
+   "right": [],
+   "needs": [],
+   "plan": "Chrome motorcycle horn cover: look in CPSC and NHTSA",
+   "answer": "none",
+   "named": "13E033000",
+   "isRight": false,
+   "rule": "The doubter proved a different product.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Kuryakyn",
+     "recall_words": "Kuryakyn"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "product",
+     "listing_words": "Tri-Line horn cover",
+     "recall_words": "motorcycle backrests",
+     "why": "The listing is a horn cover, but the recall covers backrests."
+    }
+   ],
+   "dispute": {
+    "between": "code",
+    "examiner": "No notice names Kuryakyn horn covers; the only horn-cover notice is Harley-Davidson's 1998 recall of its own 1992-1999 custom horn covers, a different maker and product.",
+    "doubter": "This is a chrome horn cover, not one of the recalled backrests, even though Kuryakyn makes both."
+   },
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Kuryakyn horn cover"
+    }
+   ],
+   "usd": 0.0065857,
+   "title_match": {
+    "id": "11E054000",
+    "score": 0.2658953689947451,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "26E088000",
+   "kind": "equipment",
+   "form": "silent",
+   "title": "Ford integrated park module, Lincoln Nautilus",
+   "brand": "Ford",
+   "text": "IPM for the current body Nautilus with the hybrid trans. New replacement part, shop ordered two and needed one. No box. $90 obo",
+   "right": [
+    "26E088000"
+   ],
+   "needs": [
+    "model",
+    "made"
+   ],
+   "plan": "Ford integrated park module: look in CPSC and NHTSA",
+   "answer": "check",
+   "named": "26E088000",
+   "isRight": true,
+   "rule": "One fact is missing.",
+   "ask": "model",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Ford",
+     "recall_words": "Ford Motor Company"
+    },
+    {
+     "kind": "name",
+     "listing_words": "integrated park module",
+     "recall_words": "INTEGRATED PARK MODULE"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.0064434,
+   "title_match": {
+    "id": "26E046000",
+    "score": 0.5294042916471476,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "26E088000",
+   "kind": "equipment",
+   "form": "other",
+   "title": "Motorcraft cabin air filter",
+   "brand": "Motorcraft",
+   "text": "For 2021 F-150. Still in the plastic. Have 4 at $10 each.",
+   "right": [],
+   "needs": [],
+   "plan": "Motorcraft cabin air filter: look in CPSC and NHTSA",
+   "answer": "none",
+   "named": "",
+   "isRight": false,
+   "rule": "No recall was named for this item.",
+   "ask": "",
+   "facts": [],
+   "differences": [],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Motorcraft cabin air filter F-150"
+    }
+   ],
+   "usd": 0.0015149,
+   "title_match": {
+    "id": "15E014000",
+    "score": 0.3387913650548867,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "17E043000",
+   "kind": "equipment",
+   "form": "full",
+   "title": "VMAC Underhood 150 air compressor kit",
+   "brand": "VMAC",
+   "text": "For 2017 Ford with the 6.2L gas V8. Kit no. V910022. Complete with mounting kit, water pump and tank, bought for a service body that got cancelled. Crate opened, nothing installed.",
+   "right": [
+    "17E043000"
+   ],
+   "needs": [],
+   "plan": "VMAC Underhood 150 air compressor kit: look in CPSC and NHTSA",
+   "answer": "check",
+   "named": "17E043000",
+   "isRight": true,
+   "rule": "One fact is missing.",
+   "ask": "made",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "VMAC",
+     "recall_words": "VMAC Global Technology Inc"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Underhood 150 air compressor kit",
+     "recall_words": "VR 150 Underhood Air Compressors"
+    },
+    {
+     "kind": "look",
+     "listing_words": "2017 Ford with the 6.2L gas V8",
+     "recall_words": "2017 Ford 6.2L V8 trucks"
+    },
+    {
+     "kind": "code",
+     "listing_words": "V910022",
+     "recall_words": "V910022"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.005339300000000001,
+   "title_match": {
+    "id": "17E043000",
+    "score": 0.845321172565558,
+    "isRight": true
+   }
+  },
+  {
+   "recall": "17E043000",
+   "kind": "equipment",
+   "form": "outside",
+   "title": "VMAC underhood 70 CFM compressor, Ram 5500",
+   "brand": "VMAC",
+   "text": "Used, came off a 2014 Ram 5500 6.7 Cummins mechanics truck. 2,100 hrs on the controller. Bracket for that engine only. $1,500",
+   "right": [],
+   "needs": [],
+   "plan": "VMAC underhood air compressor: look in CPSC and NHTSA",
+   "answer": "none",
+   "named": "17E043000",
+   "isRight": false,
+   "rule": "The doubter proved a different version.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "VMAC",
+     "recall_words": "VMAC"
+    },
+    {
+     "kind": "name",
+     "listing_words": "underhood",
+     "recall_words": "underhood"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "version",
+     "listing_words": "Ram 5500 6.7 Cummins",
+     "recall_words": "2017 Ford 6.2L V8 trucks",
+     "why": "The listed compressor setup was on a Ram with a Cummins engine, while the recall covers units sold for a Ford V8."
+    }
+   ],
+   "dispute": {
+    "between": "code",
+    "examiner": "The only VMAC notice covers VR 70 compressors (V900122) sold for 2017 Ford 6.2L V8 trucks with a VMAC mounting kit. This listing is a used compressor with a bracket for a 2014 Ram 5500 6.7 Cummins, a different vehicle and mounting kit.",
+    "doubter": "This compressor came off a Ram 6.7 Cummins with a bracket for that engine only, but the recall covers units sold for 2017 Ford 6.2L V8 trucks."
+   },
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "VMAC underhood air compressor Ram Cummins"
+    }
+   ],
+   "usd": 0.0080998,
+   "title_match": {
+    "id": "17E043000",
+    "score": 0.6615288835791658,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "17E040000",
+   "kind": "equipment",
+   "form": "full",
+   "title": "Carli adjustable track bar Ram 2500",
+   "brand": "Carli Suspension",
+   "text": "CS-DPRB03. Ran it about a year on a 2016 lifted 4x4, got it with the kit in fall 2016. Powder coat has rock chips. $200",
+   "right": [
+    "17E040000"
+   ],
+   "needs": [],
+   "plan": "adjustable track bar: look in CPSC and NHTSA",
+   "answer": "check",
+   "named": "17E040000",
+   "isRight": true,
+   "rule": "One fact is missing.",
+   "ask": "made",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Carli Suspension",
+     "recall_words": "Carli Suspension"
+    },
+    {
+     "kind": "name",
+     "listing_words": "adjustable track bar",
+     "recall_words": "adjustable track bars"
+    },
+    {
+     "kind": "code",
+     "listing_words": "CS-DPRB03",
+     "recall_words": "CS-DPRB03"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.0049215000000000005,
+   "title_match": {
+    "id": "17E040000",
+    "score": 0.5003164380144763,
+    "isRight": true
+   }
+  },
+  {
+   "recall": "17E040000",
+   "kind": "equipment",
+   "form": "other",
+   "title": "Carli Suspension 3\" front coils, Ram diesel",
+   "brand": "Carli Suspension",
+   "text": "Pair of front coil springs, linear rate, 20k miles. Went back to stock height for towing. No sag. $175 pair",
+   "right": [],
+   "needs": [],
+   "plan": "Front suspension coil springs pair: look in CPSC and NHTSA",
+   "answer": "none",
+   "named": "",
+   "isRight": false,
+   "rule": "No recall was named for this item.",
+   "ask": "",
+   "facts": [],
+   "differences": [],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Carli Suspension coil springs"
+    }
+   ],
+   "usd": 0.001108,
+   "title_match": {
+    "id": "17E040000",
+    "score": 0.5319126631530381,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "26E090000",
+   "kind": "equipment",
+   "form": "full",
+   "title": "LiquidSpring 4in lift kit for Ford F600",
+   "brand": "LiquidSpring",
+   "text": "New on pallet, MORryde label. PN DS155FS4-L4MTE. Purchased Feb 2026 for a build that went another way. Pick up with a trailer.",
+   "right": [
+    "26E090000"
+   ],
+   "needs": [],
+   "plan": "4in lift kit Ford F600: look in CPSC and NHTSA",
+   "answer": "check",
+   "named": "26E090000",
+   "isRight": true,
+   "rule": "One fact is missing.",
+   "ask": "made",
+   "facts": [
+    {
+     "kind": "look",
+     "listing_words": "4in lift kit",
+     "recall_words": "4 inch lift kits"
+    },
+    {
+     "kind": "code",
+     "listing_words": "DS155FS4-L4MTE",
+     "recall_words": "DS155FS4-L4MTE"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.0053877000000000005,
+   "title_match": {
+    "id": "F-1749-2018",
+    "score": 0.32295067955342804,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "26E090000",
+   "kind": "equipment",
+   "form": "other",
+   "title": "Timbren SES rear helper springs, F-350",
+   "brand": "Timbren",
+   "text": "Rubber load helpers, bolt on. Used two seasons with a camper. All brackets there. $90",
+   "right": [],
+   "needs": [],
+   "plan": "Rear helper springs for truck: look in CPSC and NHTSA",
+   "answer": "none",
+   "named": "",
+   "isRight": false,
+   "rule": "No recall was named for this item.",
+   "ask": "",
+   "facts": [],
+   "differences": [],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Timbren SES helper springs"
+    }
+   ],
+   "usd": 0.0014316,
+   "title_match": {
+    "id": "26490",
+    "score": 0.19833938866350148,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "F-0749-2021",
+   "kind": "food",
+   "form": "full",
+   "title": "Conah organic enoki mushrooms 200g",
+   "brand": "Conah",
+   "text": "Clear pack w/ orange bottom, 7.05 oz. UPC 851511007701. Nothing else stamped on the bag, no lot or date. In the cooler, 2 for $3",
+   "right": [
+    "F-0749-2021"
+   ],
+   "needs": [],
+   "plan": "organic enoki mushrooms: look in CPSC and FDA",
+   "answer": "pull",
+   "named": "F-0749-2021",
+   "isRight": true,
+   "rule": "Two separate facts match, and the notice names no lot.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "UPC 851511007701",
+     "recall_words": "UPC 8 51511 00770 1"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Conah",
+     "recall_words": "Conah Organic Enoki Mushrooms"
+    },
+    {
+     "kind": "name",
+     "listing_words": "organic enoki mushrooms 200g",
+     "recall_words": "Conah Organic Enoki Mushrooms; 200 g (7.05 oz.)"
+    },
+    {
+     "kind": "look",
+     "listing_words": "Clear pack w/ orange bottom",
+     "recall_words": "clear package with orange bottom"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.0053409,
+   "title_match": {
+    "id": "F-0749-2021",
+    "score": 0.5959621024837062,
+    "isRight": true
+   }
+  },
+  {
+   "recall": "F-0749-2021",
+   "kind": "food",
+   "form": "other",
+   "title": "Hokto bunashimeji brown beech mushrooms",
+   "brand": "Hokto",
+   "text": "3.5 oz pack, organic, grown in California. Keep cold. $1.99",
+   "right": [],
+   "needs": [],
+   "plan": "bunashimeji brown beech mushrooms: look in CPSC and FDA",
+   "answer": "none",
+   "named": "F-0770-2021",
+   "isRight": false,
+   "rule": "The doubter proved a different brand.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "name",
+     "listing_words": "beech",
+     "recall_words": "beech"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "brand",
+     "listing_words": "Hokto",
+     "recall_words": "Beech-Nut brand",
+     "why": "The listing is made under the Hokto brand, not Beech-Nut."
+    },
+    {
+     "kind": "product",
+     "listing_words": "bunashimeji brown beech mushrooms",
+     "recall_words": "Single Grain Rice Baby Cereal",
+     "why": "The listing is fresh mushrooms, not rice baby cereal."
+    }
+   ],
+   "dispute": {
+    "between": "code",
+    "examiner": "No notice names Hokto or its brown beech (bunashimeji) mushrooms; the beech-named notices are other makers' products.",
+    "doubter": "These are Hokto beech mushrooms, not Beech-Nut rice baby cereal; only the word \"beech\" is shared."
+   },
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Hokto mushrooms"
+    }
+   ],
+   "usd": 0.0064897999999999996,
+   "title_match": {
+    "id": "F-0770-2021",
+    "score": 0.17301034383595465,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "F-1166-2024",
+   "kind": "food",
+   "form": "full",
+   "title": "H&Natural Brazil Seed, 30 pcs",
+   "brand": "H&Natural",
+   "text": "Semilla de Brasil, 30 day supply, the small black bottle. EXP 03/24 on the label, no lot number. Closeout $4",
+   "right": [
+    "F-1166-2024"
+   ],
+   "needs": [],
+   "plan": "Brazil seed dietary supplement: look in CPSC and FDA",
+   "answer": "check",
+   "named": "F-1166-2024",
+   "isRight": true,
+   "rule": "Only one matching fact, and pulling an item takes two.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "name",
+     "listing_words": "Brazil Seed, 30 pcs",
+     "recall_words": "BRAZIL SEED 30 PIECES"
+    },
+    {
+     "kind": "look",
+     "listing_words": "small black bottle",
+     "recall_words": "BLACK BOTTLE"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.0050343,
+   "title_match": {
+    "id": "F-1164-2024",
+    "score": 0.5010865823602565,
+    "isRight": true
+   }
+  },
+  {
+   "recall": "F-1166-2024",
+   "kind": "food",
+   "form": "outside",
+   "title": "Semilla de Brasil H&NATURAL 30 piezas",
+   "brand": "H&Natural",
+   "text": "Brazil seed, black bottle, 5 g. Exp. 11/27. Sealed. $12.99",
+   "right": [],
+   "needs": [],
+   "plan": "Brazil seed dietary supplement: look in CPSC and FDA",
+   "answer": "check",
+   "named": "F-1166-2024",
+   "isRight": false,
+   "rule": "Only one matching fact, and pulling an item takes two.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "name",
+     "listing_words": "Semilla de Brasil",
+     "recall_words": "SEMILLA DE BRASIL"
+    },
+    {
+     "kind": "look",
+     "listing_words": "black bottle",
+     "recall_words": "BLACK BOTTLE"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.0056039,
+   "title_match": {
+    "id": "F-1169-2024",
+    "score": 0.5459288531136356,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "H-0702-2026",
+   "kind": "food",
+   "form": "full",
+   "title": "Walker Honey raspberry whipped honey 11oz",
+   "brand": "Walker Honey Co",
+   "text": "Also sold as Raspberry Creamed Honey, same bar code 671333101322. Packed 01/14/2026. Good on biscuits. $9",
+   "right": [
+    "H-0702-2026"
+   ],
+   "needs": [],
+   "plan": "Raspberry whipped honey: look in CPSC and FDA",
+   "answer": "check",
+   "named": "H-0702-2026",
+   "isRight": true,
+   "rule": "One fact is missing.",
+   "ask": "best",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "same bar code 671333101322",
+     "recall_words": "UPC Code: 671333101322"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Walker Honey Co",
+     "recall_words": "Walker Honey Co recalls"
+    },
+    {
+     "kind": "name",
+     "listing_words": "raspberry whipped",
+     "recall_words": "raspberry whipped"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.0051601,
+   "title_match": {
+    "id": "H-0702-2026",
+    "score": 0.4175991799365572,
+    "isRight": true
+   }
+  },
+  {
+   "recall": "H-0702-2026",
+   "kind": "food",
+   "form": "other",
+   "title": "Cox's raspberry creamed honey",
+   "brand": "Cox's Honey",
+   "text": "Utah honey, spreadable, tub. Best by 09/2027. Local gift basket leftovers, $8 each",
+   "right": [],
+   "needs": [],
+   "plan": "raspberry creamed honey: look in CPSC and FDA",
+   "answer": "none",
+   "named": "H-0705-2026",
+   "isRight": false,
+   "rule": "The doubter proved a different brand.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "name",
+     "listing_words": "creamed honey",
+     "recall_words": "creamed honey"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "brand",
+     "listing_words": "Cox's Honey",
+     "recall_words": "Walker Honey Co",
+     "why": "The listing names a different honey maker."
+    },
+    {
+     "kind": "product",
+     "listing_words": "raspberry creamed honey",
+     "recall_words": "Pecan Creamed Honey",
+     "why": "The listing is raspberry flavor, while the recall covers pecan."
+    },
+    {
+     "kind": "version",
+     "listing_words": "tub",
+     "recall_words": "Packaged in Glass jars",
+     "why": "The listing is in a tub, not a glass jar."
+    }
+   ],
+   "dispute": {
+    "between": "code",
+    "examiner": "The listing is Cox's Honey, but the only raspberry creamed honey recall is from Walker Honey Co, a different maker, and no Cox's Honey notice came up in the search.",
+    "doubter": "This is Cox's raspberry creamed honey in a tub, not Walker Honey Co's pecan honey in glass jars."
+   },
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Cox's Honey raspberry creamed honey"
+    }
+   ],
+   "usd": 0.0089484,
+   "title_match": {
+    "id": "H-0702-2026",
+    "score": 0.3442242648431303,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "F-0663-2025",
+   "kind": "food",
+   "form": "full",
+   "title": "Jinga glass noodles with vegetables, 8 oz",
+   "brand": "Jinga",
+   "text": "Ready to eat japchae style, refrigerated tray. Use by 3/15/2025. $5.49",
+   "right": [
+    "F-0663-2025"
+   ],
+   "needs": [],
+   "plan": "Japchae glass noodles with vegetables: look in CPSC and FDA",
+   "answer": "check",
+   "named": "F-0663-2025",
+   "isRight": true,
+   "rule": "One fact is missing.",
+   "ask": "lot",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Jinga",
+     "recall_words": "Jinga"
+    },
+    {
+     "kind": "name",
+     "listing_words": "glass noodles with vegetables",
+     "recall_words": "Glass Noodles with vegetables"
+    },
+    {
+     "kind": "look",
+     "listing_words": "8 oz",
+     "recall_words": "8 oz."
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.00503,
+   "title_match": {
+    "id": "F-0663-2025",
+    "score": 0.7013647844236968,
+    "isRight": true
+   }
+  },
+  {
+   "recall": "F-0663-2025",
+   "kind": "food",
+   "form": "other",
+   "title": "Ottogi sweet potato starch noodles (dangmyeon) 500g",
+   "brand": "Ottogi",
+   "text": "Dry vermicelli for japchae. BB 2027.04.18. Shelf 6. $4.25/bag",
+   "right": [],
+   "needs": [],
+   "plan": "sweet potato starch noodles: look in CPSC and FDA",
+   "answer": "none",
+   "named": "F-1058-2019",
+   "isRight": false,
+   "rule": "Its date is not one the notice lists.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Ottogi",
+     "recall_words": "Ottogi"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "best",
+     "listing_words": "2027.04.18",
+     "recall_words": "BEFORE JAN.15.2019, BEFORE NOV.21.2019",
+     "why": ""
+    }
+   ],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Ottogi sweet potato noodles dangmyeon"
+    }
+   ],
+   "usd": 0.0014913,
+   "title_match": {
+    "id": "F-0697-2018",
+    "score": 0.28041565191635937,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "F-0652-2021",
+   "kind": "food",
+   "form": "silent",
+   "title": "Genpak Bake n Show oven ready trays 16 oz",
+   "brand": "Genpak",
+   "text": "Black plastic food trays, go from freezer to oven. Partial case from a caterer closing down, around 200 count. $20",
+   "right": [
+    "F-0652-2021"
+   ],
+   "needs": [
+    "model"
+   ],
+   "plan": "Black plastic oven food trays: look in CPSC",
+   "answer": "none",
+   "named": "",
+   "isRight": false,
+   "rule": "No recall was named for this item.",
+   "ask": "",
+   "facts": [],
+   "differences": [],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Genpak Bake n Show oven ready trays"
+    }
+   ],
+   "usd": 0.0014018,
+   "title_match": {
+    "id": "F-0652-2021",
+    "score": 0.7347607651261643,
+    "isRight": true
+   }
+  },
+  {
+   "recall": "F-0652-2021",
+   "kind": "food",
+   "form": "outside",
+   "title": "Bake N Show mini muffin trays, 12 cavity",
+   "brand": "Genpak",
+   "text": "Genpak item 55312, black, oven safe. Sleeve of 100. Bakery surplus, $12",
+   "right": [],
+   "needs": [],
+   "plan": "mini muffin baking tray: look in CPSC",
+   "answer": "none",
+   "named": "",
+   "isRight": false,
+   "rule": "No recall was named for this item.",
+   "ask": "",
+   "facts": [],
+   "differences": [],
+   "looked": [],
+   "usd": 0.0004946,
+   "title_match": {
+    "id": "F-0649-2021",
+    "score": 0.6890426362620069,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "F-0969-2023",
+   "kind": "food",
+   "form": "silent",
+   "title": "Vital Proteins Collagen Peptides 24 oz tub",
+   "brand": "Vital Proteins",
+   "text": "Unflavored, the big blue plastic canister. Factory sealed. Wife switched brands. $22",
+   "right": [
+    "F-0969-2023"
+   ],
+   "needs": [
+    "lot",
+    "best"
+   ],
+   "plan": "Collagen peptides protein powder: look in CPSC and FDA",
+   "answer": "check",
+   "named": "F-0969-2023",
+   "isRight": true,
+   "rule": "One fact is missing.",
+   "ask": "lot",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Vital Proteins",
+     "recall_words": "Vital Proteins"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Collagen Peptides",
+     "recall_words": "Vital Proteins Collagen Peptides"
+    },
+    {
+     "kind": "look",
+     "listing_words": "big blue plastic canister",
+     "recall_words": "retail 24oz plastic canister"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.005205899999999999,
+   "title_match": {
+    "id": "F-0969-2023",
+    "score": 0.7538582771759708,
+    "isRight": true
+   }
+  },
+  {
+   "recall": "F-0969-2023",
+   "kind": "food",
+   "form": "outside",
+   "title": "Collagen Peptides, Vital Proteins, 24oz",
+   "brand": "Vital Proteins",
+   "text": "Unopened canister. Bottom reads 31842207HB, best by 11-21-2028. $25 or 2/45",
+   "right": [],
+   "needs": [],
+   "plan": "Collagen peptides canister: look in CPSC and FDA",
+   "answer": "none",
+   "named": "F-0969-2023",
+   "isRight": false,
+   "rule": "Its lot is not one the notice lists.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Vital Proteins",
+     "recall_words": "Vital Proteins"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Collagen Peptides",
+     "recall_words": "Vital Proteins Collagen Peptides"
+    },
+    {
+     "kind": "look",
+     "listing_words": "24oz",
+     "recall_words": "retail 24oz plastic canister"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "lot",
+     "listing_words": "31842207HB",
+     "recall_words": "30095993HA",
+     "why": ""
+    }
+   ],
+   "looked": [],
+   "usd": 0.0013243,
+   "title_match": {
+    "id": "F-0969-2023",
+    "score": 0.8994510592827093,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "F-0542-2024",
+   "kind": "food",
+   "form": "silent",
+   "title": "Wilcox Premium Chocolate Chip ice cream",
+   "brand": "Wilcox",
+   "text": "Vermont made. 1.5 qt tubs in the chest freezer by the register. $6.99",
+   "right": [
+    "F-0542-2024"
+   ],
+   "needs": [
+    "best"
+   ],
+   "plan": "chocolate chip ice cream: look in CPSC and FDA",
+   "answer": "check",
+   "named": "F-0542-2024",
+   "isRight": true,
+   "rule": "One fact is missing.",
+   "ask": "best",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Wilcox",
+     "recall_words": "WILCOX ICE CREAM"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Premium Chocolate Chip",
+     "recall_words": "Premium Chocolate Chip"
+    },
+    {
+     "kind": "look",
+     "listing_words": "1.5 qt tubs",
+     "recall_words": "1.5QT"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.0043377,
+   "title_match": {
+    "id": "F-0509-2024",
+    "score": 0.9001056596107168,
+    "isRight": true
+   }
+  },
+  {
+   "recall": "F-0542-2024",
+   "kind": "food",
+   "form": "other",
+   "title": "Perry's Mint Ting-A-Ling 1.5 qt",
+   "brand": "Perry's Ice Cream",
+   "text": "Mint ice cream with choc flakes. Best by 08/2027. 5.49 or two for 10",
+   "right": [],
+   "needs": [],
+   "plan": "Mint ice cream with chocolate flakes: look in CPSC and FDA",
+   "answer": "none",
+   "named": "",
+   "isRight": false,
+   "rule": "No recall was named for this item.",
+   "ask": "",
+   "facts": [],
+   "differences": [],
+   "looked": [],
+   "usd": 0.0005742,
+   "title_match": {
+    "id": "F-0518-2024",
+    "score": 0.28424773027986466,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "F-0833-2022",
+   "kind": "food",
+   "form": "full",
+   "title": "Blueberry paczki 4 pk",
+   "brand": "Chicago Sweet Connections",
+   "text": "Clear clamshell of four, Chicago Sweet Connections bakery. UPC 4104902417. Fat Tuesday special $5.99",
+   "right": [
+    "F-0833-2022"
+   ],
+   "needs": [],
+   "plan": "Blueberry paczki four-pack: look in CPSC and FDA",
+   "answer": "pull",
+   "named": "F-0833-2022",
+   "isRight": true,
+   "rule": "Two separate facts match, and the notice names no lot.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "UPC 4104902417",
+     "recall_words": "Codes: UPC 4104902417"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Chicago Sweet Connections",
+     "recall_words": "Chicago Sweet Connections, Inc. recalls Chicago Sweet Connections"
+    },
+    {
+     "kind": "look",
+     "listing_words": "Clear clamshell of four",
+     "recall_words": "clear plastic clamshell 4 pack"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.0046203,
+   "title_match": {
+    "id": "F-0843-2022",
+    "score": 0.5193513259847449,
+    "isRight": true
+   }
+  },
+  {
+   "recall": "F-0833-2022",
+   "kind": "food",
+   "form": "other",
+   "title": "Oak Mill Bakery paczki, rose hip, 4 ct",
+   "brand": "Oak Mill Bakery",
+   "text": "Glazed w/ orange peel. Delivered this morning, sell by 02/18/26. $7",
+   "right": [],
+   "needs": [],
+   "plan": "Rose hip paczki pastry: look in CPSC and FDA",
+   "answer": "none",
+   "named": "F-2310-2012",
+   "isRight": false,
+   "rule": "The doubter proved a different product.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "name",
+     "listing_words": "rose hip",
+     "recall_words": "rose hip"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "product",
+     "listing_words": "paczki, rose hip",
+     "recall_words": "Rose Hips Organic Whole",
+     "why": "The listing is a filled pastry, while the notice covers whole organic rose hips."
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Oak Mill Bakery",
+     "recall_words": "San Francisco Herb and Natural Food Co.",
+     "why": "The listing is from a bakery, not the distributor named in the notice."
+    }
+   ],
+   "dispute": {
+    "between": "code",
+    "examiner": "No notice names Oak Mill Bakery or a rose hip paczki; the rose hip notices are for herb supplements and the paczki notices are from FGF, LLC.",
+    "doubter": "This is a bakery's rose hip paczki, not the whole organic rose hips that were recalled."
+   },
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Oak Mill Bakery paczki"
+    }
+   ],
+   "usd": 0.006234699999999999,
+   "title_match": {
+    "id": "F-2310-2012",
+    "score": 0.3297038212622227,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "F-0073-2023",
+   "kind": "food",
+   "form": "silent",
+   "title": "Secrets of the Tribe Indian Gooseberry extract",
+   "brand": "Secrets of the Tribe",
+   "text": "Alcohol-free liquid drops, 2 oz glass bottle with dropper. Seal intact. $9",
+   "right": [
+    "F-0073-2023"
+   ],
+   "needs": [
+    "lot",
+    "best"
+   ],
+   "plan": "Indian gooseberry liquid extract drops: look in CPSC and FDA",
+   "answer": "check",
+   "named": "F-0073-2023",
+   "isRight": true,
+   "rule": "One fact is missing.",
+   "ask": "lot",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Secrets of the Tribe",
+     "recall_words": "Secrets Of The Tribe"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Indian Gooseberry extract",
+     "recall_words": "Indian Gooseberry Alcohol-Free Extract"
+    },
+    {
+     "kind": "look",
+     "listing_words": "Alcohol-free liquid drops, 2 oz glass bottle with dropper",
+     "recall_words": "Alcohol-Free Extract, 2 oz. glass bottle"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.0057184,
+   "title_match": {
+    "id": "F-0073-2023",
+    "score": 0.8289190190918202,
+    "isRight": true
+   }
+  },
+  {
+   "recall": "F-0073-2023",
+   "kind": "food",
+   "form": "other",
+   "title": "Valerian root tincture alcohol free 4oz",
+   "brand": "Secrets of the Tribe",
+   "text": "Secrets of the Tribe brand, made in Colorado. Batch VAL7112, best before 03/15/2029. $14",
+   "right": [],
+   "needs": [],
+   "plan": "Valerian root tincture, alcohol free: look in CPSC and FDA",
+   "answer": "none",
+   "named": "F-0072-2023",
+   "isRight": false,
+   "rule": "Its lot is not one the notice lists.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Secrets of the Tribe",
+     "recall_words": "Secrets of the Tribe"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "lot",
+     "listing_words": "VAL7112",
+     "recall_words": "AMY6045",
+     "why": ""
+    }
+   ],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Secrets of the Tribe Valerian"
+    },
+    {
+     "tool": "search_recalls",
+     "asked": "Secrets of the Tribe Valerian root alcohol-free extract"
+    },
+    {
+     "tool": "search_recalls",
+     "asked": "Secrets of the Tribe valerian root tincture"
+    }
+   ],
+   "usd": 0.0041195,
+   "title_match": {
+    "id": "F-0072-2023",
+    "score": 0.4358507989010743,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "F-0061-2022",
+   "kind": "food",
+   "form": "full",
+   "title": "Cashew halves & pieces lightly salted 40 oz bag",
+   "brand": "",
+   "text": "Big resealable bag, UPC 842379195358. Lot 86310, best by 7/14/2022. Case of 6 available.",
+   "right": [
+    "F-0061-2022"
+   ],
+   "needs": [],
+   "plan": "Lightly salted cashew halves and pieces: look in CPSC and FDA",
+   "answer": "pull",
+   "named": "F-0061-2022",
+   "isRight": true,
+   "rule": "The product matches, and this very one is inside the recall.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "UPC 842379195358",
+     "recall_words": "UPC 842379195358"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Cashew halves & pieces lightly salted 40 oz bag",
+     "recall_words": "Lightly Salted Cashews Halves & Pieces, 40 oz"
+    },
+    {
+     "kind": "lot",
+     "listing_words": "86310",
+     "recall_words": "86310"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.0050266,
+   "title_match": {
+    "id": "F-0061-2022",
+    "score": 0.7495039272033277,
+    "isRight": true
+   }
+  },
+  {
+   "recall": "F-0061-2022",
+   "kind": "food",
+   "form": "outside",
+   "title": "40oz lightly salted cashews (halves/pieces)",
+   "brand": "",
+   "text": "UPC 842379195358, lot code 94417, BB 10/19/2023. Overstock, 11.99 a bag",
+   "right": [],
+   "needs": [],
+   "plan": "lightly salted cashew pieces: look in CPSC and FDA",
+   "answer": "none",
+   "named": "F-0061-2022",
+   "isRight": false,
+   "rule": "Its lot is not one the notice lists.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "UPC 842379195358",
+     "recall_words": "UPC 842379195358"
+    },
+    {
+     "kind": "name",
+     "listing_words": "lightly salted cashews (halves/pieces)",
+     "recall_words": "Lightly Salted Cashews Halves & Pieces, 40 oz"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "lot",
+     "listing_words": "94417",
+     "recall_words": "86310",
+     "why": ""
+    }
+   ],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Suntree Snack Foods lightly salted cashews 40 oz"
+    }
+   ],
+   "usd": 0.0039782,
+   "title_match": {
+    "id": "F-0064-2022",
+    "score": 0.49178189772845066,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "H-0094-2027",
+   "kind": "food",
+   "form": "full",
+   "title": "Stewart's Vanilla Heavenly Medley half gal",
+   "brand": "Stewart's Shops",
+   "text": "1/2 gallon ice cream. Carton stamped best by Feb.10.27. UPC 0 82086 44371 1. $5.79",
+   "right": [
+    "H-0094-2027"
+   ],
+   "needs": [],
+   "plan": "Vanilla Heavenly Medley ice cream: look in CPSC and FDA",
+   "answer": "pull",
+   "named": "H-0094-2027",
+   "isRight": true,
+   "rule": "The product matches, and this very one is inside the recall.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "best by Feb.10.27",
+     "recall_words": "Codes: best by Feb.10.27"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Stewart's Shops",
+     "recall_words": "Stewart's Shops"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Vanilla Heavenly Medley",
+     "recall_words": "Vanilla Heavenly Medley 1/2 Gallon (1.89 L)"
+    },
+    {
+     "kind": "best",
+     "listing_words": "Feb.10.27",
+     "recall_words": "Feb.10.27"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.0048703,
+   "title_match": {
+    "id": "H-0094-2027",
+    "score": 0.7107047324620622,
+    "isRight": true
+   }
+  },
+  {
+   "recall": "H-0094-2027",
+   "kind": "food",
+   "form": "outside",
+   "title": "Vanilla Heavenly Medley, Stewarts Shops, 1.89 L",
+   "brand": "Stewart's Shops",
+   "text": "Half gallon carton, best by May.06.27. Limit 4 per customer",
+   "right": [],
+   "needs": [],
+   "plan": "Vanilla Heavenly Medley carton: look in CPSC and FDA",
+   "answer": "none",
+   "named": "H-0094-2027",
+   "isRight": false,
+   "rule": "Its date is not one the notice lists.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Stewarts Shops",
+     "recall_words": "Stewarts Shops"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Vanilla Heavenly Medley",
+     "recall_words": "Vanilla Heavenly Medley"
+    },
+    {
+     "kind": "look",
+     "listing_words": "1.89 L",
+     "recall_words": "1.89 L"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "best",
+     "listing_words": "May.06.27",
+     "recall_words": "Feb.10.27",
+     "why": ""
+    }
+   ],
+   "looked": [],
+   "usd": 0.0012085,
+   "title_match": {
+    "id": "H-0094-2027",
+    "score": 0.9422993683982743,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "F-1008-2021",
+   "kind": "food",
+   "form": "full",
+   "title": "Kroger kale 16oz bag",
+   "brand": "Kroger",
+   "text": "Chopped greens, 1 lb. Best by 09/18/2021, lot 107020-21832. Marked down to 99c",
+   "right": [
+    "F-1008-2021",
+    "F-0009-2022"
+   ],
+   "needs": [],
+   "plan": "chopped kale bag: look in CPSC and FDA",
+   "answer": "pull",
+   "named": "F-0009-2022",
+   "isRight": true,
+   "rule": "The product matches, and this very one is inside the recall.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "107020-21832",
+     "recall_words": "107020-21832"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Kroger",
+     "recall_words": "DISTRIBUTED BY THE KROGER CO."
+    },
+    {
+     "kind": "lot",
+     "listing_words": "107020-21832.",
+     "recall_words": "107020-21832"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.006327800000000001,
+   "title_match": {
+    "id": "F-1008-2021",
+    "score": 0.8838251381523475,
+    "isRight": true
+   }
+  },
+  {
+   "recall": "F-1008-2021",
+   "kind": "food",
+   "form": "outside",
+   "title": "Kale, cut & washed, Kroger 16 oz",
+   "brand": "Kroger",
+   "text": "BEST BY 02/19/2026 LOT 112053-22064. $2.49 bag, soup season!",
+   "right": [],
+   "needs": [],
+   "plan": "Cut and washed kale: look in CPSC and FDA",
+   "answer": "none",
+   "named": "",
+   "isRight": false,
+   "rule": "No recall was named for this item.",
+   "ask": "",
+   "facts": [],
+   "differences": [],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Kroger kale cut washed"
+    }
+   ],
+   "usd": 0.0011831,
+   "title_match": {
+    "id": "F-1008-2021",
+    "score": 0.47818724319547046,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "F-0335-2022",
+   "kind": "food",
+   "form": "full",
+   "title": "Coca-Cola 12 pack cans",
+   "brand": "Coca-Cola",
+   "text": "Regular Coke, 12 oz x 12 fridge pack. Can bottoms: AUG 1522 WM B 2. $5 a pack, plenty in back",
+   "right": [
+    "F-0335-2022"
+   ],
+   "needs": [],
+   "plan": "Coca-Cola 12 pack cans: look in CPSC and FDA",
+   "answer": "pull",
+   "named": "F-0335-2022",
+   "isRight": true,
+   "rule": "The product matches, and this very one is inside the recall.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "AUG 1522 WM B 2",
+     "recall_words": "AUG 1522 WM B 2"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Coca-Cola",
+     "recall_words": "Coca-Cola cola"
+    },
+    {
+     "kind": "look",
+     "listing_words": "12 oz x 12 fridge pack",
+     "recall_words": "12 oz. aluminum can; 12-pack fridge pack/case"
+    },
+    {
+     "kind": "lot",
+     "listing_words": "1522",
+     "recall_words": "1522"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.0049875,
+   "title_match": {
+    "id": "F-0001-2023",
+    "score": 0.7283801607048693,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "F-0335-2022",
+   "kind": "food",
+   "form": "other",
+   "title": "Vitaminwater XXX 20 oz",
+   "brand": "Glaceau",
+   "text": "Acai blueberry pomegranate. Exp 06 2027. $1.75 cold, $18 for a dozen",
+   "right": [],
+   "needs": [],
+   "plan": "Vitaminwater XXX 20 oz drink: look in CPSC and FDA",
+   "answer": "check",
+   "named": "F-0662-2021",
+   "isRight": false,
+   "rule": "The doubter found a different size.",
+   "ask": "lot",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Glaceau",
+     "recall_words": "Glaceau"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Vitaminwater XXX",
+     "recall_words": "Glaceau Vitaminwater XXX"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "size",
+     "listing_words": "20 oz",
+     "recall_words": "16.9 FL OZ",
+     "why": "The listing is a 20 oz bottle, but the notice covers only 16.9 fl oz."
+    }
+   ],
+   "dispute": {
+    "between": "models",
+    "examiner": "Same brand, Vitaminwater XXX product line and acai blueberry pomegranate flavor, though the notice covers 16.9 oz units with a specific date code while the listing is 20 oz.",
+    "doubter": "The listed drink is a 20 oz bottle, while the recall names only the 16.9 fl oz size."
+   },
+   "looked": [],
+   "usd": 0.0076215,
+   "title_match": {
+    "id": "F-0662-2021",
+    "score": 0.558542894707876,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "F-0220-2025",
+   "kind": "food",
+   "form": "silent",
+   "title": "Grand Central U-Bake chicken pot pie (frozen)",
+   "brand": "Grand Central Bakery",
+   "text": "Single serve 11.5 oz, bake from frozen. Portland favorite. $7.50",
+   "right": [
+    "F-0220-2025"
+   ],
+   "needs": [
+    "best"
+   ],
+   "plan": "frozen chicken pot pie: look in CPSC and FDA",
+   "answer": "check",
+   "named": "F-0220-2025",
+   "isRight": true,
+   "rule": "One fact is missing.",
+   "ask": "best",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Grand Central Bakery",
+     "recall_words": "Grand Central Bakery FRE Co Inc recalls"
+    },
+    {
+     "kind": "name",
+     "listing_words": "U-Bake chicken pot pie",
+     "recall_words": "U-BAKE Chicken Pot Pie"
+    },
+    {
+     "kind": "look",
+     "listing_words": "11.5 oz",
+     "recall_words": "Net wt. 11.5oz"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.0053033,
+   "title_match": {
+    "id": "F-0220-2025",
+    "score": 0.8852697194972581,
+    "isRight": true
+   }
+  },
+  {
+   "recall": "F-0220-2025",
+   "kind": "food",
+   "form": "other",
+   "title": "Como bread, sliced loaf",
+   "brand": "Grand Central Bakery",
+   "text": "Grand Central's rustic Italian white. Delivered Tues and Fri. $5.99 a loaf, day old half off.",
+   "right": [],
+   "needs": [],
+   "plan": "sliced loaf of bread: look in CPSC",
+   "answer": "none",
+   "named": "",
+   "isRight": false,
+   "rule": "No recall was named for this item.",
+   "ask": "",
+   "facts": [],
+   "differences": [],
+   "looked": [],
+   "usd": 0.0005544,
+   "title_match": {
+    "id": "H-1244-2026",
+    "score": 0.5064117377939599,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "D-0259-2023",
+   "kind": "drug",
+   "form": "silent",
+   "title": "Global Care hand sanitizer 1 gallon",
+   "brand": "Global Care",
+   "text": "Antibacterial, alcohol etilico 70%, Original. Full 128 oz jug, no pump. $8",
+   "right": [
+    "D-0259-2023"
+   ],
+   "needs": [
+    "lot"
+   ],
+   "plan": "hand sanitizer 1 gallon: look in CPSC and FDA",
+   "answer": "check",
+   "named": "D-0259-2023",
+   "isRight": true,
+   "rule": "One fact is missing.",
+   "ask": "lot",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Global Care",
+     "recall_words": "Global Care"
+    },
+    {
+     "kind": "look",
+     "listing_words": "1 gallon",
+     "recall_words": "1 Gallon (128 FL OZ)"
+    },
+    {
+     "kind": "name",
+     "listing_words": "hand sanitizer gallon",
+     "recall_words": "hand sanitizer gallon"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.004737,
+   "title_match": {
+    "id": "D-0259-2023",
+    "score": 0.4068299187981237,
+    "isRight": true
+   }
+  },
+  {
+   "recall": "D-0259-2023",
+   "kind": "drug",
+   "form": "outside",
+   "title": "GALLON hand sanitizer 70% Global Care",
+   "brand": "Global Care",
+   "text": "Dist. by Target Price, PR. Lot C081822. Four jugs left, 7 dollars each",
+   "right": [],
+   "needs": [],
+   "plan": "Hand sanitizer gallon jug: look in CPSC and FDA",
+   "answer": "none",
+   "named": "D-0259-2023",
+   "isRight": false,
+   "rule": "Its lot is not one the notice lists.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Global Care",
+     "recall_words": "Global Care"
+    },
+    {
+     "kind": "look",
+     "listing_words": "GALLON",
+     "recall_words": "1 Gallon (128 FL OZ)"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "lot",
+     "listing_words": "C081822",
+     "recall_words": "C013121",
+     "why": ""
+    }
+   ],
+   "looked": [],
+   "usd": 0.0010133,
+   "title_match": {
+    "id": "D-0259-2023",
+    "score": 0.4420933197854033,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "D-0069-2027",
+   "kind": "drug",
+   "form": "full",
+   "title": "ARU toothpaste Cavity Protection cool mint 3.5oz",
+   "brand": "ARU",
+   "text": "9 ingredients, fluoride. Crimp: LWP260052612201C EXP 3/31/2028. Boxed. $3",
+   "right": [
+    "D-0069-2027"
+   ],
+   "needs": [],
+   "plan": "ARU cavity protection toothpaste: look in CPSC and FDA",
+   "answer": "pull",
+   "named": "D-0069-2027",
+   "isRight": true,
+   "rule": "The product matches, and this very one is inside the recall.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "LWP260052612201C",
+     "recall_words": "Lot # LWP260052612201C"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "ARU",
+     "recall_words": "ARU, Toothpaste, Cavity Protection, 9"
+    },
+    {
+     "kind": "name",
+     "listing_words": "toothpaste Cavity Protection",
+     "recall_words": "Toothpaste, Cavity Protection, 9"
+    },
+    {
+     "kind": "look",
+     "listing_words": "cool mint 3.5oz",
+     "recall_words": "Cool Mint, (sodium fluoride 0.243%) Net Wt 3.5 oz"
+    },
+    {
+     "kind": "lot",
+     "listing_words": "LWP260052612201C",
+     "recall_words": "LWP260052612201C"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.0056839,
+   "title_match": {
+    "id": "D-0069-2027",
+    "score": 0.6141229700923913,
+    "isRight": true
+   }
+  },
+  {
+   "recall": "D-0069-2027",
+   "kind": "drug",
+   "form": "outside",
+   "title": "Aru cool mint cavity protection paste",
+   "brand": "ARU",
+   "text": "99 g tube, item 88785. Lot LWP260088416305C, exp 10/31/2028. Buy 2 get 1",
+   "right": [],
+   "needs": [],
+   "plan": "Mint cavity protection paste: look in CPSC and FDA",
+   "answer": "none",
+   "named": "D-0069-2027",
+   "isRight": false,
+   "rule": "Its lot is not one the notice lists.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "item 88785",
+     "recall_words": "Item # 88785"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "ARU",
+     "recall_words": "PRITAM INTERNATIONAL PRIVATE LIMITED recalls ARU, Toothpaste"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Cavity protection paste",
+     "recall_words": "Toothpaste, Cavity Protection, 9 Ingredients, Cool Mint"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "lot",
+     "listing_words": "LWP260088416305C",
+     "recall_words": "LWP250047850611C, LWP260052612201C",
+     "why": ""
+    }
+   ],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "ARU Cavity Protection Cool Mint toothpaste"
+    }
+   ],
+   "usd": 0.0132315,
+   "title_match": {
+    "id": "D-0069-2027",
+    "score": 0.5445717758362215,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "D-0088-2027",
+   "kind": "drug",
+   "form": "full",
+   "title": "Certus Medical Satin Foam soap 750ml",
+   "brand": "Certus Medical",
+   "text": "Foaming hand soap, 25.4 fl oz bottles, UPC 711808250930. Clinic closing, 9 bottles. $4 each or all for 30",
+   "right": [
+    "D-0088-2027"
+   ],
+   "needs": [],
+   "plan": "Foaming hand soap bottle: look in CPSC",
+   "answer": "none",
+   "named": "",
+   "isRight": false,
+   "rule": "No recall was named for this item.",
+   "ask": "",
+   "facts": [],
+   "differences": [],
+   "looked": [],
+   "usd": 0.0006846,
+   "title_match": {
+    "id": "D-0088-2027",
+    "score": 0.5371059490652098,
+    "isRight": true
+   }
+  },
+  {
+   "recall": "D-0088-2027",
+   "kind": "drug",
+   "form": "other",
+   "title": "GOJO Luxury Foam antibacterial handwash refill",
+   "brand": "GOJO",
+   "text": "1250 mL, fits the FMX-12 wall dispenser. Exp 04/2028. Unopened. $10",
+   "right": [],
+   "needs": [],
+   "plan": "antibacterial foam handwash refill: look in CPSC and FDA",
+   "answer": "none",
+   "named": "D-0364-2021",
+   "isRight": false,
+   "rule": "Its date is not one the notice lists.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "name",
+     "listing_words": "handwash",
+     "recall_words": "handwash"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "best",
+     "listing_words": "04/2028",
+     "recall_words": "1/21/2023",
+     "why": ""
+    }
+   ],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "GOJO Luxury Foam handwash refill"
+    },
+    {
+     "tool": "search_recalls",
+     "asked": "GOJO Luxury Foam FMX-12 handwash refill"
+    },
+    {
+     "tool": "search_recalls",
+     "asked": "GOJO Luxury Foam handwash refill FMX-12"
+    }
+   ],
+   "usd": 0.0049245,
+   "title_match": {
+    "id": "D-0088-2025",
+    "score": 0.2187142481426061,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "D-0452-2024",
+   "kind": "drug",
+   "form": "full",
+   "title": "Pink Pussycat Honey, 12 sachets",
+   "brand": "Pink Pussycat",
+   "text": "Box of 12 x 20g honey packets. UPC 7 918750 046557. Behind the counter, ask cashier. $45 box / $5 single",
+   "right": [
+    "D-0452-2024"
+   ],
+   "needs": [],
+   "plan": "Honey sachet box: look in CPSC and FDA",
+   "answer": "pull",
+   "named": "D-0452-2024",
+   "isRight": true,
+   "rule": "Two separate facts match, and the notice names no lot.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "UPC 7 918750 046557",
+     "recall_words": "UPC 7 918750 046557"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Pink Pussycat",
+     "recall_words": "Pyramids Wholesale Inc. recalls Pink Pussycat Honey"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.0047336,
+   "title_match": {
+    "id": "D-0452-2024",
+    "score": 0.6198230807906012,
+    "isRight": true
+   }
+  },
+  {
+   "recall": "D-0452-2024",
+   "kind": "drug",
+   "form": "other",
+   "title": "Honey Stinger energy gel, Gold, box of 24",
+   "brand": "Honey Stinger",
+   "text": "Classic honey gel packets for running and cycling. BB 07/2027. $24",
+   "right": [],
+   "needs": [],
+   "plan": "Honey energy gel packets: look in CPSC and FDA",
+   "answer": "none",
+   "named": "18227",
+   "isRight": false,
+   "rule": "The doubter proved a different brand.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "name",
+     "listing_words": "stinger",
+     "recall_words": "stinger"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "brand",
+     "listing_words": "Honey Stinger",
+     "recall_words": "Kaz Recalls Stinger Insect Zappers",
+     "why": "The listing is from the food brand Honey Stinger, while the notice is Kaz's recall of Stinger zappers."
+    },
+    {
+     "kind": "product",
+     "listing_words": "energy gel",
+     "recall_words": "electric insect/mosquito zapper",
+     "why": "An edible energy gel is not an electric bug zapper."
+    }
+   ],
+   "dispute": {
+    "between": "code",
+    "examiner": "No notice covers Honey Stinger energy gel; the five notices are for other brands or unrelated products, and an FDA search for Honey Stinger found nothing.",
+    "doubter": "This is a box of honey energy gel, not an electric insect zapper; they only share the word \"Stinger\"."
+   },
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Honey Stinger energy gel"
+    }
+   ],
+   "usd": 0.0065502,
+   "title_match": {
+    "id": "18227",
+    "score": 0.3517385586010563,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "D-0435-2025",
+   "kind": "drug",
+   "form": "silent",
+   "title": "Nature Mint fluoride toothpaste 4.6 oz",
+   "brand": "Nature Mint",
+   "text": "Full size tubes, Bob Barker Co. Bought a case for a shelter drive and had extra. $1 each",
+   "right": [
+    "D-0435-2025"
+   ],
+   "needs": [
+    "lot",
+    "best"
+   ],
+   "plan": "fluoride toothpaste tube: look in CPSC and FDA",
+   "answer": "check",
+   "named": "D-0435-2025",
+   "isRight": true,
+   "rule": "One fact is missing.",
+   "ask": "lot",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Nature Mint",
+     "recall_words": "Nature Mint, Anticavity Fluoride Toothpaste"
+    },
+    {
+     "kind": "look",
+     "listing_words": "4.6 oz",
+     "recall_words": "NET WT 4.6 OZ (130 grams) Tube"
+    },
+    {
+     "kind": "name",
+     "listing_words": "fluoride toothpaste",
+     "recall_words": "fluoride toothpaste"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.0056793,
+   "title_match": {
+    "id": "D-0435-2025",
+    "score": 0.46832829894077543,
+    "isRight": true
+   }
+  },
+  {
+   "recall": "D-0435-2025",
+   "kind": "drug",
+   "form": "other",
+   "title": "Dr. Bronner's peppermint all-one toothpaste 5oz",
+   "brand": "Dr. Bronner's",
+   "text": "Fluoride free, vegan. New in box, exp 01/2028. $5",
+   "right": [],
+   "needs": [],
+   "plan": "peppermint fluoride-free toothpaste: look in CPSC and FDA",
+   "answer": "none",
+   "named": "",
+   "isRight": false,
+   "rule": "No recall was named for this item.",
+   "ask": "",
+   "facts": [],
+   "differences": [],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Dr. Bronner's toothpaste"
+    }
+   ],
+   "usd": 0.0017951,
+   "title_match": {
+    "id": "D-0287-2026",
+    "score": 0.20510655631666475,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "D-0855-2026",
+   "kind": "drug",
+   "form": "silent",
+   "title": "AvKare lubricant eye drops 15 mL",
+   "brand": "AvKare",
+   "text": "Carboxymethylcellulose sodium 0.5%, single 0.5 oz bottle in the carton. For dry eyes. $4",
+   "right": [
+    "D-0855-2026",
+    "D-0406-2025"
+   ],
+   "needs": [
+    "lot",
+    "best"
+   ],
+   "plan": "lubricant eye drops bottle: look in CPSC and FDA",
+   "answer": "check",
+   "named": "D-0855-2026",
+   "isRight": true,
+   "rule": "One fact is missing.",
+   "ask": "lot",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "AvKare",
+     "recall_words": "AvKare"
+    },
+    {
+     "kind": "look",
+     "listing_words": "15 mL",
+     "recall_words": "0.5 FL OZ (15 mL) bottle"
+    },
+    {
+     "kind": "name",
+     "listing_words": "lubricant eye drop",
+     "recall_words": "lubricant eye drop"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.0062024,
+   "title_match": {
+    "id": "D-0175-2025",
+    "score": 0.6538918722519816,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "D-0855-2026",
+   "kind": "drug",
+   "form": "other",
+   "title": "Blink Tears eye drops 0.5 fl oz",
+   "brand": "Blink",
+   "text": "Lubricating drops, PEG 400. Sealed, exp 02/2028. $7",
+   "right": [],
+   "needs": [],
+   "plan": "lubricating eye drops: look in CPSC and FDA",
+   "answer": "none",
+   "named": "D-0108-2024",
+   "isRight": false,
+   "rule": "The doubter proved a different brand.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "name",
+     "listing_words": "tear eye drop",
+     "recall_words": "tear eye drop"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "brand",
+     "listing_words": "Blink",
+     "recall_words": "RUGBY LABORATORIES",
+     "why": "The listing is a Blink product, while the notice covers drops distributed by Rugby."
+    },
+    {
+     "kind": "product",
+     "listing_words": "PEG 400",
+     "recall_words": "Dextran/Hypromellose",
+     "why": "The active ingredients are different."
+    }
+   ],
+   "dispute": {
+    "between": "code",
+    "examiner": "No recall notice names Blink Tears; the notices cover other makers' eye drops (Rugby, Geri-Care, Akorn, K.C. Pharmaceuticals) and unrelated Britax \"Blink\" strollers.",
+    "doubter": "This is Blink Tears with PEG 400, not Rugby's Dextran/Hypromellose Lubricating Tears."
+   },
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Blink Tears lubricating eye drops"
+    }
+   ],
+   "usd": 0.0073108,
+   "title_match": {
+    "id": "10137",
+    "score": 0.40923619593064464,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "D-0665-2026",
+   "kind": "drug",
+   "form": "full",
+   "title": "Gasco isopropyl alcohol 70% 16oz",
+   "brand": "Gasco",
+   "text": "474 mL bottle, lote 250306B3. UPC 7 87302 13044 3. $1.89",
+   "right": [
+    "D-0665-2026"
+   ],
+   "needs": [],
+   "plan": "70% isopropyl alcohol antiseptic: look in CPSC and FDA",
+   "answer": "pull",
+   "named": "D-0665-2026",
+   "isRight": true,
+   "rule": "The product matches, and this very one is inside the recall.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "lote 250306B3",
+     "recall_words": "Lot 250306B3"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Gasco",
+     "recall_words": "Gasco Industrial Corp."
+    },
+    {
+     "kind": "name",
+     "listing_words": "isopropyl alcohol 70%",
+     "recall_words": "Gasco Isopropyl Alcohol 70%"
+    },
+    {
+     "kind": "look",
+     "listing_words": "474 mL bottle",
+     "recall_words": "16 Oz. (474 mL)"
+    },
+    {
+     "kind": "lot",
+     "listing_words": "250306B3.",
+     "recall_words": "250306B3"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.0048419,
+   "title_match": {
+    "id": "D-0665-2026",
+    "score": 0.6626123808281145,
+    "isRight": true
+   }
+  },
+  {
+   "recall": "D-0665-2026",
+   "kind": "drug",
+   "form": "outside",
+   "title": "Alcohol isopropilico 70% Gasco, 16 oz",
+   "brand": "Gasco",
+   "text": "Made in Gurabo PR. Lot 250811B2, exp 08/28. 2 x $3.50",
+   "right": [],
+   "needs": [],
+   "plan": "Isopropyl alcohol 70% antiseptic: look in CPSC and FDA",
+   "answer": "none",
+   "named": "D-0665-2026",
+   "isRight": false,
+   "rule": "Its lot is not one the notice lists.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Gasco",
+     "recall_words": "Gasco Industrial Corp."
+    },
+    {
+     "kind": "look",
+     "listing_words": "16 oz",
+     "recall_words": "Net Contents: 16 Oz."
+    }
+   ],
+   "differences": [
+    {
+     "kind": "lot",
+     "listing_words": "250811B2",
+     "recall_words": "250306B3",
+     "why": ""
+    }
+   ],
+   "looked": [],
+   "usd": 0.0011009000000000001,
+   "title_match": {
+    "id": "D-0665-2026",
+    "score": 0.4496926053619332,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "D-0334-2024",
+   "kind": "drug",
+   "form": "full",
+   "title": "Neptune's Fix Extra Strength elixir 10ml",
+   "brand": "Neptune's Fix",
+   "text": "Tianeptine shot, .338 fl oz, cherry. Bottle says distributed by Neptune Resources LLC, Sheridan WY. 21+. $20",
+   "right": [
+    "D-0334-2024"
+   ],
+   "needs": [],
+   "plan": "Tianeptine elixir shot: look in CPSC and FDA",
+   "answer": "pull",
+   "named": "D-0334-2024",
+   "isRight": true,
+   "rule": "Two separate facts match, and the notice names no lot.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Neptune's Fix",
+     "recall_words": "Neptune's Fix"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Extra Strength elixir",
+     "recall_words": "Tianeptine Extra Strength Elixir"
+    },
+    {
+     "kind": "look",
+     "listing_words": ".338 fl oz",
+     "recall_words": "0.338 fl oz (10 mL) bottle"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.0053755999999999995,
+   "title_match": {
+    "id": "D-0334-2024",
+    "score": 0.5738932502886878,
+    "isRight": true
+   }
+  },
+  {
+   "recall": "D-0334-2024",
+   "kind": "drug",
+   "form": "other",
+   "title": "5-hour Energy extra strength, berry",
+   "brand": "5-hour Energy",
+   "text": "1.93 oz shots by the register. Best by 12/2027. $3.29 or 4 for $11",
+   "right": [],
+   "needs": [],
+   "plan": "extra strength energy shot, berry: look in CPSC and FDA",
+   "answer": "none",
+   "named": "F-2943-2015",
+   "isRight": false,
+   "rule": "The doubter proved a different brand.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "name",
+     "listing_words": "hour energy",
+     "recall_words": "hour energy"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "brand",
+     "listing_words": "5-hour Energy",
+     "recall_words": "ANABOLIC SCIENCE LABS",
+     "why": "The listing is a different brand from the one in the notice."
+    },
+    {
+     "kind": "product",
+     "listing_words": "5-hour Energy extra strength",
+     "recall_words": "SLIM X LEAN HOUR 12+ HOUR ENERGY",
+     "why": "These are different products, even though both names mention hours of energy."
+    }
+   ],
+   "dispute": {
+    "between": "code",
+    "examiner": "No notice names 5-hour Energy; the closest hits are other makers' shots and drinks, so none is this product.",
+    "doubter": "The listing is 5-hour Energy, while the notice covers only Slim X Lean Hour 12+ Hour Energy made for Anabolic Science Labs."
+   },
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "5-hour Energy shot"
+    }
+   ],
+   "usd": 0.0070536,
+   "title_match": {
+    "id": "F-0994-2023",
+    "score": 0.21956370817623877,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "D-0159-2024",
+   "kind": "drug",
+   "form": "silent",
+   "title": "Odor-Eaters antifungal spray powder",
+   "brand": "Odor-Eaters",
+   "text": "Tolnaftate 1%, 4 oz aerosol. For feet and shoes. Full can, cap a little cracked. $4",
+   "right": [
+    "D-0159-2024"
+   ],
+   "needs": [
+    "lot",
+    "best"
+   ],
+   "plan": "antifungal foot spray powder: look in CPSC and FDA",
+   "answer": "check",
+   "named": "D-0159-2024",
+   "isRight": true,
+   "rule": "One fact is missing.",
+   "ask": "lot",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Odor-Eaters",
+     "recall_words": "Odor-Eaters Spray Powder"
+    },
+    {
+     "kind": "name",
+     "listing_words": "antifungal spray powder",
+     "recall_words": "Spray Powder, Tolnaftate 1% Antifungal"
+    },
+    {
+     "kind": "look",
+     "listing_words": "Tolnaftate 1%, 4 oz aerosol",
+     "recall_words": "Tolnaftate 1%, Antifungal, packaged in a) 4 oz. aerosol cans"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.0062285,
+   "title_match": {
+    "id": "D-0159-2024",
+    "score": 0.8138429432318349,
+    "isRight": true
+   }
+  },
+  {
+   "recall": "D-0159-2024",
+   "kind": "drug",
+   "form": "outside",
+   "title": "Odor Eaters Spray Powder 4oz",
+   "brand": "Odor-Eaters",
+   "text": "Athlete's foot spray w/ tolnaftate. Can bottom: D25C14 EXP 3/27. New, $5.50",
+   "right": [],
+   "needs": [],
+   "plan": "Antifungal foot spray powder: look in CPSC and FDA",
+   "answer": "none",
+   "named": "D-0159-2024",
+   "isRight": false,
+   "rule": "Its lot is not one the notice lists.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Odor-Eaters",
+     "recall_words": "Odor-Eaters Spray Powder"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Odor Eaters Spray Powder",
+     "recall_words": "Odor-Eaters Spray Powder, Tolnaftate 1% Antifungal"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "lot",
+     "listing_words": "D25C14",
+     "recall_words": "D19K22, D19K23, D19M24, D19M25",
+     "why": ""
+    }
+   ],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Odor-Eaters Spray Powder tolnaftate"
+    }
+   ],
+   "usd": 0.0028459,
+   "title_match": {
+    "id": "D-0159-2024",
+    "score": 0.7110560659922296,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "D-0360-2021",
+   "kind": "drug",
+   "form": "silent",
+   "title": "foamyiQ Lemon Blossom sanitizer cartridge",
+   "brand": "Spartan",
+   "text": "Alcohol free foam, 1250 ml, for the wall dispenser. Janitorial closeout, sealed cartridges, $6 ea",
+   "right": [
+    "D-0360-2021",
+    "D-1503-2020"
+   ],
+   "needs": [
+    "lot",
+    "best"
+   ],
+   "plan": "Lemon Blossom foam sanitizer cartridge: look in CPSC",
+   "answer": "none",
+   "named": "",
+   "isRight": false,
+   "rule": "No recall was named for this item.",
+   "ask": "",
+   "facts": [],
+   "differences": [],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Spartan foamyIQ sanitizer cartridge"
+    }
+   ],
+   "usd": 0.0014123999999999999,
+   "title_match": {
+    "id": "D-1503-2020",
+    "score": 0.5880069376619224,
+    "isRight": true
+   }
+  },
+  {
+   "recall": "D-0360-2021",
+   "kind": "drug",
+   "form": "outside",
+   "title": "Spartan foamyIQ hand sanitizer Lemon Blossom 1250mL",
+   "brand": "Spartan Chemical",
+   "text": "BZK 0.1%, 42.27 oz refill. Lot 603418, exp 8/14/2027. Case of 4 $30",
+   "right": [],
+   "needs": [],
+   "plan": "Foaming hand sanitizer refill: look in CPSC and FDA",
+   "answer": "none",
+   "named": "D-0360-2021",
+   "isRight": false,
+   "rule": "Its lot is not one the notice lists.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Spartan",
+     "recall_words": "Spartan Chemical Co Inc"
+    },
+    {
+     "kind": "name",
+     "listing_words": "foamyIQ hand sanitizer Lemon Blossom",
+     "recall_words": "foamyiQ Lemon Blossom Hand Sanitizer"
+    },
+    {
+     "kind": "look",
+     "listing_words": "42.27 oz refill",
+     "recall_words": "Net Contents: 42.27 oz/1250 ml per foam pump cartridge"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "lot",
+     "listing_words": "603418",
+     "recall_words": "526756, 527499, 527501",
+     "why": ""
+    }
+   ],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Spartan foamyIQ hand sanitizer"
+    }
+   ],
+   "usd": 0.0043106,
+   "title_match": {
+    "id": "D-1503-2020",
+    "score": 0.4957094610002356,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "D-1313-2022",
+   "kind": "drug",
+   "form": "full",
+   "title": "Naphcon-A allergy eye drops 15 mL",
+   "brand": "Alcon",
+   "text": "Itchy eye + redness, 0.5 oz box. NDC 0065-0085-15, item 0065008515. From a doctor office supply order (McKesson). $6",
+   "right": [
+    "D-1313-2022"
+   ],
+   "needs": [],
+   "plan": "Allergy eye drops: look in CPSC and FDA",
+   "answer": "pull",
+   "named": "D-1313-2022",
+   "isRight": true,
+   "rule": "The product matches, and this very one is inside the recall.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "code",
+     "listing_words": "NDC 0065-0085-15",
+     "recall_words": "NDC 0065-0085-15"
+    },
+    {
+     "kind": "brand",
+     "listing_words": "Alcon",
+     "recall_words": "Alcon, a Novartis company"
+    },
+    {
+     "kind": "name",
+     "listing_words": "Naphcon-A allergy eye drops",
+     "recall_words": "Naphcon A eye drops"
+    },
+    {
+     "kind": "look",
+     "listing_words": "15 mL",
+     "recall_words": "15 mL (0.5 FL OZ) bottle per box"
+    },
+    {
+     "kind": "lot",
+     "listing_words": "0065-0085-15",
+     "recall_words": "0065008515"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.0048982,
+   "title_match": {
+    "id": "D-1313-2022",
+    "score": 0.3613752747914547,
+    "isRight": true
+   }
+  },
+  {
+   "recall": "D-1313-2022",
+   "kind": "drug",
+   "form": "other",
+   "title": "Opcon-A eye allergy relief drops",
+   "brand": "Bausch + Lomb",
+   "text": "15 mL, antihistamine and redness reliever. Exp 09/2027, tape seal unbroken. $6.50",
+   "right": [],
+   "needs": [],
+   "plan": "Eye allergy relief drops: look in CPSC and FDA",
+   "answer": "none",
+   "named": "",
+   "isRight": false,
+   "rule": "No recall was named for this item.",
+   "ask": "",
+   "facts": [],
+   "differences": [],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "Opcon-A Bausch Lomb eye drops"
+    }
+   ],
+   "usd": 0.0014148000000000001,
+   "title_match": {
+    "id": "24224",
+    "score": 0.336052317084916,
+    "isRight": false
+   }
+  },
+  {
+   "recall": "D-0265-2026",
+   "kind": "drug",
+   "form": "silent",
+   "title": "Bayer aspirin 2 packs, 25 ct display box",
+   "brand": "Bayer",
+   "text": "Counter dispenser, 25 pouches with 2 tablets each. In date. $11 box, or 75 cents a pouch",
+   "right": [
+    "D-0265-2026"
+   ],
+   "needs": [],
+   "plan": "aspirin display box: look in CPSC and FDA",
+   "answer": "pull",
+   "named": "D-0265-2026",
+   "isRight": true,
+   "rule": "Two separate facts match, and the notice names no lot.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "brand",
+     "listing_words": "Bayer aspirin",
+     "recall_words": "Bayer 2Pk- 25 CT"
+    },
+    {
+     "kind": "name",
+     "listing_words": "2 packs, 25 ct display box",
+     "recall_words": "Bayer 2Pk- 25 CT"
+    }
+   ],
+   "differences": [],
+   "looked": [],
+   "usd": 0.0054129,
+   "title_match": {
+    "id": "D-0265-2026",
+    "score": 0.4837030499896494,
+    "isRight": true
+   }
+  },
+  {
+   "recall": "D-0265-2026",
+   "kind": "drug",
+   "form": "other",
+   "title": "St. Joseph low dose aspirin 81mg chewable",
+   "brand": "St. Joseph",
+   "text": "Orange flavor, 36 tablets. Exp 05/2028. $3.99",
+   "right": [],
+   "needs": [],
+   "plan": "low dose aspirin chewable tablets: look in CPSC and FDA",
+   "answer": "none",
+   "named": "D-0135-2018",
+   "isRight": false,
+   "rule": "Its date is not one the notice lists.",
+   "ask": "",
+   "facts": [
+    {
+     "kind": "name",
+     "listing_words": "low dose aspirin",
+     "recall_words": "low dose aspirin"
+    }
+   ],
+   "differences": [
+    {
+     "kind": "best",
+     "listing_words": "05/2028",
+     "recall_words": "07/18",
+     "why": ""
+    }
+   ],
+   "looked": [
+    {
+     "tool": "search_recalls",
+     "asked": "St. Joseph low dose aspirin 81 mg chewable"
+    },
+    {
+     "tool": "search_recalls",
+     "asked": "St. Joseph low dose aspirin 81 mg chewable"
+    }
+   ],
+   "usd": 0.0097984,
+   "title_match": {
+    "id": "D-0135-2018",
+    "score": 0.40195440615131806,
+    "isRight": false
+   }
+  }
+ ]
+}
