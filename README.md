@@ -130,5 +130,4 @@ The checks are in `checks/`. Recorded runs are in `docs/PROOF.md`. The scripts t
 - **Models:** `claude-haiku-5-5` and `claude-sonnet-5-6`.
 - **Libraries:** `@anthropic-ai/sdk`, Next.js, React, TypeScript, Fontsource builds of Familjen Grotesk and Nanum Pen Script. No template.
 - **Services:** Vercel.
-- Built with Claude Code, an AI coding assistant.
 - **Music in the video:** Pulsar, by The Grey Room / Density & Time, from the YouTube Audio Library.
