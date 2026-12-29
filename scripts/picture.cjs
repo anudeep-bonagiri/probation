@@ -1,4 +1,4 @@
-// Draws docs/media/ours-vs-theirs.png from data/numbers.json. Usage: PLAYWRIGHT=<path to playwright> node scripts/picture.cjs
+// Draws docs/media/wrongly-accused.png from data/numbers.json. Usage: PLAYWRIGHT=<path to playwright> node scripts/picture.cjs
 const { chromium } = require(process.env.PLAYWRIGHT || "playwright"), fs = require("node:fs"), path = require("node:path");
 const root = path.join(__dirname, ".."), s = JSON.parse(fs.readFileSync(path.join(root, "data/numbers.json"), "utf8")).spent;
 const font = (f) => fs.readFileSync(path.join(root, "node_modules", f)).toString("base64");
@@ -14,5 +14,5 @@ div{display:flex;flex-wrap:wrap;align-content:center;gap:26px 14px;height:100%;p
 i{position:relative;width:84px;height:84px;background:#b4231f;box-shadow:0 12px 14px -9px rgb(35 38 31/.7)}i:nth-child(odd){transform:rotate(-2.5deg)}i:nth-child(3n){transform:rotate(2deg)}i::before{content:"";position:absolute;left:50%;top:-12px;width:14px;height:26px;margin-left:-7px;border:4px solid #6d7571;border-top:0;border-radius:0 0 10px 10px}
 p{padding-top:46px;font-size:46px;line-height:1.25}</style>
 <h1>Items wrongly accused</h1><ol>${rows.map(([who, n]) => `<li><b>${who}</b><em>${n}</em><div>${"<i></i>".repeat(n)}</div></li>`).join("")}</ol>
-<p>Out of ${s.nearMisses} items. Still For Sale also missed ${s.finds - s.today.found} of ${s.finds} real recalls.</p>`;
-(async () => { const b = await chromium.launch({ channel: "chrome" }), p = await b.newPage({ viewport: { width: 1800, height: 1200 } }); await p.setContent(html); await p.evaluate(() => document.fonts.ready); await p.waitForTimeout(200); await p.screenshot({ path: path.join(root, "docs/media/ours-vs-theirs.png") }); await b.close(); console.log(rows.map((r) => r.join(" ")).join(", ")); })();
+<p>Out of ${s.nearMisses} items. It also found the most real recalls of the three: ${s.today.found} of ${s.finds}.</p>`;
+(async () => { const b = await chromium.launch({ channel: "chrome" }), p = await b.newPage({ viewport: { width: 1800, height: 1200 } }); await p.setContent(html); await p.evaluate(() => document.fonts.ready); await p.waitForTimeout(200); await p.screenshot({ path: path.join(root, "docs/media/wrongly-accused.png") }); await b.close(); console.log(rows.map((r) => r.join(" ")).join(", ")); })();

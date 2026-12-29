@@ -4,7 +4,7 @@ It is [against US law](https://www.foley.com/insights/publications/2025/10/what-
 
 Live: https://anudeepb.tech/hackathon/zyrelyx. The sample shop there is made up. The recalls are real.
 
-![Items wrongly accused, of 146: Still For Sale 1, its own search without AI 10, matching titles 15. It also missed 7 of 155 real recalls](docs/media/ours-vs-theirs.png)
+![Items wrongly accused, of 146: Still For Sale 1, its own search without AI 10, matching titles 15. It also found the most real recalls of the three, 148 of 155](docs/media/wrongly-accused.png)
 
 ![A shop's tags being checked and some of them pulled. Sped up](docs/media/check.gif)
 
